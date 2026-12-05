@@ -1,10 +1,15 @@
 -- ModelRow: paste into the Roblox Studio COMMAND BAR (View > Command Bar), edit mode or Play.
--- Clones the models you list into a straight row in front of you, each with a name label,
--- and prints what was placed and what was not found.
+-- Default: pulls every Model that lives in Lighting (the Models sitting directly in Lighting plus
+-- the Models inside Lighting's folders, e.g. Lighting/KaijusUnused) into one straight row in front
+-- of you, each with a name label, and prints what was placed.
 -- Re-running removes the previous row first. To remove it by hand: workspace.ModelRow:Destroy()
 
 ---------------------------------------------------------------- CONFIG
-local MODELS = {
+local ALL_FROM = "Lighting/Models" -- place EVERY Model in this container; set to nil to use the MODELS list below
+local FALLBACK_FROM = "Lighting" -- used if ALL_FROM does not exist in this place (Lighting/Models is not in the published place)
+local INTO_FOLDERS = true -- also take Models inside Folders of ALL_FROM (Lighting/KaijusUnused/...)
+
+local MODELS = { -- used only when ALL_FROM = nil
 	-- bare names are searched in SOURCES below (first match wins, case-insensitive).
 	-- Use a full path to pick exactly one, e.g. "Lighting/KaijusUnused/Mothra".
 	"GODZILLA 2014",
@@ -13,7 +18,6 @@ local MODELS = {
 	"MOTHRA",
 	"KIRYU",
 }
-local ALL_FROM = nil -- e.g. "ServerStorage/Kaijus" to place EVERY model in that folder (ignores MODELS)
 
 local SOURCES = { -- where bare names are searched (all descendants)
 	"ServerStorage/Kaijus",
@@ -84,9 +88,19 @@ local right = look:Cross(Vector3.yAxis)
 local entries = {}
 if ALL_FROM then
 	local folder = resolve(ALL_FROM)
-	assert(folder, "ALL_FROM not found: " .. ALL_FROM)
+	if not folder then
+		warn(("%s not found in this place, using %s instead"):format(ALL_FROM, FALLBACK_FROM))
+		folder = resolve(FALLBACK_FROM)
+	end
+	assert(folder, "Container not found: " .. ALL_FROM)
 	for _, c in folder:GetChildren() do
-		if c:IsA("Model") then table.insert(entries, { label = c.Name, model = c }) end
+		if c:IsA("Model") then
+			table.insert(entries, { label = c.Name, model = c })
+		elseif INTO_FOLDERS and c:IsA("Folder") then
+			for _, m in c:GetChildren() do
+				if m:IsA("Model") then table.insert(entries, { label = c.Name .. "/" .. m.Name, model = m }) end
+			end
+		end
 	end
 else
 	for _, name in MODELS do
@@ -109,8 +123,8 @@ for _, e in entries do
 			if d:IsA("BasePart") then d.Anchored = true end
 		end
 		local _, size = clone:GetBoundingBox()
-		table.insert(clones, { clone = clone, name = e.model.Name, width = math.max(size.X, size.Z) })
-		table.insert(placed, e.model.Name)
+		table.insert(clones, { clone = clone, name = e.label, width = math.max(size.X, size.Z) })
+		table.insert(placed, e.label)
 	else
 		table.insert(missing, e.label)
 	end
@@ -152,9 +166,9 @@ for _, c in clones do
 		holder.Position = bbCF.Position + Vector3.new(0, bbSize.Y / 2 + 4, 0)
 		holder.Parent = row
 		local gui = Instance.new("BillboardGui")
-		gui.Size = UDim2.fromOffset(260, 50)
+		gui.Size = UDim2.fromOffset(300, 56)
 		gui.AlwaysOnTop = true
-		gui.MaxDistance = 2000
+		gui.MaxDistance = 100000
 		gui.Adornee = holder
 		gui.Parent = holder
 		local text = Instance.new("TextLabel")
