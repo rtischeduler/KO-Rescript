@@ -1,1 +1,2 @@
 StarterPlayer/StarterPlayerScripts/BuildingFX.client.lua
+ServerScriptService/framework/modules/World.lua

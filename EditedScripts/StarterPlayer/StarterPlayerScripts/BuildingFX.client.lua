@@ -52,7 +52,11 @@ local carveDisabled = false
 local replaced = setmetatable({}, { __mode = "k" })
 
 local SFX_COLLAPSE = "rbxassetid://127181227297856"
-local SFX_BUILDING_HITS = { "rbxassetid://138817960173178", "rbxassetid://104781713803672" }
+local SFX_BUILDING_HITS = { "rbxassetid://138817960173178", "rbxassetid://104781713803672", "rbxassetid://9116546325" }
+local SFX_BEAM_DESTROY = "rbxassetid://107951013957044"
+local SFX_BEAM_DESTROY_VOLUME = 1
+local PITCH_VARIANCE_COLLAPSE = 0.08 -- collapse sound plays at 1 +/- this
+local PITCH_VARIANCE_BEAM_DESTROY = 0.12
 local SFX_FLICKER = "rbxassetid://5948753051"
 local SFX_COLLAPSE_VOLUME = 1
 local SFX_HIT_VOLUME = 0.8
@@ -79,12 +83,15 @@ local function nearCamera(position)
 	return camera ~= nil and (camera.CFrame.Position - position).Magnitude <= FX_DISTANCE
 end
 
-local function playOneShot(parent, soundId, volume, lifetime)
+local function pitchVar(variance) return 1 + (math.random() * 2 - 1) * variance end
+
+local function playOneShot(parent, soundId, volume, lifetime, pitch)
 	if not parent or not parent.Parent then return end
 	local s = Instance.new("Sound")
 	s.SoundId = soundId
 	s.Volume = volume
 	s.RollOffMaxDistance = 400
+	s.PlaybackSpeed = pitch or 1
 	s.Parent = parent
 	s:Play()
 	Debris:AddItem(s, lifetime or 8)
@@ -883,7 +890,7 @@ handlers.Half = function(building, fraction, angle, direction)
 	collapseExplosions(s, 1.6, 12, s.epoch, 0.8)
 end
 
-handlers.Destroy = function(building, direction, angle, useBaseSound)
+handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 	local s = getState(building)
 	if not s then return end
 	s.epoch += 1
@@ -893,9 +900,13 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if useBaseSound and sound then
+		sound.PlaybackSpeed = pitchVar(PITCH_VARIANCE_COLLAPSE)
 		sound:Play()
 	elseif nearCamera(s.pivot) then
-		playOneShot(s.base, SFX_COLLAPSE, SFX_COLLAPSE_VOLUME, 12)
+		playOneShot(s.base, SFX_COLLAPSE, SFX_COLLAPSE_VOLUME, 12, pitchVar(PITCH_VARIANCE_COLLAPSE))
+	end
+	if byBeam and nearCamera(s.pivot) then
+		playOneShot(s.base, SFX_BEAM_DESTROY, SFX_BEAM_DESTROY_VOLUME, 12, pitchVar(PITCH_VARIANCE_BEAM_DESTROY))
 	end
 
 	local pose = s.pose

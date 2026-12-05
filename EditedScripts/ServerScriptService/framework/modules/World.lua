@@ -1016,7 +1016,7 @@ local function initBuilding()
 			if windowApi.resetBuilding then windowApi.resetBuilding(building) end
 		end
 
-		local function onDestroyed()
+		local function onDestroyed(byBeam)
 			if destroyed[building] then return end
 			destroyed[building] = true
 
@@ -1026,7 +1026,7 @@ local function initBuilding()
 			local angle = math.rad(rand(10, 22))
 			local useBaseSound = base:FindFirstChildOfClass("Sound") ~= nil and math.random() < 0.5
 			setFxState("Destroyed", direction, angle, 1)
-			fireBuildingFX("Destroy", building, direction, angle, useBaseSound)
+			fireBuildingFX("Destroy", building, direction, angle, useBaseSound, byBeam == true)
 
 			if windowApi.flickerBuilding then
 				windowApi.flickerBuilding(building, RUMBLE_TIME + COLLAPSE_TIME, true)
@@ -1072,7 +1072,7 @@ local function initBuilding()
 			for player in rewardsByPlayer do reward(player, math.random(1, 3), amount, building) end
 			if HP.Value <= 0 then
 				HP.Value = 0
-				onDestroyed()
+				onDestroyed(isBeam == true)
 			end
 			return true
 		end
