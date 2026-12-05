@@ -1,0 +1,56 @@
+{
+  "Children": {},
+  "ClassName": "UIGradient",
+  "Name": "UIGradient",
+  "Properties": {
+    "Archivable": true,
+    "Color": {
+      "Keypoints": [
+        {
+          "Time": 0,
+          "Value": {
+            "B": 1,
+            "G": 1,
+            "Hex": "#FFFFFF",
+            "R": 1
+          }
+        },
+        {
+          "Time": 1,
+          "Value": {
+            "B": 1,
+            "G": 1,
+            "Hex": "#FFFFFF",
+            "R": 1
+          }
+        }
+      ],
+      "Type": "ColorSequence"
+    },
+    "Enabled": false,
+    "Offset": {
+      "X": 0,
+      "Y": 0
+    },
+    "Rotation": 0,
+    "Sandboxed": false,
+    "Scale": 1,
+    "TileMode": "Enum.GradientTileMode.Clamp",
+    "Transparency": {
+      "Keypoints": [
+        {
+          "Envelope": 0,
+          "Time": 0,
+          "Value": 0
+        },
+        {
+          "Envelope": 0,
+          "Time": 1,
+          "Value": 0
+        }
+      ],
+      "Type": "NumberSequence"
+    },
+    "Type": "Enum.GradientType.Linear"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "Children": [
+    {
+      "Children": {},
+      "ClassName": "Frame",
+      "Name": "Left",
+      "Properties": {
+        "Active": false,
+        "AnchorPoint": {
+          "X": 0,
+          "Y": 0
+        },
+        "Archivable": true,
+        "AutoLocalize": true,
+        "AutomaticSize": "Enum.AutomaticSize.None",
+        "BackgroundColor3": {
+          "B": 0,
+          "G": 0,
+          "Hex": "#FF0000",
+          "R": 1
+        },
+        "BackgroundTransparency": 0,
+        "BorderColor3": {
+          "B": 0.20784315466880798,
+          "G": 0.16470588743686676,
+          "Hex": "#1B2A35",
+          "R": 0.10588236153125763
+        },
+        "BorderMode": "Enum.BorderMode.Outline",
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Draggable": false,
+        "Interactable": true,
+        "LayoutOrder": 0,
+        "Position": {
+          "X": {
+            "Offset": 0,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": 0,
+            "Scale": 0
+          }
+        },
+        "Rotation": 0,
+        "Sandboxed": false,
+        "Selectable": false,
+        "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+        "SelectionGroup": false,
+        "SelectionOrder": 0,
+        "Size": {
+          "X": {
+            "Offset": 4,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": 0,
+            "Scale": 1
+          }
+        },
+        "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+        "Style": "Enum.FrameStyle.Custom",
+        "Visible": true,
+        "ZIndex": 110
+      }
+    },
+    {
+      "Children": {},
+      "ClassName": "Frame",
+      "Name": "Right",
+      "Properties": {
+        "Active": false,
+        "AnchorPoint": {
+          "X": 0,
+          "Y": 0
+        },
+        "Archivable": true,
+        "AutoLocalize": true,
+        "AutomaticSize": "Enum.AutomaticSize.None",
+        "BackgroundColor3": {
+          "B": 0,
+          "G": 0,
+          "Hex": "#FF0000",
+          "R": 1
+        },
+        "BackgroundTransparency": 0,
+        "BorderColor3": {
+          "B": 0.20784315466880798,
+          "G": 0.16470588743686676,
+          "Hex": "#1B2A35",
+          "R": 0.10588236153125763
+        },
+        "BorderMode": "Enum.BorderMode.Outline",
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Draggable": false,
+        "Interactable": true,
+        "LayoutOrder": 0,
+        "Position": {
+          "X": {
+            "Offset": -4,
+            "Scale": 1
+          },
+          "Y": {
+            "Offset": 0,
+            "Scale": 0
+          }
+        },
+        "Rotation": 0,
+        "Sandboxed": false,
+        "Selectable": false,
+        "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+        "SelectionGroup": false,
+        "SelectionOrder": 0,
+        "Size": {
+          "X": {
+            "Offset": 4,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": 0,
+            "Scale": 1
+          }
+        },
+        "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+        "Style": "Enum.FrameStyle.Custom",
+        "Visible": true,
+        "ZIndex": 110
+      }
+    },
+    {
+      "Children": {},
+      "ClassName": "Frame",
+      "Name": "Top",
+      "Properties": {
+        "Active": false,
+        "AnchorPoint": {
+          "X": 0,
+          "Y": 0
+        },
+        "Archivable": true,
+        "AutoLocalize": true,
+        "AutomaticSize": "Enum.AutomaticSize.None",
+        "BackgroundColor3": {
+          "B": 0,
+          "G": 0,
+          "Hex": "#FF0000",
+          "R": 1
+        },
+        "BackgroundTransparency": 0,
+        "BorderColor3": {
+          "B": 0.20784315466880798,
+          "G": 0.16470588743686676,
+          "Hex": "#1B2A35",
+          "R": 0.10588236153125763
+        },
+        "BorderMode": "Enum.BorderMode.Outline",
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Draggable": false,
+        "Interactable": true,
+        "LayoutOrder": 0,
+        "Position": {
+          "X": {
+            "Offset": 0,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": 0,
+            "Scale": 0
+          }
+        },
+        "Rotation": 0,
+        "Sandboxed": false,
+        "Selectable": false,
+        "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+        "SelectionGroup": false,
+        "SelectionOrder": 0,
+        "Size": {
+          "X": {
+            "Offset": 0,
+            "Scale": 1
+          },
+          "Y": {
+            "Offset": 4,
+            "Scale": 0
+          }
+        },
+        "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+        "Style": "Enum.FrameStyle.Custom",
+        "Visible": true,
+        "ZIndex": 110
+      }
+    },
+    {
+      "Children": {},
+      "ClassName": "Frame",
+      "Name": "Bottom",
+      "Properties": {
+        "Active": false,
+        "AnchorPoint": {
+          "X": 0,
+          "Y": 0
+        },
+        "Archivable": true,
+        "AutoLocalize": true,
+        "AutomaticSize": "Enum.AutomaticSize.None",
+        "BackgroundColor3": {
+          "B": 0,
+          "G": 0,
+          "Hex": "#FF0000",
+          "R": 1
+        },
+        "BackgroundTransparency": 0,
+        "BorderColor3": {
+          "B": 0.20784315466880798,
+          "G": 0.16470588743686676,
+          "Hex": "#1B2A35",
+          "R": 0.10588236153125763
+        },
+        "BorderMode": "Enum.BorderMode.Outline",
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Draggable": false,
+        "Interactable": true,
+        "LayoutOrder": 0,
+        "Position": {
+          "X": {
+            "Offset": 0,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": -4,
+            "Scale": 1
+          }
+        },
+        "Rotation": 0,
+        "Sandboxed": false,
+        "Selectable": false,
+        "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+        "SelectionGroup": false,
+        "SelectionOrder": 0,
+        "Size": {
+          "X": {
+            "Offset": 0,
+            "Scale": 1
+          },
+          "Y": {
+            "Offset": 4,
+            "Scale": 0
+          }
+        },
+        "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+        "Style": "Enum.FrameStyle.Custom",
+        "Visible": true,
+        "ZIndex": 110
+      }
+    }
+  ],
+  "ClassName": "Frame",
+  "Name": "Highlighter",
+  "Properties": {
+    "Active": false,
+    "AnchorPoint": {
+      "X": 0,
+      "Y": 0
+    },
+    "Archivable": true,
+    "AutoLocalize": true,
+    "AutomaticSize": "Enum.AutomaticSize.None",
+    "BackgroundColor3": {
+      "B": 1,
+      "G": 1,
+      "Hex": "#FFFFFF",
+      "R": 1
+    },
+    "BackgroundTransparency": 1,
+    "BorderColor3": {
+      "B": 0.20784315466880798,
+      "G": 0.16470588743686676,
+      "Hex": "#1B2A35",
+      "R": 0.10588236153125763
+    },
+    "BorderMode": "Enum.BorderMode.Outline",
+    "BorderSizePixel": 1,
+    "ClipsDescendants": true,
+    "Draggable": false,
+    "Interactable": true,
+    "LayoutOrder": 0,
+    "Position": {
+      "X": {
+        "Offset": 0,
+        "Scale": 0
+      },
+      "Y": {
+        "Offset": 0,
+        "Scale": 0
+      }
+    },
+    "Rotation": 0,
+    "Sandboxed": false,
+    "Selectable": false,
+    "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+    "SelectionGroup": false,
+    "SelectionOrder": 0,
+    "Size": {
+      "X": {
+        "Offset": 0,
+        "Scale": 1
+      },
+      "Y": {
+        "Offset": 0,
+        "Scale": 1
+      }
+    },
+    "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+    "Style": "Enum.FrameStyle.Custom",
+    "Visible": true,
+    "ZIndex": 110
+  }
+}

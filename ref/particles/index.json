@@ -1,0 +1,2950 @@
+[
+  {
+    "class": "ParticleEmitter",
+    "path": "Workspace/Part/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "Workspace/G14/FakeHead/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/BeamPart1/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightHand/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightHand/Trail4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "Workspace/G14/RightHand/Water"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightHand/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightHand/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightHand/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "Workspace/G14/RightFoot/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "Workspace/G14/RightFoot/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "Workspace/G14/RightFoot/ParticleEmitter2"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/BeamPart4/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightThigh/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightThigh/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/RightThigh/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail1/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail1/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail1/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail6/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail6/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail6/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail11/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail11/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail11/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail14/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail14/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/Tail14/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "Workspace/G14/BeamPart9/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Uppertorso/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Uppertorso/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Uppertorso/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Torso/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Torso/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Torso/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail9/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail9/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail9/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail6/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail6/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail6/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Tail6/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Tail6/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Tail6/ParticleEmitter2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail3/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail3/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail3/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail16/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail16/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail16/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail14/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail14/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail14/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail12/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail12/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Tail12/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Rightkneeflap2/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Rightkneeflap2/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Rightkneeflap2/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Rightarm1/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Rightarm1/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Rightarm1/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Mouth Glow/ParticleEmitter6"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Mouth Glow/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Mouth Glow/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Mouth Glow/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Mouth Glow/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Mouth Glow/ParticleEmitter2"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cylinder.023/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cylinder.023/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cylinder.023/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cylinder.023/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cylinder.023/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cylinder.023/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter9"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter11"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter10"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter8"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter7"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter6"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftfoot/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftarm1/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftarm1/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Leftarm1/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster6/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster6/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster6/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster5/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster5/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster5/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster4/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster4/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster4/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster3/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster3/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster3/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster2/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster2/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster2/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster1/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster1/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Booster1/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/WaterEffectPart/Shockwave"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/WaterEffectPart/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/WaterEffectPart/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/WaterEffectPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/Cloud"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/DustSpikes"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/Dust2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/Dirt2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/Dust"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/More Dirt"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/moredust"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/JumpPart/Dirt"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/FallPart/SmokeRings"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/RightEye/PutOneOnEachEye"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/RightEye/PutOneOnEachEye"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/Tongue2/Smoke2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/Tongue2/Smoke"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/LeftEye/PutOneOnEachEye"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/LeftEye/PutOneOnEachEye"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/FakeHead/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/FakeHead/PutOnHead"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/Neck/waterdrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/Neck/water"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftFoot/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftFoot/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw3/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw3/NBeam2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing3/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing3/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftAnkle/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftAnkle/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightFoot/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightFoot/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightAnkle/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightAnkle/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/14/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/16/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/110/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/15/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/37/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/35/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/111/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/18/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/39/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingMembrane/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/38/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/310/Beam"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck4/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck4/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw4/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw4/NBeam2"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw2/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw2/NBeam2"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/113/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/312/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/313/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/112/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/114/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingMembrane/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/17/Beam"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck9/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck9/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck7/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck7/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck4/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck4/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/36/Beam"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.096/Sparks"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck4/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck4/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.0962/Sparks"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck13/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck13/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck9/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck9/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck7/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck7/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck7/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck7/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck9/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck9/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.305/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.100/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.301/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Gust2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/LeftMainWing4/Gust"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.103/Sparks"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/Trail3"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/NBeam2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftWingClaw1/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing5/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing5/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing5/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing5/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftMainWing5/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/311/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/314/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/19/Beam"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing3/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing3/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw4/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw4/NBeam2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck16/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck16/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck13/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightNeck13/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck16/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/LeftNeck16/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.1002/Sparks"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck13/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck13/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.312/Sparks"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck16/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/MiddleNeck16/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/Meshes/Monster Zero.1032/Sparks"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/12/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/33/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/32/Beam"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Gust2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Monster Zero/RightMainWing4/Gust"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/13/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/3/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/34/Beam"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing5/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing5/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing5/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing5/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightMainWing5/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw3/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw3/NBeam2"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/1/Beam"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw1/NBeam2"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw2/NBeam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Monster Zero/RightWingClaw2/NBeam2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/LvlUpHolder/LevelUp/Flash"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/LvlUpHolder/LevelUp/Flash"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/WaterEffectPart/Shockwave"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/WaterEffectPart/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/WaterEffectPart/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/WaterEffectPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/AirspinPart/AirLines"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/Shockwave(makeSureOnly1Acivates)"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/boom2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/boom4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/boom3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/boom"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/d"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/DustSpikes"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/Dust"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Eviscerate/Rock"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/BladePart/SparksFast"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/BladePart/SparksLasting"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/LeftClaw/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/SparksRed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/SparksPink"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/SparksGreen"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/FakeHead/waterdrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/FakeHead/water"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/FakeHead/ParticleEmitter"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Gigan"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Gigan2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.295/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.295/Reed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.295/bluo"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/BeamPart/Smogkeoslr"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/BeamPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/BeamPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/BeamPart/LAser"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/FakeHead/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/Dust"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/Stoned"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/MassivePulse"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/Waves"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/SmallSmoke"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/BigSmoke"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/Shockwave"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/StompPart/Pulse"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.266/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.266/Reed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.266/bluo"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/WaterEffectPart/Shockwave"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/WaterEffectPart/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/WaterEffectPart/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/WaterEffectPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.294/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.294/Reed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.294/bluo"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.2752/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.2752/Reed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.2752/bluo"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.3011/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.3011/Reed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.3011/bluo"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.288/Reed"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.288/bluo"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.288/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor1/Summon"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor1/Summon5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor1/Summon4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor1/Summon3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor1/Summon2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/FakeHead/Bubbles"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/LeftForearm/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/LeftForearm/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/LeftForearm/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/LeftHand/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/LeftHand/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/LeftHand/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/Pound"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/Pound2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/RightForearm/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/RightForearm/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/RightForearm/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/RightHand/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/RightHand/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/RightHand/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/RightHand/Pound2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/RightHand/Pound"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/Handle/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/Handle/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/Handle/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor2/Stow"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor2/Stow4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor2/Stow3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/Decor2/Stow2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam7"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam6"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlate/AxeSlam2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/BonusEffect"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/BonusEffect3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/BonusEffect2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/AxeParticles"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam7"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam6"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/MiniSlam2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/Parry"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/Parry4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/Parry3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/Parry2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/Shield"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/DorsalPlateDetail/Shield2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/Tail14/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/Tail14/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/Tail14/ParticleEmitter2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail14/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail14/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail14/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart13/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart15/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart23/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart27/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart2/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart19/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/LeftHand/Water"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/LeftHand/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/LeftHand/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/LeftHand/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/LeftHand/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/LeftHand/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/RightHand/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/RightHand/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/RightHand/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/RightHand/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/RightHand/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/RightHand/Water"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/RightEye/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/RightEye/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/LeftEye/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/LeftEye/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/MeshPart18/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail8/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail8/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail8/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail2/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail2/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/Tail2/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/MeshPart7/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/MeshPart7/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Godzilla2021/MeshPart7/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/FakeHead/ParticleEmitter"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment2Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRSegment2Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/GeneralRBaseSegmentBeam3/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/GeneralRBaseSegmentBeam1/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LBaseSegmentBeam1/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment1Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment3Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment2Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment1Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRSegment1Beam8/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRSegment1Beam7/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLSegment2Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRBaseSegmentBeam1/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment1Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLSegment2Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment1Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment3Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment2Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment3Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment1Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLSegment1Beam7/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment2Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment1Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment2Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LBaseSegmentBeam2/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment3Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLBaseSegment1Beam1/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment2Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLBaseSegment1Beam2/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LBaseSegmentBeam3/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRSegment2Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRBaseSegmentBeam2/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/LWingSegment3Beam4/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/RWingSegment3Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLSegment1Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRSegment1Beam6/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLSegment1Beam8/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallLSegment2Beam5/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/GeneralRBaseSegmentBeam2/Beam"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Destroyah/SmallRSegment2Beam4/Beam"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Righthand/Effect/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.091/Part/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.091/Part/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.091/Part/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.091/Part/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.026/Part/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.026/Part/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.026/Part/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "StarterPlayer/StarterCharacter/Meshes/Cube.026/Part/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/StarterCharacter/HitParts/Sap/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/StarterCharacter/Neck/1/Adges"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/StarterCharacter/Neck/1/Base"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/RedMistPart/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Beam6"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Beam5"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Beam4"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Beam3"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Beam2"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/Ultima/Parts/MistPart/Beam"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock4.1"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock5.1"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock5.2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock3.1"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/StompPart/Shock1"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/BeamPart/ParticleEmitter6"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/BeamPart/ParticleEmitter7"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/BeamPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/BeamPart/ParticleEmitter2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail32/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail32/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail32/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail28/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail28/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail28/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail24/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail24/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail24/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail20/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail20/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail20/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail16/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail16/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail16/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail12/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail12/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail12/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail8/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail8/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail8/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail4/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail4/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail4/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail1/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail1/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail1/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.032/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.024/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.016/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.011/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.007/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.004/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Tail Plates.001/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Neck2/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Neck2/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftFoot/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftFoot/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightCalf/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightCalf/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightFoot/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightFoot/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftCalf/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftCalf/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Middle Tail Spines.035/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Middle Tail Spines.028/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Middle Tail Spines.020/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Meshes/Middle Tail Spines.008/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FakeHead/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Neck3/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Neck3/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Neck3/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Neck3/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftHand/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftHand/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightHand/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightHand/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Torso/SmokeSlow"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/Torso/SmokeExplosion"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightForearm/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/RightForearm/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftForearm/Trail2"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/LeftForearm/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail36/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail36/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Ultima/Parts/Tail36/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterEffectPart/Shockwave"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterEffectPart/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterEffectPart/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterEffectPart/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tongue3/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck7/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck7/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck7/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck7/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck3/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck3/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck3/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Neck3/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Chest4/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Chest4/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Chest4/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Chest4/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail3/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail3/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail3/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail3/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail7/ParticleEmitter5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail7/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail7/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail7/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail15/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail15/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/Tail15/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/AirspinPart/Attachment/SmokeRings"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/BladePart/Attachment/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/BladePart/Attachment/BuzzsawSecondary"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/BladePart/Attachment/Swirl"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/BladePart/Attachment/BuzzsawMain"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/ambientfog"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/SwirlTurq"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/SwirlTurq"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/Ambient purp"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/Startup"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/Torso/Attachment/SwirlTurq"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/wwww"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment1/Sparks"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment0/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nShowaGigan/StaticBeamPart/Attachment0/ParticleEmitter"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.295/S/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.266/S/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.294/S/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.2752/S/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.3011/S/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nGodzilla2019/Meshes/godzilla 2019 _Grid.288/S/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish8"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish7"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish6"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish5"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Kong2021/LeftHand/FishPart/Fish"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/ExtendedHitbox/Trail4"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/ExtendedHitbox/Trail6"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/ExtendedHitbox/Trail5"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/ExtendedHitbox/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/ExtendedHitbox/Trail3"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/Kong2021/DorsalPlate/ExtendedHitbox/Trail2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/s"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/crack"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/Smoke3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/Smoke2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/Smoke"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/BOOM2/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/Breath/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Godzilla2021/HollowEarthAtomicBreath/Breath/ParticleEmitter2"
+  },
+  {
+    "class": "Smoke",
+    "path": "ReplicatedStorage/StarterCharacter/Head/Proton Cannon Glow/Glow/Smoke"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/BeamEffect/ParticleEmitter4"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/BeamEffect/ParticleEmitter3"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/BeamEffect/ParticleEmitter2"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/MistPart/BeamEffect/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle7/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle6/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle5/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle4/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle3/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle2/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/UltimaCircleThings/UltimaCircle/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle7/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle6/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle5/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle4/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle3/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle2/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/Ultima/Parts/FixedRings/UltimaCircle/ParticleEmitter"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/WaterDropsSwing"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/WaterSwing"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/StowWater"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/StowWaterDrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/WaterDrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/Water"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart/WaterDrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart/Water"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart0/WaterDrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart0/Water"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart1/WaterDrops"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart1/Water"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nManda/Parts/Neck2/1/Adges"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nManda/Parts/Neck2/1/Base"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/Attachment/Trail"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/Attachment/Shine"
+  },
+  {
+    "class": "ParticleEmitter",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HitPart/Attachment/Shine"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart0/Attachment/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart1/Attachment/Trail"
+  },
+  {
+    "class": "Trail",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/EffectPart1/Attachment/Trail"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Bottom"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Top"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorage/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Top"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Top"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Right"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Left"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Front"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Bottom"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Back"
+  },
+  {
+    "class": "Beam",
+    "path": "ServerStorage/nManda/Parts/WaterKatana/HandleBlade/BeamStorageFoam/Back"
+  }
+]

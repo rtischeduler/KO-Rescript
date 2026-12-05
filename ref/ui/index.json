@@ -1,0 +1,68 @@
+[
+  {
+    "class": "ScreenGui",
+    "descendants": 4834,
+    "file": "ui/ServerStorage__newUI.json",
+    "path": "ServerStorage/newUI"
+  },
+  {
+    "class": "UICorner",
+    "descendants": 0,
+    "file": "ui/TextChatService__BubbleChatConfiguration__UICorner.json",
+    "path": "TextChatService/BubbleChatConfiguration/UICorner"
+  },
+  {
+    "class": "ImageLabel",
+    "descendants": 0,
+    "file": "ui/TextChatService__BubbleChatConfiguration__ImageLabel.json",
+    "path": "TextChatService/BubbleChatConfiguration/ImageLabel"
+  },
+  {
+    "class": "UIGradient",
+    "descendants": 0,
+    "file": "ui/TextChatService__BubbleChatConfiguration__UIGradient.json",
+    "path": "TextChatService/BubbleChatConfiguration/UIGradient"
+  },
+  {
+    "class": "BillboardGui",
+    "descendants": 14,
+    "file": "ui/StarterPlayer__StarterCharacter__Head__NametagGUI.json",
+    "path": "StarterPlayer/StarterCharacter/Head/NametagGUI"
+  },
+  {
+    "class": "SurfaceGui",
+    "descendants": 1,
+    "file": "ui/Workspace__Model__70__Part__SurfaceGui.json",
+    "path": "Workspace/Model/70/Part/SurfaceGui"
+  },
+  {
+    "class": "SurfaceGui",
+    "descendants": 1,
+    "file": "ui/Workspace__Model__70__Part__SurfaceGui__2.json",
+    "path": "Workspace/Model/70/Part/SurfaceGui"
+  },
+  {
+    "class": "SurfaceGui",
+    "descendants": 1,
+    "file": "ui/Workspace__Model__70__Part__SurfaceGui__3.json",
+    "path": "Workspace/Model/70/Part/SurfaceGui"
+  },
+  {
+    "class": "Frame",
+    "descendants": 2,
+    "file": "ui/ServerStorage__newUI__LocalUI__Tutorial__Widget.json",
+    "path": "ServerStorage/newUI/LocalUI/Tutorial/Widget"
+  },
+  {
+    "class": "Frame",
+    "descendants": 4,
+    "file": "ui/ServerStorage__newUI__LocalUI__Tutorial__Highlighter.json",
+    "path": "ServerStorage/newUI/LocalUI/Tutorial/Highlighter"
+  },
+  {
+    "class": "Frame",
+    "descendants": 6,
+    "file": "ui/ServerStorage__newUI__LocalUI__Utils__Prompt.json",
+    "path": "ServerStorage/newUI/LocalUI/Utils/Prompt"
+  }
+]

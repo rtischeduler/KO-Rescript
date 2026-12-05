@@ -1,0 +1,29 @@
+{
+  "Children": {},
+  "ClassName": "UICorner",
+  "Name": "UICorner",
+  "Properties": {
+    "Archivable": true,
+    "BottomLeftRadius": {
+      "Offset": 12,
+      "Scale": 0
+    },
+    "BottomRightRadius": {
+      "Offset": 12,
+      "Scale": 0
+    },
+    "CornerRadius": {
+      "Offset": 12,
+      "Scale": 0
+    },
+    "Sandboxed": false,
+    "TopLeftRadius": {
+      "Offset": 12,
+      "Scale": 0
+    },
+    "TopRightRadius": {
+      "Offset": 12,
+      "Scale": 0
+    }
+  }
+}

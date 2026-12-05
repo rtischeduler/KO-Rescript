@@ -1,0 +1,142 @@
+{
+  "Children": [
+    {
+      "Children": {},
+      "ClassName": "TextBox",
+      "Name": "ベ",
+      "Properties": {
+        "Active": true,
+        "AnchorPoint": {
+          "X": 0,
+          "Y": 0
+        },
+        "Archivable": true,
+        "AutoLocalize": true,
+        "AutomaticSize": "Enum.AutomaticSize.None",
+        "BackgroundColor3": {
+          "B": 1,
+          "G": 1,
+          "Hex": "#FFFFFF",
+          "R": 1
+        },
+        "BackgroundTransparency": 1,
+        "BorderColor3": {
+          "B": 0.20784315466880798,
+          "G": 0.16470588743686676,
+          "Hex": "#1B2A35",
+          "R": 0.10588236153125763
+        },
+        "BorderMode": "Enum.BorderMode.Outline",
+        "BorderSizePixel": 1,
+        "ClearTextOnFocus": true,
+        "ClipsDescendants": true,
+        "Draggable": false,
+        "FontFace": {
+          "Family": "rbxasset://fonts/families/Zekton.json",
+          "Style": "Enum.FontStyle.Normal",
+          "Weight": "Enum.FontWeight.Regular"
+        },
+        "Interactable": true,
+        "LayoutOrder": 0,
+        "LineHeight": 1,
+        "MaxVisibleGraphemes": -1,
+        "MultiLine": false,
+        "OpenTypeFeatures": "",
+        "PlaceholderColor3": {
+          "B": 0.699999988079071,
+          "G": 0.699999988079071,
+          "Hex": "#B2B2B2",
+          "R": 0.699999988079071
+        },
+        "PlaceholderText": "",
+        "Position": {
+          "X": {
+            "Offset": 0,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": 0,
+            "Scale": 0
+          }
+        },
+        "RichText": false,
+        "Rotation": 0,
+        "Sandboxed": false,
+        "Selectable": true,
+        "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+        "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+        "SelectionGroup": false,
+        "SelectionOrder": 0,
+        "ShowNativeInput": true,
+        "Size": {
+          "X": {
+            "Offset": 40,
+            "Scale": 0
+          },
+          "Y": {
+            "Offset": 200,
+            "Scale": 0
+          }
+        },
+        "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+        "Text": "ー",
+        "TextColor3": {
+          "B": 1,
+          "G": 1,
+          "Hex": "#FFFFFF",
+          "R": 1
+        },
+        "TextDirection": "Enum.TextDirection.Auto",
+        "TextEditable": true,
+        "TextScaled": true,
+        "TextSize": 1,
+        "TextStrokeColor3": {
+          "B": 0,
+          "G": 0,
+          "Hex": "#000000",
+          "R": 0
+        },
+        "TextStrokeTransparency": 1,
+        "TextTransparency": 0,
+        "TextTruncate": "Enum.TextTruncate.None",
+        "TextWrapped": true,
+        "TextXAlignment": "Enum.TextXAlignment.Center",
+        "TextYAlignment": "Enum.TextYAlignment.Center",
+        "Visible": true,
+        "ZIndex": 1
+      }
+    }
+  ],
+  "ClassName": "SurfaceGui",
+  "Name": "SurfaceGui",
+  "Properties": {
+    "Active": true,
+    "AlwaysOnTop": false,
+    "Archivable": true,
+    "AutoLocalize": true,
+    "Brightness": 1,
+    "CanvasSize": {
+      "X": 800,
+      "Y": 600
+    },
+    "ClipsDescendants": true,
+    "Enabled": true,
+    "Face": "Enum.NormalId.Top",
+    "LightInfluence": 1,
+    "MaxDistance": 0,
+    "PixelsPerStud": 75.7453384399414,
+    "ResetOnSpawn": true,
+    "Sandboxed": false,
+    "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+    "SelectionGroup": false,
+    "SizingMode": "Enum.SurfaceGuiSizingMode.PixelsPerStud",
+    "ToolPunchThroughDistance": 0,
+    "ZIndexBehavior": "Enum.ZIndexBehavior.Sibling",
+    "ZOffset": 0
+  }
+}

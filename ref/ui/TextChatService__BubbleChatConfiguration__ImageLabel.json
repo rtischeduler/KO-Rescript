@@ -1,0 +1,109 @@
+{
+  "Children": {},
+  "ClassName": "ImageLabel",
+  "Name": "ImageLabel",
+  "Properties": {
+    "Active": false,
+    "AnchorPoint": {
+      "X": 0,
+      "Y": 0
+    },
+    "Archivable": true,
+    "AutoLocalize": true,
+    "AutomaticSize": "Enum.AutomaticSize.None",
+    "BackgroundColor3": {
+      "B": 1,
+      "G": 1,
+      "Hex": "#FFFFFF",
+      "R": 1
+    },
+    "BackgroundTransparency": 0,
+    "BorderColor3": {
+      "B": 0.20784315466880798,
+      "G": 0.16470588743686676,
+      "Hex": "#1B2A35",
+      "R": 0.10588236153125763
+    },
+    "BorderMode": "Enum.BorderMode.Outline",
+    "BorderSizePixel": 1,
+    "ClipsDescendants": false,
+    "Draggable": false,
+    "Image": "",
+    "ImageColor3": {
+      "B": 1,
+      "G": 1,
+      "Hex": "#FFFFFF",
+      "R": 1
+    },
+    "ImageContent": {
+      "Type": "Content",
+      "Value": "Content(None)"
+    },
+    "ImageRectOffset": {
+      "X": 0,
+      "Y": 0
+    },
+    "ImageRectSize": {
+      "X": 0,
+      "Y": 0
+    },
+    "ImageTransparency": 0,
+    "Interactable": true,
+    "LayoutOrder": 0,
+    "Position": {
+      "X": {
+        "Offset": 0,
+        "Scale": 0
+      },
+      "Y": {
+        "Offset": 0,
+        "Scale": 0
+      }
+    },
+    "ResampleMode": "Enum.ResamplerMode.Default",
+    "Rotation": 0,
+    "Sandboxed": false,
+    "ScaleType": "Enum.ScaleType.Stretch",
+    "Selectable": false,
+    "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+    "SelectionGroup": false,
+    "SelectionOrder": 0,
+    "Size": {
+      "X": {
+        "Offset": 100,
+        "Scale": 0
+      },
+      "Y": {
+        "Offset": 100,
+        "Scale": 0
+      }
+    },
+    "SizeConstraint": "Enum.SizeConstraint.RelativeXY",
+    "SliceCenter": {
+      "Max": {
+        "X": 0,
+        "Y": 0
+      },
+      "Min": {
+        "X": 0,
+        "Y": 0
+      }
+    },
+    "SliceScale": 1,
+    "TileSize": {
+      "X": {
+        "Offset": 0,
+        "Scale": 1
+      },
+      "Y": {
+        "Offset": 0,
+        "Scale": 1
+      }
+    },
+    "Visible": true,
+    "ZIndex": 1
+  }
+}

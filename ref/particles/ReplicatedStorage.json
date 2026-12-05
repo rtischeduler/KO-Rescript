@@ -1,0 +1,26 @@
+{
+  "count": 1,
+  "emitters": [
+    {
+      "class": "Smoke",
+      "parentClass": "MeshPart",
+      "path": "ReplicatedStorage/StarterCharacter/Head/Proton Cannon Glow/Glow/Smoke",
+      "properties": {
+        "Archivable": true,
+        "Color": {
+          "B": 0.07450980693101883,
+          "G": 0.05882353335618973,
+          "Hex": "#FF0F13",
+          "R": 1
+        },
+        "Enabled": true,
+        "Opacity": 0.019999999552965164,
+        "RiseVelocity": 1,
+        "Sandboxed": false,
+        "Size": 0.10000000149011612,
+        "TimeScale": 1
+      }
+    }
+  ],
+  "service": "ReplicatedStorage"
+}

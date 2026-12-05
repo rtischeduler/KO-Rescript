@@ -1,0 +1,2814 @@
+{
+  "count": 29,
+  "emitters": [
+    {
+      "class": "ParticleEmitter",
+      "parentClass": "Part",
+      "path": "Workspace/Part/ParticleEmitter",
+      "properties": {
+        "Acceleration": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Archivable": true,
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Drag": 0,
+        "EmissionDirection": "Enum.NormalId.Top",
+        "Enabled": true,
+        "FlipbookBlendFrames": true,
+        "FlipbookFramerate": {
+          "Max": 1,
+          "Min": 1
+        },
+        "FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+        "FlipbookLayout": "Enum.ParticleFlipbookLayout.Grid8x8",
+        "FlipbookMode": "Enum.ParticleFlipbookMode.OneShot",
+        "FlipbookSizeX": 1,
+        "FlipbookSizeY": 1,
+        "FlipbookStartRandom": false,
+        "Lifetime": {
+          "Max": 3,
+          "Min": 3
+        },
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "LockedToPart": true,
+        "Orientation": "Enum.ParticleOrientation.FacingCamera",
+        "Rate": 1,
+        "RotSpeed": {
+          "Max": 0,
+          "Min": 0
+        },
+        "Rotation": {
+          "Max": 0,
+          "Min": 0
+        },
+        "Sandboxed": false,
+        "Shape": "Enum.ParticleEmitterShape.Box",
+        "ShapeInOut": "Enum.ParticleEmitterShapeInOut.Outward",
+        "ShapePartial": 1,
+        "ShapeStyle": "Enum.ParticleEmitterShapeStyle.Volume",
+        "Size": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 30
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 30
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Speed": {
+          "Max": 1,
+          "Min": 1
+        },
+        "SpreadAngle": {
+          "X": 0,
+          "Y": 0
+        },
+        "Squash": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Texture": "rbxassetid://9135699136",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://9135699136)"
+        },
+        "TimeScale": 1,
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "VelocityInheritance": 0,
+        "WindAffectsDrag": false,
+        "ZOffset": 0
+      }
+    },
+    {
+      "class": "ParticleEmitter",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/FakeHead/ParticleEmitter",
+      "properties": {
+        "Acceleration": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Archivable": true,
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Drag": 0,
+        "EmissionDirection": "Enum.NormalId.Top",
+        "Enabled": false,
+        "FlipbookBlendFrames": true,
+        "FlipbookFramerate": {
+          "Max": 1,
+          "Min": 1
+        },
+        "FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+        "FlipbookLayout": "Enum.ParticleFlipbookLayout.None",
+        "FlipbookMode": "Enum.ParticleFlipbookMode.Loop",
+        "FlipbookSizeX": 1,
+        "FlipbookSizeY": 1,
+        "FlipbookStartRandom": false,
+        "Lifetime": {
+          "Max": 10,
+          "Min": 5
+        },
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "LockedToPart": false,
+        "Orientation": "Enum.ParticleOrientation.FacingCamera",
+        "Rate": 5,
+        "RotSpeed": {
+          "Max": 20,
+          "Min": 20
+        },
+        "Rotation": {
+          "Max": 0,
+          "Min": 0
+        },
+        "Sandboxed": false,
+        "Shape": "Enum.ParticleEmitterShape.Box",
+        "ShapeInOut": "Enum.ParticleEmitterShapeInOut.Outward",
+        "ShapePartial": 1,
+        "ShapeStyle": "Enum.ParticleEmitterShapeStyle.Volume",
+        "Size": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.4000000059604645
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Speed": {
+          "Max": 5,
+          "Min": 5
+        },
+        "SpreadAngle": {
+          "X": 20,
+          "Y": 20
+        },
+        "Squash": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Texture": "http://www.roblox.com/asset/?id=3016397350",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=http://www.roblox.com/asset/?id=3016397350)"
+        },
+        "TimeScale": 1,
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.20000000298023224
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.23076899349689484,
+              "Value": 0.35624998807907104
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.32606199383735657,
+              "Value": 0.5625
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.5223879814147949,
+              "Value": 0.668749988079071
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.671642005443573,
+              "Value": 0.8500000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.9093000292778015,
+              "Value": 0.956250011920929
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "VelocityInheritance": 0,
+        "WindAffectsDrag": false,
+        "ZOffset": 0
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/BeamPart1/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/BeamPart1/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/BeamPart3/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 0.7411760091781616,
+                "Hex": "#B5BDFF",
+                "R": 0.7098039984703064
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 0.7411760091781616,
+                "Hex": "#B5BDFF",
+                "R": 0.7098039984703064
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6867893287",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6867893287)"
+        },
+        "TextureLength": 5,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.5
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightHand/Trail5",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightArm/Attachment0"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightHand/Attachment1"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.20000000298023224,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6910152257",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6910152257)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightHand/Trail4",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightArm/Attachment0"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightHand/Attachment1"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.20000000298023224,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6910152257",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6910152257)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "ParticleEmitter",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightHand/Water",
+      "properties": {
+        "Acceleration": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Archivable": true,
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 0.756862998008728,
+                "Hex": "#4CC1FF",
+                "R": 0.2980389893054962
+              }
+            },
+            {
+              "Time": 0.4559069871902466,
+              "Value": {
+                "B": 1,
+                "G": 0.9725490212440491,
+                "Hex": "#D5F8FF",
+                "R": 0.8352940082550049
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Drag": 1.5,
+        "EmissionDirection": "Enum.NormalId.Top",
+        "Enabled": false,
+        "FlipbookBlendFrames": true,
+        "FlipbookFramerate": {
+          "Max": 1,
+          "Min": 1
+        },
+        "FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+        "FlipbookLayout": "Enum.ParticleFlipbookLayout.None",
+        "FlipbookMode": "Enum.ParticleFlipbookMode.Loop",
+        "FlipbookSizeX": 1,
+        "FlipbookSizeY": 1,
+        "FlipbookStartRandom": false,
+        "Lifetime": {
+          "Max": 1.25,
+          "Min": 1.25
+        },
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "LockedToPart": false,
+        "Orientation": "Enum.ParticleOrientation.FacingCamera",
+        "Rate": 20,
+        "RotSpeed": {
+          "Max": 9,
+          "Min": 5
+        },
+        "Rotation": {
+          "Max": 9,
+          "Min": 4
+        },
+        "Sandboxed": false,
+        "Shape": "Enum.ParticleEmitterShape.Box",
+        "ShapeInOut": "Enum.ParticleEmitterShapeInOut.Outward",
+        "ShapePartial": 1,
+        "ShapeStyle": "Enum.ParticleEmitterShapeStyle.Volume",
+        "Size": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 3.4000000953674316
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.1791040003299713,
+              "Value": 2.700000047683716
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.500573992729187,
+              "Value": 1.350000023841858
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.817451000213623,
+              "Value": 1.2000000476837158
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Speed": {
+          "Max": 80,
+          "Min": 50
+        },
+        "SpreadAngle": {
+          "X": 20,
+          "Y": 20
+        },
+        "Squash": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Texture": "rbxassetid://133619974",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://133619974)"
+        },
+        "TimeScale": 1,
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.26875001192092896
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.2215840071439743,
+              "Value": 0.23125000298023224
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.4121699929237366,
+              "Value": 0.25
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.6016070246696472,
+              "Value": 0.45625001192092896
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.7072330117225647,
+              "Value": 0.5625
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.815155029296875,
+              "Value": 0.75
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.9127439856529236,
+              "Value": 0.893750011920929
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "VelocityInheritance": 0,
+        "WindAffectsDrag": false,
+        "ZOffset": 0
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightHand/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightArm/Attachment0"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightHand/Attachment1"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909014782",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909014782)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.800000011920929
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightHand/Trail3",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightArm/Attachment0"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightHand/Attachment1"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909009111",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909009111)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.8500000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightHand/Trail2",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightArm/Attachment0"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightHand/Attachment1"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.30000001192092896,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909019306",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909019306)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.856249988079071
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "ParticleEmitter",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightFoot/ParticleEmitter",
+      "properties": {
+        "Acceleration": {
+          "X": 0,
+          "Y": -60,
+          "Z": 0
+        },
+        "Archivable": true,
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 0.6941180229187012,
+                "G": 0.6941180229187012,
+                "Hex": "#B1B1B1",
+                "R": 0.6941180229187012
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 0.6941180229187012,
+                "G": 0.6941180229187012,
+                "Hex": "#B1B1B1",
+                "R": 0.6941180229187012
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Drag": 0,
+        "EmissionDirection": "Enum.NormalId.Bottom",
+        "Enabled": false,
+        "FlipbookBlendFrames": true,
+        "FlipbookFramerate": {
+          "Max": 1,
+          "Min": 1
+        },
+        "FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+        "FlipbookLayout": "Enum.ParticleFlipbookLayout.None",
+        "FlipbookMode": "Enum.ParticleFlipbookMode.Loop",
+        "FlipbookSizeX": 1,
+        "FlipbookSizeY": 1,
+        "FlipbookStartRandom": false,
+        "Lifetime": {
+          "Max": 1.25,
+          "Min": 1.25
+        },
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "LockedToPart": false,
+        "Orientation": "Enum.ParticleOrientation.FacingCamera",
+        "Rate": 100,
+        "RotSpeed": {
+          "Max": 360,
+          "Min": -360
+        },
+        "Rotation": {
+          "Max": 180,
+          "Min": -180
+        },
+        "Sandboxed": false,
+        "Shape": "Enum.ParticleEmitterShape.Box",
+        "ShapeInOut": "Enum.ParticleEmitterShapeInOut.Outward",
+        "ShapePartial": 1,
+        "ShapeStyle": "Enum.ParticleEmitterShapeStyle.Volume",
+        "Size": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 2.25
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Speed": {
+          "Max": 77,
+          "Min": 77
+        },
+        "SpreadAngle": {
+          "X": 1000,
+          "Y": 1000
+        },
+        "Squash": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Texture": "rbxassetid://6709731652",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6709731652)"
+        },
+        "TimeScale": 1,
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "VelocityInheritance": 0,
+        "WindAffectsDrag": false,
+        "ZOffset": -0.10000000149011612
+      }
+    },
+    {
+      "class": "ParticleEmitter",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightFoot/ParticleEmitter3",
+      "properties": {
+        "Acceleration": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Archivable": true,
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 0.2627449929714203,
+                "G": 0.3019610047340393,
+                "Hex": "#554D43",
+                "R": 0.33333298563957214
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 0.2627449929714203,
+                "G": 0.3019610047340393,
+                "Hex": "#554D43",
+                "R": 0.33333298563957214
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Drag": 0,
+        "EmissionDirection": "Enum.NormalId.Bottom",
+        "Enabled": false,
+        "FlipbookBlendFrames": true,
+        "FlipbookFramerate": {
+          "Max": 1,
+          "Min": 1
+        },
+        "FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+        "FlipbookLayout": "Enum.ParticleFlipbookLayout.None",
+        "FlipbookMode": "Enum.ParticleFlipbookMode.Loop",
+        "FlipbookSizeX": 1,
+        "FlipbookSizeY": 1,
+        "FlipbookStartRandom": false,
+        "Lifetime": {
+          "Max": 1.5,
+          "Min": 1.5
+        },
+        "LightEmission": 0.25,
+        "LightInfluence": 1,
+        "LockedToPart": false,
+        "Orientation": "Enum.ParticleOrientation.FacingCamera",
+        "Rate": 1000,
+        "RotSpeed": {
+          "Max": 360,
+          "Min": -360
+        },
+        "Rotation": {
+          "Max": 180,
+          "Min": -180
+        },
+        "Sandboxed": false,
+        "Shape": "Enum.ParticleEmitterShape.Box",
+        "ShapeInOut": "Enum.ParticleEmitterShapeInOut.Outward",
+        "ShapePartial": 1,
+        "ShapeStyle": "Enum.ParticleEmitterShapeStyle.Volume",
+        "Size": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 10
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Speed": {
+          "Max": 8,
+          "Min": 8
+        },
+        "SpreadAngle": {
+          "X": 1000,
+          "Y": 1000
+        },
+        "Squash": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Texture": "http://www.roblox.com/asset/?id=332655294",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=http://www.roblox.com/asset/?id=332655294)"
+        },
+        "TimeScale": 1,
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.8142079710960388
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.8876309990882874,
+              "Value": 0.8524590134620667
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "VelocityInheritance": 0,
+        "WindAffectsDrag": false,
+        "ZOffset": 0
+      }
+    },
+    {
+      "class": "ParticleEmitter",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightFoot/ParticleEmitter2",
+      "properties": {
+        "Acceleration": {
+          "X": 0,
+          "Y": -60,
+          "Z": 0
+        },
+        "Archivable": true,
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 0.21960799396038055,
+                "G": 0.2627449929714203,
+                "Hex": "#4C4338",
+                "R": 0.2980389893054962
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 0.21960799396038055,
+                "G": 0.2627449929714203,
+                "Hex": "#4C4338",
+                "R": 0.2980389893054962
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Drag": 0,
+        "EmissionDirection": "Enum.NormalId.Bottom",
+        "Enabled": false,
+        "FlipbookBlendFrames": true,
+        "FlipbookFramerate": {
+          "Max": 1,
+          "Min": 1
+        },
+        "FlipbookIncompatible": "Particle texture must be 1024 by 1024 to use flipbooks.",
+        "FlipbookLayout": "Enum.ParticleFlipbookLayout.None",
+        "FlipbookMode": "Enum.ParticleFlipbookMode.Loop",
+        "FlipbookSizeX": 1,
+        "FlipbookSizeY": 1,
+        "FlipbookStartRandom": false,
+        "Lifetime": {
+          "Max": 1.25,
+          "Min": 1.25
+        },
+        "LightEmission": 0.25,
+        "LightInfluence": 1,
+        "LockedToPart": false,
+        "Orientation": "Enum.ParticleOrientation.FacingCamera",
+        "Rate": 1000,
+        "RotSpeed": {
+          "Max": 360,
+          "Min": -360
+        },
+        "Rotation": {
+          "Max": 180,
+          "Min": -180
+        },
+        "Sandboxed": false,
+        "Shape": "Enum.ParticleEmitterShape.Box",
+        "ShapeInOut": "Enum.ParticleEmitterShapeInOut.Outward",
+        "ShapePartial": 1,
+        "ShapeStyle": "Enum.ParticleEmitterShapeStyle.Volume",
+        "Size": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 10
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Speed": {
+          "Max": 77,
+          "Min": 77
+        },
+        "SpreadAngle": {
+          "X": 1000,
+          "Y": 1000
+        },
+        "Squash": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 0
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "Texture": "http://www.roblox.com/asset/?id=332655294",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=http://www.roblox.com/asset/?id=332655294)"
+        },
+        "TimeScale": 1,
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.8142079710960388
+            },
+            {
+              "Envelope": 0,
+              "Time": 0.8876309990882874,
+              "Value": 0.8524590134620667
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "VelocityInheritance": 0,
+        "WindAffectsDrag": false,
+        "ZOffset": 0
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/BeamPart4/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/BeamPart3.5/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/BeamPart4/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 0.7411760091781616,
+                "Hex": "#B5BDFF",
+                "R": 0.7098039984703064
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 0.7411760091781616,
+                "Hex": "#B5BDFF",
+                "R": 0.7098039984703064
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6867893287",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6867893287)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.5
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightThigh/Trail3",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightThigh/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightFoot/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909009111",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909009111)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.800000011920929
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightThigh/Trail2",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightThigh/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightFoot/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.30000001192092896,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909019306",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909019306)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.8374999761581421
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/RightThigh/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/RightThigh/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/RightFoot/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909014782",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909014782)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.824999988079071
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail1/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail1/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail5/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909014782",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909014782)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail1/Trail3",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail1/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail5/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909009111",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909009111)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9624999761581421
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail1/Trail2",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail1/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail5/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.30000001192092896,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909019306",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909019306)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail6/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail10/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail6/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909014782",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909014782)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail6/Trail3",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail10/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail6/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909009111",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909009111)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9624999761581421
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail6/Trail2",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail10/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail6/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.30000001192092896,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909019306",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909019306)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail11/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail11/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail13/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909014782",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909014782)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail11/Trail3",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail11/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail13/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909009111",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909009111)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9624999761581421
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail11/Trail2",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail11/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail13/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.30000001192092896,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909019306",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909019306)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail14/Trail3",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail14/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail15/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909009111",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909009111)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9624999761581421
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail14/Trail2",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail14/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail15/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.30000001192092896,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909019306",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909019306)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/Tail14/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/Tail14/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/Tail15/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 1,
+                "Hex": "#FFFFFF",
+                "R": 1
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.10000000149011612,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6909014782",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6909014782)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.9125000238418579
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    },
+    {
+      "class": "Trail",
+      "parentClass": "MeshPart",
+      "path": "Workspace/G14/BeamPart9/Trail",
+      "properties": {
+        "Archivable": true,
+        "Attachment0": {
+          "Ref": "Workspace/G14/BeamPart7/Attachment"
+        },
+        "Attachment1": {
+          "Ref": "Workspace/G14/BeamPart9/Attachment"
+        },
+        "Brightness": 1,
+        "Color": {
+          "Keypoints": [
+            {
+              "Time": 0,
+              "Value": {
+                "B": 1,
+                "G": 0.7411760091781616,
+                "Hex": "#B5BDFF",
+                "R": 0.7098039984703064
+              }
+            },
+            {
+              "Time": 1,
+              "Value": {
+                "B": 1,
+                "G": 0.7411760091781616,
+                "Hex": "#B5BDFF",
+                "R": 0.7098039984703064
+              }
+            }
+          ],
+          "Type": "ColorSequence"
+        },
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.10000000149011612,
+        "Sandboxed": false,
+        "Texture": "rbxassetid://6867893287",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://6867893287)"
+        },
+        "TextureLength": 1,
+        "TextureMode": "Enum.TextureMode.Stretch",
+        "Transparency": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 0.5
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        },
+        "WidthScale": {
+          "Keypoints": [
+            {
+              "Envelope": 0,
+              "Time": 0,
+              "Value": 1
+            },
+            {
+              "Envelope": 0,
+              "Time": 1,
+              "Value": 1
+            }
+          ],
+          "Type": "NumberSequence"
+        }
+      }
+    }
+  ],
+  "service": "Workspace"
+}
