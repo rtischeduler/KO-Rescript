@@ -121,7 +121,12 @@ jobs:
           [ "${{ inputs.include_defaults }}" = "true" ] && DEFAULTS=1
           rm -rf export
           lune run tools/export_tree place.rbxl export "${SEARCH:-player}" "$DEFAULTS"
+          lune run tools/export_names place.rbxl export
           cat export/summary.md >> "$GITHUB_STEP_SUMMARY"
+          {
+            echo ""
+            echo "Names-only tree of every instance: export/names.txt (indented) and export/names-index.txt (full paths)."
+          } >> "$GITHUB_STEP_SUMMARY"
           BIG=$(find export -type f -size +90M)
           if [ -n "$BIG" ]; then
             echo "Files over 90 MB cannot be committed to GitHub, compressing them:"
