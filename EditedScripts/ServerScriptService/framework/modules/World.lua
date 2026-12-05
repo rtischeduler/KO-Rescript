@@ -96,7 +96,7 @@ local function initDayNight()
 		ColorShift_Top = Color3.new(1, 0.75, 0.57),
 		ColorShift_Bottom = Color3.new(0.15, 0.15, 0.2),
 		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 14000,
-		Density = 0.3, AtmColor = Color3.new(0.7, 0.75, 0.85), Haze = 2,
+		Density = 0.1, AtmColor = Color3.new(0.7, 0.75, 0.85), Haze = 0.4,
 		Cloud = Color3.new(1, 1, 1),
 	}
 	local NIGHT = {
@@ -105,11 +105,11 @@ local function initDayNight()
 		ColorShift_Top = Color3.new(0.12, 0.15, 0.28),
 		ColorShift_Bottom = Color3.new(0.06, 0.07, 0.14),
 		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
-		Density = 0.4, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 3,
+		Density = 0.14, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 0.8,
 		Cloud = Color3.new(0.12, 0.12, 0.16),
 	}
 	local RAIN = {
-		FogEndMul = 0.85, DensityAdd = 0.05, HazeAdd = 0.4,
+		FogEndMul = 0.85, DensityAdd = 0.03, HazeAdd = 0.3,
 		FogColor = Color3.new(0.35, 0.37, 0.4),
 		AtmColor = Color3.new(0.4, 0.42, 0.45),
 		Cloud = Color3.new(0.15, 0.15, 0.18),
