@@ -30,6 +30,18 @@ local CARVE_OPTIONS = {
 	SplitApart = false,
 }
 local carving, debrisCount, smokeCount = 0, 0, 0
+
+-- Explosion sprite, values copied from the reference pull (ref/particles/Workspace.json ->
+-- Workspace/Part/ParticleEmitter). EXPLOSION_SIZE is that emitter's Size, scaled per building.
+local EXPLOSION_TEXTURE = "rbxassetid://9135699136"
+local EXPLOSION_SIZE = 30
+local EXPLOSION_LIFETIME = 3
+local EXPLOSION_SPEED = 1
+local EXPLOSION_FADE_START = 0.65 -- fraction of lifetime where the sprite starts fading out
+local EXPLOSION_DISTANCE = 700
+local MAX_EXPLOSIONS = 24
+local BEAM_BOOM_INTERVAL = 0.12
+local explosionCount = 0
 local carveDisabled = false
 local replaced = setmetatable({}, { __mode = "k" })
 
@@ -129,6 +141,7 @@ local function getState(building)
 		offset = CFrame.new(),
 		carves = 0,
 		lastCarve = 0,
+		lastBoom = 0,
 		carving = false,
 		mat = base.Material,
 		color = base.Color,
@@ -455,6 +468,76 @@ local function smokePuff(pos, scale, duration, rate, cap)
 	end)
 end
 
+-- One explosion sprite at pos. scale 1 = the reference's full 30 stud size.
+local function explosionFX(pos, scale)
+	if explosionCount >= MAX_EXPLOSIONS then return end
+	local cam = Workspace.CurrentCamera
+	if not cam or (cam.CFrame.Position - pos).Magnitude > EXPLOSION_DISTANCE then return end
+	explosionCount += 1
+	local att = Instance.new("Attachment")
+	att.Parent = Workspace.Terrain
+	att.WorldPosition = pos
+	local e = Instance.new("ParticleEmitter")
+	e.Texture = EXPLOSION_TEXTURE
+	e.Enabled = false
+	e.Rate = 0
+	e.Lifetime = NumberRange.new(EXPLOSION_LIFETIME, EXPLOSION_LIFETIME)
+	e.Speed = NumberRange.new(EXPLOSION_SPEED, EXPLOSION_SPEED)
+	e.SpreadAngle = Vector2.new(0, 0)
+	e.EmissionDirection = Enum.NormalId.Top
+	e.Orientation = Enum.ParticleOrientation.FacingCamera
+	e.Shape = Enum.ParticleEmitterShape.Box
+	e.Drag = 0
+	e.Acceleration = Vector3.zero
+	e.Rotation = NumberRange.new(0, 0)
+	e.RotSpeed = NumberRange.new(0, 0)
+	e.Brightness = 1
+	e.LightEmission = 0
+	e.LightInfluence = 1
+	e.LockedToPart = true
+	e.ZOffset = 0
+	e.Color = ColorSequence.new(Color3.new(1, 1, 1))
+	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale)
+	e.Transparency = NumberSequence.new({
+		NumberSequenceKeypoint.new(0, 0),
+		NumberSequenceKeypoint.new(EXPLOSION_FADE_START, 0),
+		NumberSequenceKeypoint.new(1, 1),
+	})
+	e.Parent = att
+	e:Emit(1)
+	task.delay(EXPLOSION_LIFETIME + 0.25, function()
+		explosionCount -= 1
+		att:Destroy()
+	end)
+end
+
+-- random point inside the building's footprint at fraction h (0 = ground, 1 = roof) of its height,
+-- carried along with the collapse pose so bursts stay on the falling building
+local function buildingPoint(s, h)
+	local local0 = (s.baseCF * CFrame.new(rand(-s.footW / 2, s.footW / 2) * 0.8, 0, rand(-s.footD / 2, s.footD / 2) * 0.8)).Position
+	local p0 = Vector3.new(local0.X, lerp(s.pivot.Y, s.topY, h), local0.Z)
+	return s.offset * p0
+end
+
+local function explosionScale(s)
+	return math.clamp(s.dustScale / 8, 0.35, 1.75)
+end
+
+-- bursts spread across a collapse; token check stops them if the building respawns
+local function collapseExplosions(s, duration, count, epoch, strength)
+	if not nearCamera(s.pivot) then return end
+	task.spawn(function()
+		local t0 = os.clock()
+		for i = 1, count do
+			if s.epoch ~= epoch or not s.base.Parent then return end
+			local p = (i - 1) / math.max(count - 1, 1)
+			explosionFX(buildingPoint(s, rand(0.05, 1 - p * 0.7)), explosionScale(s) * rand(0.55, 1) * strength * (0.7 + 0.5 * p))
+			local wait = t0 + duration * i / count - os.clock()
+			if wait > 0 then task.wait(wait) end
+		end
+	end)
+end
+
 local function spawnDebris(s, cf, size, out, cap, speed)
 	if debrisCount >= (cap or MAX_DEBRIS) then return end
 	debrisCount += 1
@@ -705,8 +788,18 @@ handlers.Hit = function(building, hp)
 end
 
 handlers.Carve = function(building, hitPos, isBeam, hp)
-	if carveDisabled then return end
 	local s = getState(building)
+	if s and isBeam == true and os.clock() - s.lastBoom >= BEAM_BOOM_INTERVAL then
+		s.lastBoom = os.clock()
+		local frac = math.clamp(1 - (hp or 100) / 100, 0, 1)
+		local scale = explosionScale(s) * (0.4 + 0.5 * frac)
+		local at = typeof(hitPos) == "Vector3" and hitPos or buildingPoint(s, rand(0.2, 0.9))
+		explosionFX(at, scale)
+		if frac > 0.5 then
+			explosionFX(at + Vector3.new(rand(-1, 1), rand(-1, 1), rand(-1, 1)) * scale * 12, scale * 0.7)
+		end
+	end
+	if carveDisabled then return end
 	if not s or not s.base:IsA("PartOperation") then return end
 	carve(s, typeof(hitPos) == "Vector3" and hitPos or nil, isBeam == true and "beam" or "hit", math.clamp(1 - (hp or 100) / 100, 0, 1))
 end
@@ -718,6 +811,7 @@ handlers.Half = function(building, fraction, angle, direction)
 	startAnim(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction), 1.6, 1.8, easeInOut)
 	dust(s, 25, 2)
 	collapseDust(s, 1.6, 0.55)
+	collapseExplosions(s, 1.6, 4, s.epoch, 0.8)
 end
 
 handlers.Destroy = function(building, direction, angle, useBaseSound)
@@ -737,12 +831,14 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 	local pose = s.pose
 	startAnim(s, pose.sink, pose.tx, pose.tz, RUMBLE_TIME, 2.6, easeLinear)
 	dust(s, 20, 2)
+	explosionFX(buildingPoint(s, rand(0.3, 0.9)), explosionScale(s) * 0.5)
 
 	task.delay(RUMBLE_TIME, function()
 		if s.epoch ~= epoch or not s.base.Parent then return end
 		startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
+		collapseExplosions(s, COLLAPSE_TIME, 12, epoch, 1)
 		task.spawn(function()
 			local steps = 6
 			for i = 1, steps do
@@ -762,6 +858,9 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			dust(s, 80, 5)
 			addJolt(s, 5, 0.9)
+			for _ = 1, 3 do
+				explosionFX(buildingPoint(s, rand(0, 0.25)), explosionScale(s) * rand(1, 1.3))
+			end
 		end)
 	end)
 end
