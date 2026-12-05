@@ -583,7 +583,7 @@ local function carve(s, hitPos, isBeam)
 			for _, w in s.windows do
 				if #jobs > 5 then break end
 				local src = s.cur[w]
-				if src ~= false and nearSpecs(src or w, specs, CFrame.new()) then table.insert(jobs, w) end
+				if src ~= false and nearSpecs(src or w, specs, s.offset) then table.insert(jobs, w) end
 			end
 			local results = {}
 			for _, orig in jobs do
