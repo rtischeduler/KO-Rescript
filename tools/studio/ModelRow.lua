@@ -5,12 +5,12 @@
 -- Re-running removes the previous row first. To remove it by hand: workspace.ModelRow:Destroy()
 
 ---------------------------------------------------------------- CONFIG
-local ALL_FROM = "Lighting/Models" -- place EVERY Model in this container; set to nil to use the MODELS list below
+local ALL_FROM = "Lighting.Models" -- place EVERY Model in this container; set to nil to use the MODELS list below
 local INTO_FOLDERS = true -- also take Models inside Folders that are inside ALL_FROM
 
 local MODELS = { -- used only when ALL_FROM = nil
 	-- bare names are searched in SOURCES below (first match wins, case-insensitive).
-	-- Use a full path to pick exactly one, e.g. "Lighting/KaijusUnused/Mothra".
+	-- Use a full path to pick exactly one, e.g. "Lighting.KaijusUnused.Mothra".
 	"GODZILLA 2014",
 	"HEISEI GODZILLA",
 	"KING GHIDORAH",
@@ -51,9 +51,18 @@ local function child(parent, name)
 	end
 end
 
+-- paths may use dots (Lighting.Models) or slashes (Lighting/Models); slashes win if both appear,
+-- which lets a name that contains a dot work: "Lighting/Shock4.1"
+local function segments(path)
+	local sep = path:find("/", 1, true) and "/" or "."
+	local out = {}
+	for seg in path:gmatch("[^" .. (sep == "." and "%." or sep) .. "]+") do table.insert(out, seg) end
+	return out
+end
+
 local function resolve(path)
 	local cur = game
-	for seg in path:gmatch("[^/]+") do
+	for _, seg in segments(path) do
 		cur = cur and child(cur, seg)
 		if not cur then return nil end
 	end
@@ -71,7 +80,10 @@ end
 
 -- shown when ALL_FROM is missing: what is in its parent, and anything named like its last segment
 local function explainMissing(path)
-	local parentPath, last = path:match("^(.*)/([^/]+)$")
+	local segs = segments(path)
+	local last = segs[#segs]
+	table.remove(segs)
+	local parentPath = #segs > 0 and table.concat(segs, "/") or nil
 	local parent = parentPath and resolve(parentPath) or game
 	local lines = { ("%s not found in this place."):format(path) }
 	if parent then
@@ -114,7 +126,7 @@ local function findByName(name)
 end
 
 local function find(entry)
-	if entry:find("/") then
+	if entry:find("/", 1, true) or entry:find(".", 1, true) and resolve(entry) then
 		local inst = resolve(entry)
 		return inst and inst:IsA("Model") and inst or nil
 	end
