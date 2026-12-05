@@ -1060,7 +1060,7 @@ local function initBuilding()
 			local nowc = os.clock()
 			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
 				lastCarve = nowc
-				fireBuildingFX("Carve", building, hitPos, isBeam == true)
+				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value)
 			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker > 0.35 then
 				lastFlicker = os.clock()

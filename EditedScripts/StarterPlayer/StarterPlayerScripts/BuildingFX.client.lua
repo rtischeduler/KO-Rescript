@@ -17,8 +17,8 @@ local DARK = Color3.new(0, 0, 0)
 
 local CARVE_DISTANCE = 260
 local SMOKE_DISTANCE = 450
-local MAX_CARVES = 8
-local MAX_DEBRIS = 36
+local MAX_CARVES = 14
+local MAX_DEBRIS = 40
 local MAX_SMOKE = 10
 local CARVE_COOLDOWN = 0.35
 local DEBRIS_LIFE = 2
@@ -398,7 +398,9 @@ local function throwChunks(s, count)
 	for _ = 1, count do
 		local chunk = Instance.new("Part")
 		chunk.Name = "CollapseChunk"
-		chunk.Size = Vector3.new(rand(0.8, 2.8), rand(0.8, 2.8), rand(0.8, 2.8))
+		local k = math.clamp(s.dustScale * 0.35, 1, 4)
+		chunk.Size = Vector3.new(rand(0.8, 2.8) * k, rand(0.8, 2.8) * k, rand(0.8, 2.8) * k)
+		local startSize = chunk.Size
 		chunk.Material = Enum.Material.CorrodedMetal
 		chunk.Color = s.base.Color
 		chunk.CanTouch = false
@@ -409,16 +411,17 @@ local function throwChunks(s, count)
 		chunk.Parent = Workspace
 		chunk.AssemblyLinearVelocity = Vector3.new(rand(-1, 1), rand(0.4, 1.2), rand(-1, 1)).Unit * rand(18, 45)
 		chunk.AssemblyAngularVelocity = Vector3.new(rand(-8, 8), rand(-8, 8), rand(-8, 8))
-		local life = rand(2, 2.8)
-		task.delay(life - 1, function()
-			if chunk.Parent then TweenService:Create(chunk, TweenInfo.new(1), { Transparency = 1 }):Play() end
+		task.delay(DEBRIS_SHRINK_AT, function()
+			if chunk.Parent then
+				TweenService:Create(chunk, TweenInfo.new(DEBRIS_LIFE - DEBRIS_SHRINK_AT - 0.05, Enum.EasingStyle.Quad, Enum.EasingDirection.In), { Size = startSize * 0.05 }):Play()
+			end
 		end)
-		Debris:AddItem(chunk, life)
+		Debris:AddItem(chunk, DEBRIS_LIFE)
 	end
 end
 
-local function smokePuff(pos, scale, duration, rate)
-	if smokeCount >= MAX_SMOKE then return end
+local function smokePuff(pos, scale, duration, rate, cap)
+	if smokeCount >= (cap or MAX_SMOKE) then return end
 	smokeCount += 1
 	local att = Instance.new("Attachment")
 	att.Parent = Workspace.Terrain
@@ -453,8 +456,8 @@ local function smokePuff(pos, scale, duration, rate)
 	end)
 end
 
-local function spawnDebris(s, cf, size, out)
-	if debrisCount >= MAX_DEBRIS then return end
+local function spawnDebris(s, cf, size, out, cap, speed)
+	if debrisCount >= (cap or MAX_DEBRIS) then return end
 	debrisCount += 1
 	local chunk = Instance.new("Part")
 	chunk.Name = "CollapseChunk"
@@ -466,7 +469,7 @@ local function spawnDebris(s, cf, size, out)
 	pcall(function() chunk.CollisionGroup = DEBRIS_GROUP end)
 	chunk.CFrame = cf
 	chunk.Parent = Workspace
-	chunk.AssemblyLinearVelocity = (out * rand(6, 16)) + Vector3.new(rand(-3, 3), rand(2, 8), rand(-3, 3))
+	chunk.AssemblyLinearVelocity = (out * rand(6, 16) * (speed or 1)) + Vector3.new(rand(-3, 3), rand(2, 8), rand(-3, 3))
 	chunk.AssemblyAngularVelocity = Vector3.new(rand(-6, 6), rand(-6, 6), rand(-6, 6))
 	task.delay(DEBRIS_SHRINK_AT, function()
 		if chunk.Parent then
@@ -479,30 +482,41 @@ local function spawnDebris(s, cf, size, out)
 	end)
 end
 
-local function makeSpecs(s, hitPos, isBeam)
-	local cf, size = s.baseCF, s.base.Size
-	local h = size / 2
-	local lp
-	if hitPos then
-		lp = cf:PointToObjectSpace(hitPos)
-	else
-		lp = Vector3.new(rand(-h.X, h.X), rand(-h.Y * 0.3, h.Y), rand(-h.Z, h.Z))
-	end
+local function surfacePoint(h, lp)
 	lp = Vector3.new(math.clamp(lp.X, -h.X, h.X), math.clamp(lp.Y, -h.Y, h.Y), math.clamp(lp.Z, -h.Z, h.Z))
-	local normal
 	if h.X - math.abs(lp.X) < h.Z - math.abs(lp.Z) then
 		local sg = lp.X >= 0 and 1 or -1
-		lp = Vector3.new(sg * h.X, lp.Y, lp.Z)
-		normal = Vector3.new(sg, 0, 0)
-	else
-		local sg = lp.Z >= 0 and 1 or -1
-		lp = Vector3.new(lp.X, lp.Y, sg * h.Z)
-		normal = Vector3.new(0, 0, sg)
+		return Vector3.new(sg * h.X, lp.Y, lp.Z), Vector3.new(sg, 0, 0)
 	end
-	local r = math.clamp(math.min(size.X, size.Z) * 0.16, 2, 10) * (isBeam and 1.25 or 1)
-	local worldOut = cf:VectorToWorldSpace(normal)
+	local sg = lp.Z >= 0 and 1 or -1
+	return Vector3.new(lp.X, lp.Y, sg * h.Z), Vector3.new(0, 0, sg)
+end
+
+local function makeSpecs(s, hitPos, mode, frac)
+	local cf, size = s.baseCF, s.base.Size
+	local h = size / 2
+	local function randomLocal()
+		return Vector3.new(rand(-h.X, h.X), rand(-h.Y * 0.6, h.Y), rand(-h.Z, h.Z))
+	end
 	local specs = {}
-	for i = 1, isBeam and 3 or 1 do
+	if mode == "final" then
+		local r = math.clamp(math.min(size.X, size.Z) * 0.3, 4, 20)
+		for _ = 1, 6 do
+			local lp, normal = surfacePoint(h, randomLocal())
+			lp = Vector3.new(lp.X, rand(-h.Y * 0.7, h.Y * 0.9), lp.Z)
+			table.insert(specs, {
+				cf = cf * CFrame.new(lp - normal * r * 0.4) * CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6)),
+				size = Vector3.new(r * rand(1.2, 2.2), r * rand(1.2, 2.2), r * rand(1.2, 2.2)),
+				out = cf:VectorToWorldSpace(normal),
+			})
+		end
+		return specs
+	end
+	local lp, normal = surfacePoint(h, hitPos and cf:PointToObjectSpace(hitPos) or randomLocal())
+	local beam = mode == "beam"
+	local r = math.clamp(math.min(size.X, size.Z) * 0.24, 3, 16) * (beam and (1.2 + frac * 0.9) or 1)
+	local worldOut = cf:VectorToWorldSpace(normal)
+	for i = 1, beam and (3 + math.floor(frac * 2.99)) or 1 do
 		local jitter = i == 1 and Vector3.zero or Vector3.new(rand(-1, 1), rand(-1, 1), rand(-1, 1)) * r * 1.4
 		table.insert(specs, {
 			cf = cf * CFrame.new(lp + jitter - normal * r * 0.4) * CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6)),
@@ -556,28 +570,42 @@ local function subtractOne(s, orig, cutters)
 	return new, cur, src
 end
 
-local function carve(s, hitPos, isBeam)
-	if carveDisabled or s.carving or carving >= 1 or s.carves >= MAX_CARVES then return end
-	if os.clock() - s.lastCarve < CARVE_COOLDOWN then return end
-	if s.building:GetAttribute("FXState") == "Destroyed" then return end
+local function carve(s, hitPos, mode, frac)
+	if carveDisabled then return end
+	local final = mode == "final"
+	local beam = mode == "beam"
+	if not final then
+		if s.carving or carving >= 1 or s.carves >= MAX_CARVES then return end
+		if os.clock() - s.lastCarve < (beam and 0.22 or CARVE_COOLDOWN) then return end
+		if s.building:GetAttribute("FXState") == "Destroyed" then return end
+	end
 	local cam = Workspace.CurrentCamera
 	if not cam or (cam.CFrame.Position - s.basePos).Magnitude > CARVE_DISTANCE then return end
 
 	s.lastCarve = os.clock()
-	s.carving = true
-	carving += 1
 	local epoch = s.epoch
-	local specs = makeSpecs(s, hitPos, isBeam)
-	local cutters = {}
-	for _, sp in specs do
-		local c = Instance.new("Part")
-		c.Anchored = true
-		c.Size = sp.size
-		c.CFrame = s.offset * sp.cf
-		table.insert(cutters, c)
-	end
+	local specs = makeSpecs(s, hitPos, mode, frac or 0)
+	if not final then s.carving = true; carving += 1 end
 
 	task.spawn(function()
+		if final then
+			local waited = 0
+			while s.carving and waited < 20 do
+				task.wait(0.05)
+				waited += 1
+			end
+			if s.epoch ~= epoch then return end
+			s.carving = true
+			carving += 1
+		end
+		local cutters = {}
+		for _, sp in specs do
+			local c = Instance.new("Part")
+			c.Anchored = true
+			c.Size = sp.size
+			c.CFrame = s.offset * sp.cf
+			table.insert(cutters, c)
+		end
 		local ok, err = pcall(function()
 			local jobs = { s.base }
 			for _, w in s.windows do
@@ -607,16 +635,18 @@ local function carve(s, hitPos, isBeam)
 		end
 		if s.epoch ~= epoch then return end
 
-		local smokeOk = nearCamera(s.basePos) and (Workspace.CurrentCamera.CFrame.Position - s.basePos).Magnitude <= SMOKE_DISTANCE
-		for i, sp in specs do
+		local smokeOk = (cam.CFrame.Position - s.basePos).Magnitude <= SMOKE_DISTANCE
+		local debrisCap = final and MAX_DEBRIS + 30 or MAX_DEBRIS
+		local smokeCap = final and MAX_SMOKE + 8 or MAX_SMOKE
+		for _, sp in specs do
 			local wcf = s.offset * sp.cf
 			if smokeOk then
-				smokePuff(wcf.Position, s.dustScale * (isBeam and 0.7 or 0.5), isBeam and 5 or 2.5, isBeam and 30 or 12)
+				smokePuff(wcf.Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 6 or beam and 5 or 2.5, final and 40 or beam and 30 or 12, smokeCap)
 			end
-			spawnDebris(s, wcf, sp.size * 0.8, sp.out)
-			if isBeam then
+			spawnDebris(s, wcf, sp.size, sp.out, debrisCap, final and 1.6 or 1)
+			if beam or final then
 				for _ = 1, 2 do
-					spawnDebris(s, wcf * CFrame.new(rand(-2, 2), rand(-2, 2), rand(-2, 2)), sp.size * rand(0.3, 0.5), sp.out)
+					spawnDebris(s, wcf * CFrame.new(rand(-2, 2), rand(-2, 2), rand(-2, 2)), sp.size * rand(0.4, 0.65), sp.out, debrisCap, final and 1.6 or 1)
 				end
 			end
 		end
@@ -674,11 +704,11 @@ handlers.Hit = function(building, hp)
 	dust(s, 6, 1)
 end
 
-handlers.Carve = function(building, hitPos, isBeam)
+handlers.Carve = function(building, hitPos, isBeam, hp)
 	if carveDisabled then return end
 	local s = getState(building)
 	if not s or not s.base:IsA("PartOperation") then return end
-	carve(s, typeof(hitPos) == "Vector3" and hitPos or nil, isBeam == true)
+	carve(s, typeof(hitPos) == "Vector3" and hitPos or nil, isBeam == true and "beam" or "hit", math.clamp(1 - (hp or 100) / 100, 0, 1))
 end
 
 handlers.Half = function(building, fraction, angle, direction)
@@ -713,6 +743,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 		startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
+		carve(s, nil, "final", 1)
 		task.spawn(function()
 			local t0 = os.clock()
 			while s.epoch == epoch and s.base.Parent and os.clock() - t0 < COLLAPSE_TIME do
