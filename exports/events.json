@@ -1,5 +1,5 @@
 {
-  "count": 409,
+  "count": 414,
   "events": [
     {
       "path": "Lighting/KaijusUnused/Behemoth/CharacterScripts/AnimEvents/Attack1Event",
@@ -352,7 +352,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Roar1",
@@ -1099,7 +1099,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Roar1",
@@ -1172,7 +1172,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Roar1",
@@ -1437,7 +1437,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "Lighting/Peak /GODZILLA 2014/CharacterScripts/Roar1",
@@ -1547,7 +1547,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Roar1",
@@ -1642,7 +1642,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ReplicatedStorage/ModifyStat",
@@ -1784,7 +1784,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/ANGUIRUS [FREE]/CharacterScripts/Roar1",
@@ -1857,7 +1857,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/BIOLLANTE/CharacterScripts/Roar1",
@@ -1930,7 +1930,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/BURNING GODZILLA/CharacterScripts/Roar1",
@@ -2071,7 +2071,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Evo shin/CharacterScripts/Roar1",
@@ -2144,7 +2144,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/FEMALE MUTO/CharacterScripts/Roar1",
@@ -2228,7 +2228,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/FINAL WARS GODZILLA/CharacterScripts/Roar1",
@@ -2301,7 +2301,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/FROSTBITE GODZILLA/CharacterScripts/Roar1",
@@ -2388,7 +2388,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/GIGAN/CharacterScripts/Roar1",
@@ -2461,7 +2461,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/GODZILLA 2014/CharacterScripts/Roar1",
@@ -2520,7 +2520,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/GOJIRA [FREE]/CharacterScripts/Roar1",
@@ -2655,7 +2655,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/HEISEI GODZILLA/CharacterScripts/Roar1",
@@ -2728,7 +2728,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Candy Corn Space Godzilla/CharacterScripts/Roar1",
@@ -2801,7 +2801,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Decaying Muto/CharacterScripts/Roar1",
@@ -2874,7 +2874,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/ENTITY/CharacterScripts/Roar1",
@@ -2947,7 +2947,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/CharacterScripts/Roar1",
@@ -3006,7 +3006,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Ghost Gojira/CharacterScripts/Roar1",
@@ -3079,7 +3079,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /CharacterScripts/Roar1",
@@ -3152,7 +3152,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Headless Female Muto/CharacterScripts/Roar1",
@@ -3225,7 +3225,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Hellfire Rodan/CharacterScripts/Roar1",
@@ -3298,7 +3298,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/Pumpkin Biollante/CharacterScripts/Roar1",
@@ -3357,7 +3357,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Halloween/RED/CharacterScripts/Roar1",
@@ -3416,7 +3416,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/KING GHIDORAH/CharacterScripts/Attack",
@@ -3459,7 +3459,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/KING GHIDORAH/CharacterScripts/Roar1",
@@ -3532,7 +3532,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/KIRYU/CharacterScripts/Roar1",
@@ -3605,7 +3605,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/LOTZIGAN/CharacterScripts/Roar1",
@@ -3678,7 +3678,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/MALE MUTO/CharacterScripts/Roar1",
@@ -3749,7 +3749,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/MOTHRA/CharacterScripts/Attack",
@@ -3792,7 +3792,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/MOTHRA/CharacterScripts/Roar1",
@@ -3865,7 +3865,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/Munto/CharacterScripts/Roar1",
@@ -3938,7 +3938,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/SHIN FORM 3/CharacterScripts/Attack",
@@ -3981,7 +3981,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/SHIN FORM 3/CharacterScripts/Roar1",
@@ -4065,7 +4065,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/SHIN GOJIRA/CharacterScripts/Roar1",
@@ -4138,7 +4138,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/SPACE GODZILLA/CharacterScripts/Roar1",
@@ -4211,7 +4211,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/THERMONUCLEAR GODZILLA/CharacterScripts/Roar1",
@@ -4295,7 +4295,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/TITANUS BEHEMOTH/CharacterScripts/Roar1",
@@ -4368,7 +4368,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/TITANUS GHIDORAH/CharacterScripts/Roar1",
@@ -4441,7 +4441,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/TITANUS GOJIRA/CharacterScripts/Roar1",
@@ -4514,7 +4514,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/TITANUS MOSURA/CharacterScripts/Roar1",
@@ -4587,7 +4587,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/TITANUS RODAN/CharacterScripts/Roar1",
@@ -4660,7 +4660,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/UNCMINILLA/CharacterScripts/Roar1",
@@ -4733,7 +4733,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/VOLCANIC BIOLLANTE/CharacterScripts/Roar1",
@@ -4758,6 +4758,75 @@
         "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Roar2/Roar2Script",
         "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Roar2/Roar2Script",
         "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Roar2/Roar2Script",
+        "ReplicatedStorage/ChargeManager",
+        "ReplicatedStorage/CooldownManager",
+        "ReplicatedStorage/KOSettings",
+        "StarterGui/GameGui/MainFrame/Interface/Backpack/BackpackScript"
+      ],
+      "reference_count": 8
+    },
+    {
+      "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Attack",
+      "class": "RemoteEvent",
+      "referenced_by": [
+        "ReplicatedStorage/ChargeManager",
+        "ReplicatedStorage/CooldownManager",
+        "ReplicatedStorage/KOSettings",
+        "ServerScriptService/framework/modules/Combat",
+        "StarterGui/GameGui/MainFrame/Interface/Backpack/BackpackScript"
+      ],
+      "reference_count": 5
+    },
+    {
+      "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Attack2",
+      "class": "RemoteEvent",
+      "referenced_by": [
+        "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Beam/ServerScript",
+        "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Beam/ServerScript",
+        "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Beam/ServerScript",
+        "ReplicatedStorage/ChargeManager",
+        "ReplicatedStorage/CooldownManager",
+        "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript",
+        "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Beam/ServerScript",
+        "ReplicatedStorage/KOSettings",
+        "ServerScriptService/framework/modules/Combat",
+        "ServerStorage/TITANUS GHIDORAH/CharacterScripts/Beam/ServerScript"
+      ],
+      "reference_count": 11
+    },
+    {
+      "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Attack3",
+      "class": "RemoteEvent",
+      "referenced_by": [
+        "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack3/ServerScript",
+        "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack3/ServerScript",
+        "ReplicatedStorage/ChargeManager",
+        "ReplicatedStorage/CooldownManager",
+        "ReplicatedStorage/KOSettings",
+        "ServerStorage/TITANUS GHIDORAH/CharacterScripts/Attack3/ServerScript",
+        "StarterGui/GameGui/MainFrame/Interface/Backpack/BackpackScript"
+      ],
+      "reference_count": 7
+    },
+    {
+      "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Attack4",
+      "class": "RemoteEvent",
+      "referenced_by": [
+        "ReplicatedStorage/ChargeManager",
+        "ReplicatedStorage/CooldownManager",
+        "ReplicatedStorage/KOSettings",
+        "StarterGui/GameGui/MainFrame/Interface/Backpack/BackpackScript"
+      ],
+      "reference_count": 4
+    },
+    {
+      "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Roar1",
+      "class": "RemoteEvent",
+      "referenced_by": [
+        "Lighting/KaijusUnused/FireGodzilla/ROAR1",
+        "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Roar1/Roar1Script",
+        "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Roar1/Roar1Script",
+        "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Roar1/Roar1Script",
         "ReplicatedStorage/ChargeManager",
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/KOSettings",
@@ -4806,7 +4875,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/Kaijus/thedenis/CharacterScripts/Roar1",
@@ -4879,7 +4948,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "ServerStorage/TITANUS GHIDORAH/CharacterScripts/Roar1",
@@ -4938,7 +5007,7 @@
         "ReplicatedStorage/CooldownManager",
         "ReplicatedStorage/FINAL WARS GODZILLA/CharacterScripts/Attack3/ServerScript"
       ],
-      "reference_count": 16
+      "reference_count": 17
     },
     {
       "path": "Workspace/Boss/REDBOSS/CharacterScripts/Roar1",

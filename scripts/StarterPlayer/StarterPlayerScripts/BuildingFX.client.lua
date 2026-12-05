@@ -23,6 +23,12 @@ local MAX_SMOKE = 10
 local CARVE_COOLDOWN = 0.35
 local DEBRIS_LIFE = 2
 local DEBRIS_SHRINK_AT = 0.45
+local LEFTOVER_SPREAD = 1.35
+local LEFTOVER_HEIGHT = 0.22
+local LEFTOVER_MIN_H = 1.2
+local LEFTOVER_MAX_H = 6
+local LEFTOVER_START = 0.15
+local LEFTOVER_GROW = COLLAPSE_TIME + 0.6
 local CARVE_OPTIONS = {
 	CollisionFidelity = Enum.CollisionFidelity.Box,
 	RenderFidelity = Enum.RenderFidelity.Automatic,
@@ -30,11 +36,27 @@ local CARVE_OPTIONS = {
 	SplitApart = false,
 }
 local carving, debrisCount, smokeCount = 0, 0, 0
+
+-- Explosion sprite, values copied from the reference pull (ref/particles/Workspace.json ->
+-- Workspace/Part/ParticleEmitter). EXPLOSION_SIZE is that emitter's Size, scaled per building.
+local EXPLOSION_TEXTURE = "rbxassetid://9135699136"
+local EXPLOSION_SIZE = 55
+local EXPLOSION_SIZE_VARIANCE = 0.25 -- each explosion is randomly +/- this fraction of its size
+local EXPLOSION_LIFETIME = 3
+local EXPLOSION_SPEED = 1
+local EXPLOSION_DISTANCE = 700
+local MAX_EXPLOSIONS = 56
+local BEAM_BOOM_INTERVAL = 0.08
+local explosionCount = 0
 local carveDisabled = false
 local replaced = setmetatable({}, { __mode = "k" })
 
 local SFX_COLLAPSE = "rbxassetid://127181227297856"
-local SFX_BUILDING_HITS = { "rbxassetid://138817960173178", "rbxassetid://104781713803672" }
+local SFX_BUILDING_HITS = { "rbxassetid://138817960173178", "rbxassetid://104781713803672", "rbxassetid://9116546325" }
+local SFX_BEAM_DESTROY = "rbxassetid://107951013957044"
+local SFX_BEAM_DESTROY_VOLUME = 1
+local PITCH_VARIANCE_COLLAPSE = 0.08 -- collapse sound plays at 1 +/- this
+local PITCH_VARIANCE_BEAM_DESTROY = 0.12
 local SFX_FLICKER = "rbxassetid://5948753051"
 local SFX_COLLAPSE_VOLUME = 1
 local SFX_HIT_VOLUME = 0.8
@@ -61,12 +83,15 @@ local function nearCamera(position)
 	return camera ~= nil and (camera.CFrame.Position - position).Magnitude <= FX_DISTANCE
 end
 
-local function playOneShot(parent, soundId, volume, lifetime)
+local function pitchVar(variance) return 1 + (math.random() * 2 - 1) * variance end
+
+local function playOneShot(parent, soundId, volume, lifetime, pitch)
 	if not parent or not parent.Parent then return end
 	local s = Instance.new("Sound")
 	s.SoundId = soundId
 	s.Volume = volume
 	s.RollOffMaxDistance = 400
+	s.PlaybackSpeed = pitch or 1
 	s.Parent = parent
 	s:Play()
 	Debris:AddItem(s, lifetime or 8)
@@ -114,12 +139,32 @@ local function getState(building)
 	end
 	if #parts == 0 then return nil end
 
+	local leftovers = {}
+	for _, c in building:GetChildren() do
+		if c:IsA("BasePart") and c.Name:lower():find("leftover") then
+			local size, cf = c.Size, c.CFrame
+			local h = math.clamp(size.Y * LEFTOVER_HEIGHT, math.min(LEFTOVER_MIN_H, size.Y), LEFTOVER_MAX_H)
+			local bottom = cf.Position.Y - size.Y / 2
+			table.insert(leftovers, {
+				part = c,
+				size = size,
+				cf = cf,
+				flatSize = Vector3.new(size.X * LEFTOVER_SPREAD, h, size.Z * LEFTOVER_SPREAD),
+				flatCF = cf.Rotation + Vector3.new(cf.Position.X, bottom + h / 2, cf.Position.Z),
+				startSize = Vector3.new(size.X * LEFTOVER_START, h * 0.3, size.Z * LEFTOVER_START),
+				startCF = cf.Rotation + Vector3.new(cf.Position.X, bottom + h * 0.15, cf.Position.Z),
+				tweens = {},
+			})
+		end
+	end
+
 	local basePos = base.Position
 	local footW, footD = base.Size.X, base.Size.Z
 	local s = {
 		building = building,
 		base = base,
 		parts = parts,
+		leftovers = leftovers,
 		origCFs = origCFs,
 		origCFs0 = table.clone(origCFs),
 		slot = slot,
@@ -129,6 +174,7 @@ local function getState(building)
 		offset = CFrame.new(),
 		carves = 0,
 		lastCarve = 0,
+		lastBoom = 0,
 		carving = false,
 		mat = base.Material,
 		color = base.Color,
@@ -150,6 +196,40 @@ local function getState(building)
 	}
 	states[building] = s
 	return s
+end
+
+local function stopLeftovers(s)
+	for _, l in s.leftovers do
+		for _, t in l.tweens do t:Cancel() end
+		table.clear(l.tweens)
+	end
+end
+
+local function setLeftovers(s, mode)
+	stopLeftovers(s)
+	for _, l in s.leftovers do
+		if l.part.Parent then
+			if mode == "start" then
+				l.part.Size, l.part.CFrame = l.startSize, l.startCF
+			elseif mode == "flat" then
+				l.part.Size, l.part.CFrame = l.flatSize, l.flatCF
+			else
+				l.part.Size, l.part.CFrame = l.size, l.cf
+			end
+		end
+	end
+end
+
+local function spreadLeftovers(s)
+	stopLeftovers(s)
+	for _, l in s.leftovers do
+		if l.part.Parent then
+			local info = TweenInfo.new(LEFTOVER_GROW * rand(0.9, 1.1), Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local t = TweenService:Create(l.part, info, { Size = l.flatSize, CFrame = l.flatCF })
+			table.insert(l.tweens, t)
+			t:Play()
+		end
+	end
 end
 
 local function apply(s, sx, sy, sz, rx, rz)
@@ -455,6 +535,85 @@ local function smokePuff(pos, scale, duration, rate, cap)
 	end)
 end
 
+-- One explosion sprite at pos. scale 1 = the reference's full 30 stud size.
+local function explosionFX(pos, scale)
+	if explosionCount >= MAX_EXPLOSIONS then return end
+	local cam = Workspace.CurrentCamera
+	if not cam or (cam.CFrame.Position - pos).Magnitude > EXPLOSION_DISTANCE then return end
+	explosionCount += 1
+	local att = Instance.new("Attachment")
+	att.Parent = Workspace.Terrain
+	att.WorldPosition = pos
+	local e = Instance.new("ParticleEmitter")
+	e.Texture = EXPLOSION_TEXTURE
+	e.Enabled = false
+	e.Rate = 0
+	e.Lifetime = NumberRange.new(EXPLOSION_LIFETIME, EXPLOSION_LIFETIME)
+	e.Speed = NumberRange.new(EXPLOSION_SPEED, EXPLOSION_SPEED)
+	e.SpreadAngle = Vector2.new(0, 0)
+	e.EmissionDirection = Enum.NormalId.Top
+	e.Orientation = Enum.ParticleOrientation.FacingCamera
+	e.Shape = Enum.ParticleEmitterShape.Box
+	e.Drag = 0
+	e.Acceleration = Vector3.zero
+	e.Rotation = NumberRange.new(0, 0)
+	e.RotSpeed = NumberRange.new(0, 0)
+	e.Brightness = 1
+	e.LightEmission = 0
+	e.LightInfluence = 1
+	e.LockedToPart = true
+	e.ZOffset = 0
+	e.Squash = NumberSequence.new(0)
+	e.TimeScale = 1
+	e.VelocityInheritance = 0
+	e.WindAffectsDrag = false
+	e.ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume
+	e.ShapeInOut = Enum.ParticleEmitterShapeInOut.Outward
+	e.ShapePartial = 1
+	-- the texture is a 1024x1024 8x8 flipbook sheet: play its 64 frames once over each particle's life
+	e.FlipbookLayout = Enum.ParticleFlipbookLayout.Grid8x8
+	e.FlipbookMode = Enum.ParticleFlipbookMode.OneShot
+	e.FlipbookFramerate = NumberRange.new(1, 1)
+	e.FlipbookStartRandom = false
+	e.FlipbookBlendFrames = true
+	e.Color = ColorSequence.new(Color3.new(1, 1, 1))
+	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale * rand(1 - EXPLOSION_SIZE_VARIANCE, 1 + EXPLOSION_SIZE_VARIANCE))
+	e.Transparency = NumberSequence.new(0)
+	e.Parent = att
+	e:Emit(1)
+	task.delay(EXPLOSION_LIFETIME + 0.25, function()
+		explosionCount -= 1
+		att:Destroy()
+	end)
+end
+
+-- random point inside the building's footprint at fraction h (0 = ground, 1 = roof) of its height,
+-- carried along with the collapse pose so bursts stay on the falling building
+local function buildingPoint(s, h)
+	local local0 = (s.baseCF * CFrame.new(rand(-s.footW / 2, s.footW / 2) * 0.8, 0, rand(-s.footD / 2, s.footD / 2) * 0.8)).Position
+	local p0 = Vector3.new(local0.X, lerp(s.pivot.Y, s.topY, h), local0.Z)
+	return s.offset * p0
+end
+
+local function explosionScale(s)
+	return math.clamp(s.dustScale / 8, 0.35, 1.75)
+end
+
+-- bursts spread across a collapse; token check stops them if the building respawns
+local function collapseExplosions(s, duration, count, epoch, strength)
+	if not nearCamera(s.pivot) then return end
+	task.spawn(function()
+		local t0 = os.clock()
+		for i = 1, count do
+			if s.epoch ~= epoch or not s.base.Parent then return end
+			local p = (i - 1) / math.max(count - 1, 1)
+			explosionFX(buildingPoint(s, rand(0.05, 1 - p * 0.7)), explosionScale(s) * rand(0.55, 1) * strength * (0.7 + 0.5 * p))
+			local wait = t0 + duration * i / count - os.clock()
+			if wait > 0 then task.wait(wait) end
+		end
+	end)
+end
+
 local function spawnDebris(s, cf, size, out, cap, speed)
 	if debrisCount >= (cap or MAX_DEBRIS) then return end
 	debrisCount += 1
@@ -705,8 +864,18 @@ handlers.Hit = function(building, hp)
 end
 
 handlers.Carve = function(building, hitPos, isBeam, hp)
-	if carveDisabled then return end
 	local s = getState(building)
+	if s and isBeam == true and os.clock() - s.lastBoom >= BEAM_BOOM_INTERVAL then
+		s.lastBoom = os.clock()
+		local frac = math.clamp(1 - (hp or 100) / 100, 0, 1)
+		local scale = explosionScale(s) * (0.4 + 0.5 * frac)
+		local at = typeof(hitPos) == "Vector3" and hitPos or buildingPoint(s, rand(0.2, 0.9))
+		explosionFX(at, scale)
+		if frac > 0.5 then
+			explosionFX(at + Vector3.new(rand(-1, 1), rand(-1, 1), rand(-1, 1)) * scale * 12, scale * 0.7)
+		end
+	end
+	if carveDisabled then return end
 	if not s or not s.base:IsA("PartOperation") then return end
 	carve(s, typeof(hitPos) == "Vector3" and hitPos or nil, isBeam == true and "beam" or "hit", math.clamp(1 - (hp or 100) / 100, 0, 1))
 end
@@ -718,31 +887,40 @@ handlers.Half = function(building, fraction, angle, direction)
 	startAnim(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction), 1.6, 1.8, easeInOut)
 	dust(s, 25, 2)
 	collapseDust(s, 1.6, 0.55)
+	collapseExplosions(s, 1.6, 12, s.epoch, 0.8)
 end
 
-handlers.Destroy = function(building, direction, angle, useBaseSound)
+handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 	local s = getState(building)
 	if not s then return end
 	s.epoch += 1
 	local epoch = s.epoch
 	corrodeCarved(s)
+	setLeftovers(s, "start")
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if useBaseSound and sound then
+		sound.PlaybackSpeed = pitchVar(PITCH_VARIANCE_COLLAPSE)
 		sound:Play()
 	elseif nearCamera(s.pivot) then
-		playOneShot(s.base, SFX_COLLAPSE, SFX_COLLAPSE_VOLUME, 12)
+		playOneShot(s.base, SFX_COLLAPSE, SFX_COLLAPSE_VOLUME, 12, pitchVar(PITCH_VARIANCE_COLLAPSE))
+	end
+	if byBeam and nearCamera(s.pivot) then
+		playOneShot(s.base, SFX_BEAM_DESTROY, SFX_BEAM_DESTROY_VOLUME, 12, pitchVar(PITCH_VARIANCE_BEAM_DESTROY))
 	end
 
 	local pose = s.pose
 	startAnim(s, pose.sink, pose.tx, pose.tz, RUMBLE_TIME, 2.6, easeLinear)
 	dust(s, 20, 2)
+	explosionFX(buildingPoint(s, rand(0.3, 0.9)), explosionScale(s) * 0.5)
 
 	task.delay(RUMBLE_TIME, function()
 		if s.epoch ~= epoch or not s.base.Parent then return end
 		startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
+		spreadLeftovers(s)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
+		collapseExplosions(s, COLLAPSE_TIME, 34, epoch, 1)
 		task.spawn(function()
 			local steps = 6
 			for i = 1, steps do
@@ -762,6 +940,9 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			dust(s, 80, 5)
 			addJolt(s, 5, 0.9)
+			for _ = 1, 5 do
+				explosionFX(buildingPoint(s, rand(0, 0.25)), explosionScale(s) * rand(1, 1.3))
+			end
 		end)
 	end)
 end
@@ -772,6 +953,7 @@ handlers.Respawn = function(building)
 	s.epoch += 1
 	s.dustToken += 1
 	restoreCarves(s)
+	setLeftovers(s, "original")
 	setPose(s, 0, 0, 0)
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if sound then sound:Stop() end
@@ -812,6 +994,7 @@ local function snapToServerState(building)
 	local direction = building:GetAttribute("FXDir") or 0
 	local fraction = state == "Destroyed" and 1 or (building:GetAttribute("FXFrac") or 0.5)
 	setPose(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction))
+	if state == "Destroyed" then setLeftovers(s, "flat") end
 end
 
 local function track(inst)

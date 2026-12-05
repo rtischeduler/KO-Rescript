@@ -1,10 +1,10 @@
 {
   "totals": {
-    "scripts": 758,
-    "events": 409,
+    "scripts": 769,
+    "events": 414,
     "modules_never_required": 3,
     "modules_maybe_loaded_dynamically": 28,
-    "scripts_that_never_run": 117,
+    "scripts_that_never_run": 118,
     "empty_running_scripts": 302,
     "events_never_referenced": 1,
     "events_maybe_fired_dynamically": 51,
@@ -586,6 +586,11 @@
         "reason": "disabled"
       },
       {
+        "path": "ServerStorage/Kaijus/ZILLA/HumanoidRootPart/AntiFling",
+        "class": "Script",
+        "reason": "sits in a container where it never runs"
+      },
+      {
         "path": "ServerStorage/TITANUS GHIDORAH/CharacterScripts/Attack/ServerScript",
         "class": "Script",
         "reason": "disabled"
@@ -616,7 +621,7 @@
       },
       {
         "path": "ServerStorage/Kaijus",
-        "scripts_inside": 15,
+        "scripts_inside": 16,
         "name_referenced_by": [
           "ServerScriptService/SecurityPolicy",
           "ServerScriptService/Server/Services/MorphService",

@@ -91,13 +91,14 @@ local function initDayNight()
 	local t0 = os.clock()
 
 	local DAY = {
-		Brightness = 2, Ambient = Color3.new(0.5, 0.5, 0.5),
-		OutdoorAmbient = Color3.new(0.25, 0.28, 0.21),
-		ColorShift_Top = Color3.new(1, 0.75, 0.57),
-		ColorShift_Bottom = Color3.new(0.15, 0.15, 0.2),
-		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 14000,
-		Density = 0.3, AtmColor = Color3.new(0.7, 0.75, 0.85), Haze = 2,
-		Cloud = Color3.new(1, 1, 1),
+		Brightness = 3, Ambient = Color3.new(0.58, 0.54, 0.48),
+		OutdoorAmbient = Color3.new(0.5, 0.45, 0.36),
+		ColorShift_Top = Color3.new(1, 0.78, 0.55),
+		ColorShift_Bottom = Color3.new(0.2, 0.17, 0.14),
+		FogColor = Color3.new(0.85, 0.76, 0.64), FogEnd = 14000,
+		Density = 0.24, AtmColor = Color3.new(0.95, 0.86, 0.74), Haze = 0.9,
+		AtmDecay = Color3.new(0.95, 0.72, 0.5),
+		Cloud = Color3.new(1, 0.96, 0.9),
 	}
 	local NIGHT = {
 		Brightness = 1.4, Ambient = Color3.new(0.33, 0.37, 0.5),
@@ -105,11 +106,12 @@ local function initDayNight()
 		ColorShift_Top = Color3.new(0.12, 0.15, 0.28),
 		ColorShift_Bottom = Color3.new(0.06, 0.07, 0.14),
 		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
-		Density = 0.4, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 3,
+		Density = 0.28, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 1.3,
+		AtmDecay = Color3.new(0.35, 0.4, 0.55),
 		Cloud = Color3.new(0.12, 0.12, 0.16),
 	}
 	local RAIN = {
-		FogEndMul = 0.85, DensityAdd = 0.05, HazeAdd = 0.4,
+		FogEndMul = 0.85, DensityAdd = 0.03, HazeAdd = 0.3,
 		FogColor = Color3.new(0.35, 0.37, 0.4),
 		AtmColor = Color3.new(0.4, 0.42, 0.45),
 		Cloud = Color3.new(0.15, 0.15, 0.18),
@@ -1014,7 +1016,7 @@ local function initBuilding()
 			if windowApi.resetBuilding then windowApi.resetBuilding(building) end
 		end
 
-		local function onDestroyed()
+		local function onDestroyed(byBeam)
 			if destroyed[building] then return end
 			destroyed[building] = true
 
@@ -1024,7 +1026,7 @@ local function initBuilding()
 			local angle = math.rad(rand(10, 22))
 			local useBaseSound = base:FindFirstChildOfClass("Sound") ~= nil and math.random() < 0.5
 			setFxState("Destroyed", direction, angle, 1)
-			fireBuildingFX("Destroy", building, direction, angle, useBaseSound)
+			fireBuildingFX("Destroy", building, direction, angle, useBaseSound, byBeam == true)
 
 			if windowApi.flickerBuilding then
 				windowApi.flickerBuilding(building, RUMBLE_TIME + COLLAPSE_TIME, true)
@@ -1070,7 +1072,7 @@ local function initBuilding()
 			for player in rewardsByPlayer do reward(player, math.random(1, 3), amount, building) end
 			if HP.Value <= 0 then
 				HP.Value = 0
-				onDestroyed()
+				onDestroyed(isBeam == true)
 			end
 			return true
 		end
