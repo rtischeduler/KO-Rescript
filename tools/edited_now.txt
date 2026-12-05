@@ -1,2 +1,1 @@
-ServerScriptService/framework/modules/World.lua
-ReplicatedStorage/HolidayConfigs.lua
+StarterPlayer/StarterPlayerScripts/BuildingFX.client.lua

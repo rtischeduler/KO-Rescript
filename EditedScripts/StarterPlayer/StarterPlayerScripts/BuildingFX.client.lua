@@ -23,6 +23,12 @@ local MAX_SMOKE = 10
 local CARVE_COOLDOWN = 0.35
 local DEBRIS_LIFE = 2
 local DEBRIS_SHRINK_AT = 0.45
+local LEFTOVER_SPREAD = 1.35
+local LEFTOVER_HEIGHT = 0.22
+local LEFTOVER_MIN_H = 1.2
+local LEFTOVER_MAX_H = 6
+local LEFTOVER_START = 0.15
+local LEFTOVER_GROW = COLLAPSE_TIME + 0.6
 local CARVE_OPTIONS = {
 	CollisionFidelity = Enum.CollisionFidelity.Box,
 	RenderFidelity = Enum.RenderFidelity.Automatic,
@@ -114,12 +120,32 @@ local function getState(building)
 	end
 	if #parts == 0 then return nil end
 
+	local leftovers = {}
+	for _, c in building:GetChildren() do
+		if c:IsA("BasePart") and c.Name:lower():find("leftover") then
+			local size, cf = c.Size, c.CFrame
+			local h = math.clamp(size.Y * LEFTOVER_HEIGHT, math.min(LEFTOVER_MIN_H, size.Y), LEFTOVER_MAX_H)
+			local bottom = cf.Position.Y - size.Y / 2
+			table.insert(leftovers, {
+				part = c,
+				size = size,
+				cf = cf,
+				flatSize = Vector3.new(size.X * LEFTOVER_SPREAD, h, size.Z * LEFTOVER_SPREAD),
+				flatCF = cf.Rotation + Vector3.new(cf.Position.X, bottom + h / 2, cf.Position.Z),
+				startSize = Vector3.new(size.X * LEFTOVER_START, h * 0.3, size.Z * LEFTOVER_START),
+				startCF = cf.Rotation + Vector3.new(cf.Position.X, bottom + h * 0.15, cf.Position.Z),
+				tweens = {},
+			})
+		end
+	end
+
 	local basePos = base.Position
 	local footW, footD = base.Size.X, base.Size.Z
 	local s = {
 		building = building,
 		base = base,
 		parts = parts,
+		leftovers = leftovers,
 		origCFs = origCFs,
 		origCFs0 = table.clone(origCFs),
 		slot = slot,
@@ -150,6 +176,40 @@ local function getState(building)
 	}
 	states[building] = s
 	return s
+end
+
+local function stopLeftovers(s)
+	for _, l in s.leftovers do
+		for _, t in l.tweens do t:Cancel() end
+		table.clear(l.tweens)
+	end
+end
+
+local function setLeftovers(s, mode)
+	stopLeftovers(s)
+	for _, l in s.leftovers do
+		if l.part.Parent then
+			if mode == "start" then
+				l.part.Size, l.part.CFrame = l.startSize, l.startCF
+			elseif mode == "flat" then
+				l.part.Size, l.part.CFrame = l.flatSize, l.flatCF
+			else
+				l.part.Size, l.part.CFrame = l.size, l.cf
+			end
+		end
+	end
+end
+
+local function spreadLeftovers(s)
+	stopLeftovers(s)
+	for _, l in s.leftovers do
+		if l.part.Parent then
+			local info = TweenInfo.new(LEFTOVER_GROW * rand(0.9, 1.1), Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+			local t = TweenService:Create(l.part, info, { Size = l.flatSize, CFrame = l.flatCF })
+			table.insert(l.tweens, t)
+			t:Play()
+		end
+	end
 end
 
 local function apply(s, sx, sy, sz, rx, rz)
@@ -726,6 +786,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 	s.epoch += 1
 	local epoch = s.epoch
 	corrodeCarved(s)
+	setLeftovers(s, "start")
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if useBaseSound and sound then
@@ -741,6 +802,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 	task.delay(RUMBLE_TIME, function()
 		if s.epoch ~= epoch or not s.base.Parent then return end
 		startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
+		spreadLeftovers(s)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
 		task.spawn(function()
@@ -772,6 +834,7 @@ handlers.Respawn = function(building)
 	s.epoch += 1
 	s.dustToken += 1
 	restoreCarves(s)
+	setLeftovers(s, "original")
 	setPose(s, 0, 0, 0)
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if sound then sound:Stop() end
@@ -812,6 +875,7 @@ local function snapToServerState(building)
 	local direction = building:GetAttribute("FXDir") or 0
 	local fraction = state == "Destroyed" and 1 or (building:GetAttribute("FXFrac") or 0.5)
 	setPose(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction))
+	if state == "Destroyed" then setLeftovers(s, "flat") end
 end
 
 local function track(inst)
