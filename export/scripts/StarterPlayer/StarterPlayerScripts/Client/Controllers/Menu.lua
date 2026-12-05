@@ -176,7 +176,47 @@ local function runMenuCamera(cfg)
 		end
 	end
 
-	local function onDeath(deadCharacter)
+	local function replacementAlive(deadCharacter)
+		local current = player.Character
+		if not current or current == deadCharacter or not current.Parent then
+			return false
+		end
+		local hum = current:FindFirstChildOfClass("Humanoid")
+		return hum ~= nil and hum.Health > 0
+	end
+
+	local function restoreAfterReplace()
+		player:SetAttribute("HasMorphed", true)
+		local playerGui = player:FindFirstChild("PlayerGui")
+		if not playerGui then
+			return
+		end
+		local gameGui = playerGui:FindFirstChild("GameGui")
+		if gameGui then
+			gameGui.Enabled = true
+			local mainFrame = gameGui:FindFirstChild("MainFrame")
+			local interface = mainFrame and mainFrame:FindFirstChild("Interface")
+			if interface then
+				interface.Visible = true
+			end
+		end
+		local touchGui = playerGui:FindFirstChild("TouchGui")
+		if touchGui then
+			touchGui.Enabled = true
+		end
+	end
+
+	local function onDeath(deadCharacter, removed)
+		if removed then
+			local graceEnd = os.clock() + 1.5
+			while os.clock() < graceEnd do
+				if replacementAlive(deadCharacter) then
+					return
+				end
+				task.wait(0.05)
+			end
+		end
+
 		if deadCharacter then
 			if deadCharacter:GetAttribute("DeathHandled") then
 				return
@@ -221,6 +261,11 @@ local function runMenuCamera(cfg)
 
 		task.wait(cfg.DeathReturnDelay)
 
+		if replacementAlive(deadCharacter) then
+			restoreAfterReplace()
+			return
+		end
+
 		if player:GetAttribute("HasMorphed") then
 			return
 		end
@@ -257,11 +302,19 @@ local function runMenuCamera(cfg)
 		end
 	end
 
+	local function disableMenuGuisSoon()
+		task.delay(2, function()
+			if player:GetAttribute("HasMorphed") == true then
+				disableMenuGuis()
+			end
+		end)
+	end
+
 	local function onCharacterAdded(character)
 		local morphWasRequested = player:GetAttribute("IsMorphing") == true
 		if morphWasRequested or player:GetAttribute("HasMorphed") == true then
 			stopEnforcing()
-			disableMenuGuis()
+			disableMenuGuisSoon()
 		end
 		player:SetAttribute("IsMorphing", false)
 
@@ -282,7 +335,7 @@ local function runMenuCamera(cfg)
 			end)
 			character.AncestryChanged:Connect(function(_, parent)
 				if not parent and player.Character == character then
-					task.spawn(onDeath, character)
+					task.spawn(onDeath, character, true)
 				end
 			end)
 		end
@@ -354,7 +407,7 @@ local function runMenuCamera(cfg)
 	player:GetAttributeChangedSignal("HasMorphed"):Connect(function()
 		if player:GetAttribute("HasMorphed") == true then
 			stopEnforcing()
-			disableMenuGuis()
+			disableMenuGuisSoon()
 		end
 	end)
 
@@ -364,6 +417,17 @@ local function runMenuCamera(cfg)
 end
 
 function MenuController:Start()
+	task.spawn(function()
+		pcall(function()
+			local localPlayer = game:GetService("Players").LocalPlayer
+			local playerGui = localPlayer:WaitForChild("PlayerGui", 30)
+			local template = game:GetService("StarterPack"):FindFirstChild("Preload")
+			if playerGui and template and not playerGui:FindFirstChild(template.Name)
+				and not localPlayer:GetAttribute("PreloadingDone") and not localPlayer:GetAttribute("HasMorphed") then
+				template:Clone().Parent = playerGui
+			end
+		end)
+	end)
 	local framework = script:FindFirstAncestor("Client")
 	local cfg = require(framework.Config).Menu
 	local Util = require(game:GetService("ReplicatedStorage"):WaitForChild("Shared"):WaitForChild("Util"))

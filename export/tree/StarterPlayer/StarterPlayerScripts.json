@@ -165,6 +165,33 @@
         "RunContext": "Enum.RunContext.Legacy"
       },
       "SourceFile": "scripts/StarterPlayer/StarterPlayerScripts/BuildingFX.client.lua"
+    },
+    {
+      "ClassName": "LocalScript",
+      "Name": "ServerMessage",
+      "Properties": {
+        "ClassName": "LocalScript",
+        "RunContext": "Enum.RunContext.Legacy"
+      },
+      "SourceFile": "scripts/StarterPlayer/StarterPlayerScripts/ServerMessage.client.lua"
+    },
+    {
+      "ClassName": "LocalScript",
+      "Name": "Cmdline",
+      "Properties": {
+        "ClassName": "LocalScript",
+        "RunContext": "Enum.RunContext.Legacy"
+      },
+      "SourceFile": "scripts/StarterPlayer/StarterPlayerScripts/Cmdline.client.lua"
+    },
+    {
+      "ClassName": "LocalScript",
+      "Name": "SettingsEffects",
+      "Properties": {
+        "ClassName": "LocalScript",
+        "RunContext": "Enum.RunContext.Legacy"
+      },
+      "SourceFile": "scripts/StarterPlayer/StarterPlayerScripts/SettingsEffects.client.lua"
     }
   ],
   "ClassName": "StarterPlayerScripts",

@@ -372,6 +372,7 @@
             },
             "BorderMode": "Enum.BorderMode.Outline",
             "ClassName": "ImageLabel",
+            "Image": "rbxassetid://8360310103",
             "ImageContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://8360310103)"
@@ -429,6 +430,7 @@
   "Name": "Preload",
   "Properties": {
     "ClassName": "ScreenGui",
+    "IgnoreGuiInset": false,
     "ResetOnSpawn": false,
     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",

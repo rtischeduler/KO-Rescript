@@ -1,0 +1,242 @@
+{
+  "Children": [
+    {
+      "Children": [
+        {
+          "ClassName": "ModuleScript",
+          "Name": "API",
+          "Properties": {
+            "ClassName": "ModuleScript"
+          },
+          "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/API.lua"
+        },
+        {
+          "Children": [
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Descriptions",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/InGameSettingsEditorSettings/Descriptions.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Order",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/InGameSettingsEditorSettings/Order.lua"
+            }
+          ],
+          "ClassName": "Folder",
+          "Name": "InGameSettingsEditorSettings",
+          "Properties": {
+            "ClassName": "Folder"
+          }
+        },
+        {
+          "Children": [
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Client-Example Plugin",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Plugins/Client-Example Plugin.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Server-Example Plugin",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Plugins/Server-Example Plugin.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Server-HDCommands",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Plugins/Server-HDCommands.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Client-ConsoleEnterFill",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Plugins/Client-ConsoleEnterFill.lua"
+            }
+          ],
+          "ClassName": "Folder",
+          "Name": "Plugins",
+          "Properties": {
+            "ClassName": "Folder"
+          }
+        },
+        {
+          "Children": [
+            {
+              "ClassName": "ModuleScript",
+              "Name": "AntiExploit",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/AntiExploit.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Cameras",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/Cameras.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Donor",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/Donor.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "General",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/General.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "JoinMessages",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/JoinMessages.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Ranks",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/Ranks.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Trello",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/Trello.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "Waypoints",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/Waypoints.lua"
+            },
+            {
+              "ClassName": "ModuleScript",
+              "Name": "_GAPI",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Settings/_GAPI.lua"
+            }
+          ],
+          "ClassName": "Folder",
+          "Name": "Settings",
+          "Properties": {
+            "ClassName": "Folder"
+          }
+        },
+        {
+          "Children": [
+            {
+              "ClassName": "ModuleScript",
+              "Name": "README",
+              "Properties": {
+                "ClassName": "ModuleScript"
+              },
+              "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Config/Themes/README.lua"
+            }
+          ],
+          "ClassName": "Folder",
+          "Name": "Themes",
+          "Properties": {
+            "ClassName": "Folder"
+          }
+        }
+      ],
+      "ClassName": "Configuration",
+      "Name": "Config",
+      "Properties": {
+        "ClassName": "Configuration"
+      }
+    },
+    {
+      "Children": [
+        {
+          "ClassName": "Script",
+          "Name": "Loader",
+          "Properties": {
+            "ClassName": "Script",
+            "RunContext": "Enum.RunContext.Legacy"
+          },
+          "SourceFile": "scripts/ServerScriptService/Adonis_Loader/Loader/Loader.server.lua"
+        }
+      ],
+      "ClassName": "Folder",
+      "Name": "Loader",
+      "Properties": {
+        "ClassName": "Folder"
+      }
+    },
+    {
+      "ClassName": "ModuleScript",
+      "Name": "README",
+      "Properties": {
+        "ClassName": "ModuleScript"
+      },
+      "SourceFile": "scripts/ServerScriptService/Adonis_Loader/README.lua"
+    },
+    {
+      "ClassName": "NumberValue",
+      "Name": "Version",
+      "Properties": {
+        "ClassName": "NumberValue",
+        "Value": 285
+      }
+    }
+  ],
+  "ClassName": "Model",
+  "Name": "Adonis_Loader",
+  "Properties": {
+    "ClassName": "Model",
+    "WorldPivotData": {
+      "Position": [
+        -469.971923828125,
+        579.5380249023438,
+        -171.76980590820312
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

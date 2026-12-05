@@ -9,6 +9,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Brick yellow",
         "CFrame": {
           "Position": [
             -1526.241455078125,
@@ -47,7 +48,8 @@
           "Z": 1262.7176513671875
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Brick yellow"
       }
     },
     {
@@ -59,6 +61,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Brick yellow",
         "CFrame": {
           "Position": [
             -263.523681640625,
@@ -98,7 +101,8 @@
           "Z": 1262.7176513671875
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Brick yellow"
       }
     },
     {
@@ -110,6 +114,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Brick yellow",
         "CFrame": {
           "Position": [
             -263.52374267578125,
@@ -149,7 +154,8 @@
           "Z": 1262.7176513671875
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Brick yellow"
       }
     },
     {
@@ -161,6 +167,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Brick yellow",
         "CFrame": {
           "Position": [
             -1526.241455078125,
@@ -199,7 +206,8 @@
           "Z": 1262.7176513671875
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Brick yellow"
       }
     }
   ],

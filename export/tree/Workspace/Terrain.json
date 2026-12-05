@@ -16,6 +16,7 @@
     "BackSurfaceInput": "Enum.InputType.NoInput",
     "BottomSurface": "Enum.SurfaceType.Inlet",
     "BottomSurfaceInput": "Enum.InputType.NoInput",
+    "BrickColor": "Medium stone grey",
     "ClassName": "Terrain",
     "FrontSurface": "Enum.SurfaceType.Smooth",
     "FrontSurfaceInput": "Enum.InputType.NoInput",
@@ -32,6 +33,7 @@
       "R": 0.0470588244497776
     },
     "WaterReflectance": 0,
-    "WaterTransparency": 1
+    "WaterTransparency": 1,
+    "brickColor": "Medium stone grey"
   }
 }

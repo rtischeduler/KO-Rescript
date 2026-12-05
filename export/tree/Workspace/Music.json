@@ -6,6 +6,7 @@
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://3148190557)"
     },
-    "ClassName": "Sound"
+    "ClassName": "Sound",
+    "SoundId": "rbxassetid://3148190557"
   }
 }

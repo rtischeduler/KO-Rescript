@@ -12,6 +12,7 @@ return {
 		-- This overrides everything else, including AllowedPlayers.
 		ExclusiveKaiju = {
 			["evo shin"] = { "brickrig1again_alt" },
+			["mg21"] = { "L0tzie" },
 		},
 	},
 
@@ -20,6 +21,7 @@ return {
 		RegenInterval = 3,
 		RegenBasePercent = 0.01015,
 		RegenPerPoint = 0.15,
+		RegenPerPointMinilla = 0.3,
 		CharacterParentTimeout = 30,
 	},
 

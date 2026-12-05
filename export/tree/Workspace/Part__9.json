@@ -5,7 +5,9 @@
       "Name": "Mesh",
       "Properties": {
         "ClassName": "SpecialMesh",
-        "MeshType": "Enum.MeshType.Sphere"
+        "MeshId": "",
+        "MeshType": "Enum.MeshType.Sphere",
+        "TextureId": ""
       }
     }
   ],
@@ -17,6 +19,7 @@
     "BackSurfaceInput": "Enum.InputType.NoInput",
     "BottomSurface": "Enum.SurfaceType.Smooth",
     "BottomSurfaceInput": "Enum.InputType.NoInput",
+    "BrickColor": "Dark stone grey",
     "CFrame": {
       "Position": [
         -979.21923828125,
@@ -55,6 +58,7 @@
       "Z": 266.5219421386719
     },
     "TopSurface": "Enum.SurfaceType.Smooth",
-    "TopSurfaceInput": "Enum.InputType.NoInput"
+    "TopSurfaceInput": "Enum.InputType.NoInput",
+    "brickColor": "Dark stone grey"
   }
 }

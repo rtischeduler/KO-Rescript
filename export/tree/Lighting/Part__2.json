@@ -6,6 +6,7 @@
     "BackSurfaceInput": "Enum.InputType.NoInput",
     "BottomSurface": "Enum.SurfaceType.Smooth",
     "BottomSurfaceInput": "Enum.InputType.NoInput",
+    "BrickColor": "Medium stone grey",
     "CFrame": {
       "Position": [
         126.9000244140625,
@@ -39,6 +40,7 @@
       "Z": 615.9000244140625
     },
     "TopSurface": "Enum.SurfaceType.Smooth",
-    "TopSurfaceInput": "Enum.InputType.NoInput"
+    "TopSurfaceInput": "Enum.InputType.NoInput",
+    "brickColor": "Medium stone grey"
   }
 }

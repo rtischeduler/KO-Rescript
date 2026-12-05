@@ -1,0 +1,28 @@
+{
+  "Attributes": {
+    "RBX_ReimportId": "ab571b0e-1795-4f6f-8d7c-b25cab1d1516"
+  },
+  "ClassName": "Model",
+  "Name": "titanusGJaw_lowpoly",
+  "Properties": {
+    "ClassName": "Model",
+    "WorldPivotData": {
+      "Position": [
+        -309.4757385253906,
+        377.03753662109375,
+        -42.90554428100586
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

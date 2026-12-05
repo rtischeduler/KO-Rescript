@@ -20,6 +20,7 @@
           "Value": "Content(Uri=rbxassetid://0)"
         },
         "ClassName": "Sound",
+        "SoundId": "rbxassetid://0",
         "Volume": 1.2000000476837158
       }
     }
@@ -28,6 +29,7 @@
   "Name": "Music",
   "Properties": {
     "ClassName": "ScreenGui",
+    "IgnoreGuiInset": false,
     "ResetOnSpawn": false,
     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",

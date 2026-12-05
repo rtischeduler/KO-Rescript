@@ -19,6 +19,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://132150791763888)"
             },
+            "AnimationId": "rbxassetid://132150791763888",
             "ClassName": "Animation"
           }
         },
@@ -30,6 +31,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://116799247086941)"
             },
+            "AnimationId": "rbxassetid://116799247086941",
             "ClassName": "Animation"
           }
         },
@@ -41,6 +43,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://124402298049793)"
             },
+            "AnimationId": "rbxassetid://124402298049793",
             "ClassName": "Animation"
           }
         },
@@ -52,6 +55,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://91450751480015)"
             },
+            "AnimationId": "rbxassetid://91450751480015",
             "ClassName": "Animation"
           }
         },
@@ -63,6 +67,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://131330350180501)"
             },
+            "AnimationId": "rbxassetid://131330350180501",
             "ClassName": "Animation"
           }
         },
@@ -74,6 +79,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://111135827122739)"
             },
+            "AnimationId": "rbxassetid://111135827122739",
             "ClassName": "Animation"
           }
         },
@@ -85,6 +91,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://135029328193204)"
             },
+            "AnimationId": "rbxassetid://135029328193204",
             "ClassName": "Animation"
           }
         },
@@ -96,6 +103,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://110949428273274)"
             },
+            "AnimationId": "rbxassetid://110949428273274",
             "ClassName": "Animation"
           }
         },
@@ -107,6 +115,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://86158721195145)"
             },
+            "AnimationId": "rbxassetid://86158721195145",
             "ClassName": "Animation"
           }
         }
@@ -173,6 +182,7 @@
                   "Value": "Content(Uri=rbxassetid://3147669148)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3147669148",
                 "Volume": 0
               }
             },
@@ -195,6 +205,7 @@
                   "Value": "Content(Uri=rbxassetid://3143605081)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3143605081",
                 "Volume": 0
               }
             },
@@ -217,6 +228,7 @@
                   "Value": "Content(Uri=rbxassetid://3147790610)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3147790610",
                 "Volume": 1
               }
             },
@@ -239,6 +251,7 @@
                   "Value": "Content(Uri=rbxassetid://3588205950)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3588205950",
                 "Volume": 7
               }
             },
@@ -261,6 +274,7 @@
                   "Value": "Content(Uri=rbxassetid://3165303798)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3165303798",
                 "Volume": 2
               }
             },
@@ -283,6 +297,7 @@
                   "Value": "Content(Uri=rbxassetid://3240117418)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3240117418",
                 "Volume": 10
               }
             },
@@ -581,7 +596,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -592,6 +609,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cashmere",
         "CFrame": {
           "Position": [
             -191.61305236816406,
@@ -634,7 +652,8 @@
           "Z": 0.3830726742744446
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cashmere"
       }
     },
     {
@@ -650,6 +669,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Sand red",
         "CFrame": {
           "Position": [
             -185.7410888671875,
@@ -692,7 +712,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Sand red"
       }
     },
     {
@@ -838,7 +859,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -849,6 +872,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.1881103515625,
@@ -891,7 +915,8 @@
           "Z": 5.035252571105957
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -982,6 +1007,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Forest green",
         "CFrame": {
           "Position": [
             -187.75732421875,
@@ -1023,7 +1049,8 @@
           "Z": 3.526482105255127
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Forest green"
       }
     },
     {
@@ -1070,6 +1097,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -187.9764404296875,
@@ -1105,7 +1133,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -1121,6 +1150,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -189.02777099609375,
@@ -1164,7 +1194,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Burlap"
       }
     },
     {
@@ -1182,7 +1213,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -1266,6 +1299,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.17718505859375,
@@ -1308,7 +1342,8 @@
           "Z": 1.2120739221572876
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -1324,6 +1359,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -186.72166442871094,
@@ -1367,7 +1403,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -1604,6 +1641,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.9761962890625,
@@ -1646,7 +1684,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -1662,6 +1701,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Maroon",
         "CFrame": {
           "Position": [
             -189.31195068359375,
@@ -1703,7 +1743,8 @@
           "Z": 5.8237409591674805
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Maroon"
       }
     },
     {
@@ -1721,7 +1762,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -1732,6 +1775,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.5512237548828,
@@ -1774,7 +1818,8 @@
           "Z": 3.455754280090332
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2048,6 +2093,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.12327575683594,
@@ -2091,7 +2137,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2107,6 +2154,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
         "CFrame": {
           "Position": [
             -190.7964324951172,
@@ -2148,7 +2196,8 @@
           "Z": 1.3370697498321533
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
       }
     },
     {
@@ -2162,6 +2211,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really red",
         "CFrame": {
           "Position": [
             -188.24664306640625,
@@ -2202,7 +2252,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Really red"
       }
     },
     {
@@ -2293,6 +2344,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.5469207763672,
@@ -2336,7 +2388,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2352,6 +2405,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.529296875,
@@ -2395,7 +2449,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2705,6 +2760,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.84329223632812,
@@ -2748,7 +2804,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2839,7 +2896,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -2850,6 +2909,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -186.12258911132812,
@@ -2892,7 +2952,8 @@
           "Z": 3.8980345726013184
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2908,6 +2969,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.27915954589844,
@@ -2950,7 +3012,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -2966,6 +3029,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -190.69114685058594,
@@ -3007,7 +3071,8 @@
           "Z": 1.2617838382720947
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burlap"
       }
     },
     {
@@ -3080,6 +3145,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             -190.69483947753906,
@@ -3121,7 +3187,8 @@
           "Z": 1.7348982095718384
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -3137,6 +3204,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -190.69168090820312,
@@ -3178,7 +3246,8 @@
           "Z": 1.2617838382720947
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burlap"
       }
     },
     {
@@ -3263,6 +3332,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -187.6586151123047,
@@ -3298,7 +3368,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -3399,6 +3470,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.42771911621094,
@@ -3441,7 +3513,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -3532,6 +3605,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.121337890625,
@@ -3575,7 +3649,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -3593,7 +3668,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -3677,6 +3754,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
         "CFrame": {
           "Position": [
             -187.75607299804688,
@@ -3720,7 +3798,8 @@
           "Z": 4.279607772827148
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
       }
     },
     {
@@ -3736,6 +3815,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Sand red",
         "CFrame": {
           "Position": [
             -184.97654724121094,
@@ -3778,7 +3858,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Sand red"
       }
     },
     {
@@ -3851,6 +3932,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.7626190185547,
@@ -3894,7 +3976,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -3910,6 +3993,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
         "CFrame": {
           "Position": [
             -190.7965087890625,
@@ -3951,7 +4035,8 @@
           "Z": 1.3621731996536255
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
       }
     },
     {
@@ -4079,7 +4164,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -4090,6 +4177,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.18844604492188,
@@ -4132,7 +4220,8 @@
           "Z": 5.035252571105957
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -4205,6 +4294,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.0763702392578,
@@ -4247,7 +4337,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -4943,6 +5034,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.63992309570312,
@@ -4984,7 +5076,8 @@
           "Z": 5.989666938781738
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -5075,6 +5168,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.93309020996094,
@@ -5118,7 +5212,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -5134,6 +5229,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -191.1584930419922,
@@ -5175,7 +5271,8 @@
           "Z": 0.9636944532394409
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burlap"
       }
     },
     {
@@ -5193,7 +5290,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -5204,6 +5303,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cashmere",
         "CFrame": {
           "Position": [
             -191.696044921875,
@@ -5246,7 +5346,8 @@
           "Z": 0.30935966968536377
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cashmere"
       }
     },
     {
@@ -5262,6 +5363,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -188.77381896972656,
@@ -5305,7 +5407,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Burlap"
       }
     },
     {
@@ -5321,6 +5424,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -187.78897094726562,
@@ -5364,7 +5468,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Burlap"
       }
     },
     {
@@ -5455,6 +5560,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.7541046142578,
@@ -5496,7 +5602,8 @@
           "Z": 3.526482105255127
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -5587,6 +5694,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.585693359375,
@@ -5630,7 +5738,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -5648,7 +5757,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -5732,6 +5843,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -183.57540893554688,
@@ -5774,7 +5886,8 @@
           "Z": 2.5107510089874268
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -5790,6 +5903,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -191.15809631347656,
@@ -5831,7 +5945,8 @@
           "Z": 0.9636944532394409
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burlap"
       }
     },
     {
@@ -5922,6 +6037,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.0630340576172,
@@ -5964,7 +6080,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6055,6 +6172,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.6669158935547,
@@ -6096,7 +6214,8 @@
           "Z": 1.405649185180664
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6169,6 +6288,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.4735870361328,
@@ -6210,7 +6330,8 @@
           "Z": 5.317105293273926
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6228,7 +6349,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -6239,6 +6362,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.58889770507812,
@@ -6281,7 +6405,8 @@
           "Z": 4.208386421203613
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6372,6 +6497,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.08116149902344,
@@ -6415,7 +6541,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6431,6 +6558,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Maroon",
         "CFrame": {
           "Position": [
             -189.6831512451172,
@@ -6473,7 +6601,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Maroon"
       }
     },
     {
@@ -6491,7 +6620,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -6502,6 +6633,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.5513916015625,
@@ -6544,7 +6676,8 @@
           "Z": 3.455754280090332
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6782,6 +6915,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.63360595703125,
@@ -6823,7 +6957,8 @@
           "Z": 5.337547302246094
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6839,6 +6974,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.65237426757812,
@@ -6881,7 +7017,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -6899,7 +7036,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -6965,6 +7104,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
         "CFrame": {
           "Position": [
             -187.75535583496094,
@@ -7007,7 +7147,8 @@
           "Z": 4.279607772827148
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
       }
     },
     {
@@ -7023,6 +7164,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -186.78567504882812,
@@ -7066,7 +7208,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Burlap"
       }
     },
     {
@@ -7084,7 +7227,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -7095,6 +7240,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cashmere",
         "CFrame": {
           "Position": [
             -191.5823974609375,
@@ -7137,7 +7283,8 @@
           "Z": 0.3421185314655304
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cashmere"
       }
     },
     {
@@ -7153,6 +7300,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -190.7451934814453,
@@ -7194,7 +7342,8 @@
           "Z": 1.4352413415908813
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burlap"
       }
     },
     {
@@ -7210,6 +7359,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Sand red",
         "CFrame": {
           "Position": [
             -184.97640991210938,
@@ -7252,7 +7402,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Sand red"
       }
     },
     {
@@ -7270,7 +7421,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -7354,6 +7507,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.6125946044922,
@@ -7396,7 +7550,8 @@
           "Z": 1.2962698936462402
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -7412,6 +7567,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Sand red",
         "CFrame": {
           "Position": [
             -185.74122619628906,
@@ -7454,7 +7610,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Sand red"
       }
     },
     {
@@ -7545,6 +7702,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.84872436523438,
@@ -7588,7 +7746,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -7606,7 +7765,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -7672,6 +7833,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.58811950683594,
@@ -7714,7 +7876,8 @@
           "Z": 1.2962698936462402
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -7730,6 +7893,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.6564483642578,
@@ -7773,7 +7937,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -7956,6 +8121,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.68316650390625,
@@ -7997,7 +8163,8 @@
           "Z": 4.330303192138672
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8015,7 +8182,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -8081,6 +8250,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -186.19924926757812,
@@ -8123,7 +8293,8 @@
           "Z": 4.072050094604492
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8214,6 +8385,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.798583984375,
@@ -8257,7 +8429,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8348,6 +8521,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.795166015625,
@@ -8391,7 +8565,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8407,6 +8582,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Sand red",
         "CFrame": {
           "Position": [
             -184.9766082763672,
@@ -8449,7 +8625,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Sand red"
       }
     },
     {
@@ -8467,7 +8644,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -8551,6 +8730,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -184.8000946044922,
@@ -8593,7 +8773,8 @@
           "Z": 3.267987012863159
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8609,6 +8790,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -189.1078338623047,
@@ -8652,7 +8834,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Burlap"
       }
     },
     {
@@ -8668,6 +8851,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.65634155273438,
@@ -8710,7 +8894,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8801,6 +8986,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.07667541503906,
@@ -8843,7 +9029,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -8934,7 +9121,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -8945,6 +9134,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.35447692871094,
@@ -8987,7 +9177,8 @@
           "Z": 1.2120739221572876
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9003,6 +9194,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burlap",
         "CFrame": {
           "Position": [
             -190.74546813964844,
@@ -9044,7 +9236,8 @@
           "Z": 1.4352413415908813
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burlap"
       }
     },
     {
@@ -9135,6 +9328,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.05364990234375,
@@ -9178,7 +9372,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9196,7 +9391,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -9207,6 +9404,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cashmere",
         "CFrame": {
           "Position": [
             -191.58262634277344,
@@ -9249,7 +9447,8 @@
           "Z": 0.3421185314655304
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cashmere"
       }
     },
     {
@@ -9377,6 +9576,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.4281768798828,
@@ -9419,7 +9619,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9435,6 +9636,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -189.26193237304688,
@@ -9477,7 +9679,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9493,6 +9696,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.2789764404297,
@@ -9535,7 +9739,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9553,7 +9758,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -9564,6 +9771,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cashmere",
         "CFrame": {
           "Position": [
             -191.61317443847656,
@@ -9606,7 +9814,8 @@
           "Z": 0.3277878761291504
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cashmere"
       }
     },
     {
@@ -9697,6 +9906,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -187.929443359375,
@@ -9740,7 +9950,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9831,6 +10042,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.7061767578125,
@@ -9874,7 +10086,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9892,7 +10105,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -9903,6 +10118,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -181.4252166748047,
@@ -9945,7 +10161,8 @@
           "Z": 1.8474982976913452
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -9961,6 +10178,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -191.2407684326172,
@@ -10003,7 +10221,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -10021,7 +10240,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -10087,6 +10308,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.6043243408203,
@@ -10129,7 +10351,8 @@
           "Z": 1.4226895570755005
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -10202,6 +10425,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.66651916503906,
@@ -10243,7 +10467,8 @@
           "Z": 1.405649185180664
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -10316,6 +10541,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             -190.696044921875,
@@ -10357,7 +10583,8 @@
           "Z": 1.7348982095718384
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -10375,7 +10602,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         }
       ],
@@ -10386,6 +10615,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.5892791748047,
@@ -10428,7 +10658,8 @@
           "Z": 4.208386421203613
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -11159,6 +11390,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Inlet",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Medium stone grey",
             "CFrame": {
               "Position": [
                 -187.97650146484375,
@@ -11190,7 +11422,8 @@
             "RightSurfaceInput": "Enum.InputType.NoInput",
             "TopSurface": "Enum.SurfaceType.Studs",
             "TopSurfaceInput": "Enum.InputType.NoInput",
-            "Transparency": 1
+            "Transparency": 1,
+            "brickColor": "Medium stone grey"
           }
         }
       ],
@@ -11201,6 +11434,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
         "CFrame": {
           "Position": [
             -187.97650146484375,
@@ -11240,7 +11474,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Really black"
       }
     },
     {
@@ -11331,6 +11566,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -190.06353759765625,
@@ -11373,7 +11609,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -11610,6 +11847,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Dark grey",
         "CFrame": {
           "Position": [
             -188.9766082763672,
@@ -11652,7 +11890,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "UsePartColor": true
+        "UsePartColor": true,
+        "brickColor": "Dark grey"
       }
     },
     {
@@ -11663,6 +11902,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burnt Sienna",
         "CFrame": {
           "Position": [
             -188.03045654296875,
@@ -11696,6 +11936,7 @@
           "Type": "Content",
           "Value": "Content(Uri=rbxassetid://15775612843)"
         },
+        "MeshId": "rbxassetid://15775612843",
         "RenderFidelity": "Enum.RenderFidelity.Precise",
         "RightSurface": "Enum.SurfaceType.Smooth",
         "RightSurfaceInput": "Enum.InputType.NoInput",
@@ -11704,8 +11945,10 @@
           "Y": 1.6938233375549316,
           "Z": 9.558185577392578
         },
+        "TextureID": "",
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burnt Sienna"
       }
     }
   ],

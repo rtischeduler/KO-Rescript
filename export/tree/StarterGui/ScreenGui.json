@@ -1,0 +1,13 @@
+{
+  "ClassName": "ScreenGui",
+  "Name": "ScreenGui",
+  "Properties": {
+    "ClassName": "ScreenGui",
+    "IgnoreGuiInset": false,
+    "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
+    "SelectionBehaviorUp": "Enum.SelectionBehavior.Escape",
+    "ZIndexBehavior": "Enum.ZIndexBehavior.Sibling"
+  }
+}

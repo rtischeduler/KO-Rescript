@@ -1,0 +1,9 @@
+{
+  "ClassName": "Script",
+  "Name": "AdminCmdline",
+  "Properties": {
+    "ClassName": "Script",
+    "RunContext": "Enum.RunContext.Legacy"
+  },
+  "SourceFile": "scripts/ServerScriptService/AdminCmdline.server.lua"
+}

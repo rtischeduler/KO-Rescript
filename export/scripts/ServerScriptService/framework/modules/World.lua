@@ -91,25 +91,27 @@ local function initDayNight()
 	local t0 = os.clock()
 
 	local DAY = {
-		Brightness = 2, Ambient = Color3.new(0.5, 0.5, 0.5),
-		OutdoorAmbient = Color3.new(0.25, 0.28, 0.21),
-		ColorShift_Top = Color3.new(1, 0.75, 0.57),
-		ColorShift_Bottom = Color3.new(0.15, 0.15, 0.2),
-		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 5500,
-		Density = 0.3, AtmColor = Color3.new(0.7, 0.75, 0.85), Haze = 2,
-		Cloud = Color3.new(1, 1, 1),
+		Brightness = 3, Ambient = Color3.new(0.58, 0.54, 0.48),
+		OutdoorAmbient = Color3.new(0.5, 0.45, 0.36),
+		ColorShift_Top = Color3.new(1, 0.78, 0.55),
+		ColorShift_Bottom = Color3.new(0.2, 0.17, 0.14),
+		FogColor = Color3.new(0.85, 0.76, 0.64), FogEnd = 14000,
+		Density = 0.24, AtmColor = Color3.new(0.95, 0.86, 0.74), Haze = 0.9,
+		AtmDecay = Color3.new(0.95, 0.72, 0.5),
+		Cloud = Color3.new(1, 0.96, 0.9),
 	}
 	local NIGHT = {
 		Brightness = 1.4, Ambient = Color3.new(0.33, 0.37, 0.5),
 		OutdoorAmbient = Color3.new(0.19, 0.22, 0.34),
 		ColorShift_Top = Color3.new(0.12, 0.15, 0.28),
 		ColorShift_Bottom = Color3.new(0.06, 0.07, 0.14),
-		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 3000,
-		Density = 0.4, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 3,
+		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
+		Density = 0.28, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 1.3,
+		AtmDecay = Color3.new(0.35, 0.4, 0.55),
 		Cloud = Color3.new(0.12, 0.12, 0.16),
 	}
 	local RAIN = {
-		FogEndMul = 0.55, DensityAdd = 0.1, HazeAdd = 0.7,
+		FogEndMul = 0.85, DensityAdd = 0.03, HazeAdd = 0.3,
 		FogColor = Color3.new(0.35, 0.37, 0.4),
 		AtmColor = Color3.new(0.4, 0.42, 0.45),
 		Cloud = Color3.new(0.15, 0.15, 0.18),
@@ -230,12 +232,12 @@ local function initDayNight()
 			atmosphere.Decay = DAY.AtmDecay and NIGHT.AtmDecay and NIGHT.AtmDecay:Lerp(DAY.AtmDecay, t) or baseDecay
 		end
 
-		task.wait(1 / 15)
+		task.wait(1 / 5)
 	end
 end
 
 local function initWindowLights()
-	local LIT = Color3.fromRGB(197, 166, 89)
+	local LIT = Color3.fromRGB(222, 212, 150) -- drained light yellow (default outside October)
 	local DARK = Color3.new(0, 0, 0)
 
 	local windowsOn = false
@@ -383,30 +385,6 @@ local function initWindowLights()
 		end
 	end
 
-	local function flickerWindow(window, duration, final)
-		if not window.Parent then return end
-		capture(window)
-		winToken[window] = (winToken[window] or 0) + 1
-		local mine = winToken[window]
-		task.spawn(function()
-			local stop = os.clock() + duration
-			local litColor = colorOf(window)
-			while winToken[window] == mine and window.Parent and os.clock() < stop do
-				window.Material = Enum.Material.Neon
-				window.Color = math.random() < 0.5 and litColor or DARK
-				task.wait(0.03 + math.random() * 0.09)
-			end
-			if winToken[window] ~= mine or not window.Parent then return end
-			if final == "lit" then
-				setWindow(window, true)
-			elseif final == "dark" then
-				setWindow(window, false)
-			else
-				restoreWindow(window)
-			end
-		end)
-	end
-
 	local function finalProps(window, final)
 		if final == "lit" then return Enum.Material.Neon, colorOf(window) end
 		if final == "dark" then return Enum.Material.Neon, DARK end
@@ -423,6 +401,14 @@ local function initWindowLights()
 			if winToken[window] ~= mine or not window.Parent then return end
 			window.Material, window.Color = material, color
 		end)
+	end
+
+	local function flickerWindow(window, duration, final)
+		if not window.Parent then return end
+		capture(window)
+		local material, color = finalProps(window, final)
+		scheduleFinal(window, duration, material, color)
+		fireBuildingFX("WindowFlicker", window, duration, colorOf(window), material, color)
 	end
 
 	local function ensureLight(base)
@@ -777,7 +763,7 @@ local function initRain()
 end
 
 local function initBuilding()
-	local RUMBLE_TIME = 0.8
+	local RUMBLE_TIME = 0.4
 	local COLLAPSE_TIME = 2.6
 	local RESPAWN_DELAY = 60
 
@@ -786,8 +772,16 @@ local function initBuilding()
 	local destroyed = {}
 	local buildingRefs = {}
 	local beamLoops, blastLoops = {}, {}
+	local beamSegments = _G.BeamHitSegments or setmetatable({}, { __mode = "k" })
+	_G.BeamHitSegments = beamSegments
+	local BEAM_CONTACT_PAD = 3
 
 	local DAMAGE_KEYWORDS = { "hitbox", "beam", "blast", "firebomb" }
+	local MELEE_BUILDING_DAMAGE = 20
+	local MELEE_BUILDING_TICK = 0.5
+	local BEAM_INITIAL_DAMAGE = 50
+	local BEAM_BUILDING_DAMAGE = 25
+	local BEAM_BUILDING_TICK = 0.2
 
 	local function isValidDamager(name)
 		name = name:lower()
@@ -894,6 +888,34 @@ local function initBuilding()
 		end)
 	end
 
+	local function beamReaches(hitbox, pos, r, refs)
+		if (pos - refs.pos).Magnitude <= r + refs.radius then return true end
+		local from = beamSegments[hitbox]
+		if not from then return false end
+		local base = refs.base
+		local ab = pos - from
+		local t = math.clamp((refs.pos - from):Dot(ab) / math.max(ab:Dot(ab), 1e-4), 0, 1)
+		if (from + ab * t - refs.pos).Magnitude > base.Size.Magnitude / 2 + BEAM_CONTACT_PAD then return false end
+		local cf = base.CFrame
+		local half = base.Size / 2 + Vector3.new(BEAM_CONTACT_PAD, BEAM_CONTACT_PAD, BEAM_CONTACT_PAD)
+		local la = cf:PointToObjectSpace(from)
+		local d = cf:PointToObjectSpace(pos) - la
+		local tmin, tmax = 0, 1
+		for _, axis in { "X", "Y", "Z" } do
+			local o, dv, h = la[axis], d[axis], half[axis]
+			if math.abs(dv) < 1e-6 then
+				if o < -h or o > h then return false end
+			else
+				local t1, t2 = (-h - o) / dv, (h - o) / dv
+				if t1 > t2 then t1, t2 = t2, t1 end
+				tmin = math.max(tmin, t1)
+				tmax = math.min(tmax, t2)
+				if tmin > tmax then return false end
+			end
+		end
+		return true
+	end
+
 	local function startBeamCheck(hitbox)
 		if beamLoops[hitbox] then return end
 		beamLoops[hitbox] = true
@@ -903,7 +925,7 @@ local function initBuilding()
 				for building, refs in liveRefs() do
 					local set = touchingParts[building]
 					if set then
-						if (pos - refs.pos).Magnitude <= r + refs.radius then
+						if beamReaches(hitbox, pos, r, refs) then
 							if not set[hitbox] then
 								set[hitbox] = true
 								playHitSound(refs.base)
@@ -914,7 +936,7 @@ local function initBuilding()
 						end
 					end
 				end
-				task.wait(0.15)
+				task.wait(0.05)
 			end
 			beamLoops[hitbox] = nil
 		end)
@@ -973,6 +995,7 @@ local function initBuilding()
 
 		local halfTriggered = false
 		local lastFlicker = 0
+		local lastCarve = 0
 		HP.Value = 100
 		touchingParts[building] = {}
 		setFxState("Intact", nil, nil, nil)
@@ -993,7 +1016,7 @@ local function initBuilding()
 			if windowApi.resetBuilding then windowApi.resetBuilding(building) end
 		end
 
-		local function onDestroyed()
+		local function onDestroyed(byBeam)
 			if destroyed[building] then return end
 			destroyed[building] = true
 
@@ -1003,7 +1026,7 @@ local function initBuilding()
 			local angle = math.rad(rand(10, 22))
 			local useBaseSound = base:FindFirstChildOfClass("Sound") ~= nil and math.random() < 0.5
 			setFxState("Destroyed", direction, angle, 1)
-			fireBuildingFX("Destroy", building, direction, angle, useBaseSound)
+			fireBuildingFX("Destroy", building, direction, angle, useBaseSound, byBeam == true)
 
 			if windowApi.flickerBuilding then
 				windowApi.flickerBuilding(building, RUMBLE_TIME + COLLAPSE_TIME, true)
@@ -1031,11 +1054,16 @@ local function initBuilding()
 			fireBuildingFX("Half", building, fraction, angle, direction)
 		end
 
-		local function applyDamage(amount, rewardsByPlayer)
+		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam)
 			if HP.Value <= 0 or destroyed[building] then return false end
 			HP.Value -= amount
 			if HP.Value <= 50 and not halfTriggered then halfCollapse() end
 			fireBuildingFX("Hit", building, HP.Value)
+			local nowc = os.clock()
+			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
+				lastCarve = nowc
+				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value)
+			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker > 0.35 then
 				lastFlicker = os.clock()
 				windowApi.flickerBuilding(building, 0.45, false)
@@ -1044,7 +1072,7 @@ local function initBuilding()
 			for player in rewardsByPlayer do reward(player, math.random(1, 3), amount, building) end
 			if HP.Value <= 0 then
 				HP.Value = 0
-				onDestroyed()
+				onDestroyed(isBeam == true)
 			end
 			return true
 		end
@@ -1054,25 +1082,38 @@ local function initBuilding()
 			if damaging then return end
 			damaging = true
 			task.spawn(function()
+				local primed = false
 				while true do
 					local set = touchingParts[building]
 					if not set or HP.Value <= 0 or destroyed[building] then break end
 
-					local rewards, any = {}, false
+					local rewards, any, beamHit, hitPos = {}, false, false, nil
 					for hit in set do
 						if not hit.Parent then
 							set[hit] = nil
 							hitboxOwners[hit] = nil
 						else
 							any = true
+							if not hitPos then hitPos = hit.Position end
+							if string.find(hit.Name:lower(), "beam", 1, true) then beamHit = true end
 							local owner = hitboxOwners[hit]
 							if owner then rewards[owner] = (rewards[owner] or 0) + 1 end
 						end
 					end
 					if not any then break end
 
-					applyDamage(20, rewards)
-					task.wait(0.5)
+					if beamHit then
+						if primed then
+							applyDamage(BEAM_BUILDING_DAMAGE, rewards, hitPos, true)
+						else
+							primed = true
+							applyDamage(BEAM_INITIAL_DAMAGE, rewards, hitPos, true)
+						end
+						task.wait(BEAM_BUILDING_TICK)
+					else
+						applyDamage(MELEE_BUILDING_DAMAGE, rewards, hitPos, false)
+						task.wait(MELEE_BUILDING_TICK)
+					end
 				end
 				damaging = false
 			end)

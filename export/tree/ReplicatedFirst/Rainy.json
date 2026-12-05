@@ -4,10 +4,13 @@
   "Properties": {
     "CelestialBodiesShown": false,
     "ClassName": "Sky",
+    "MoonTextureId": "rbxasset://sky/moon.jpg",
     "SkyboxBackContent": {
       "Type": "Content",
       "Value": "Content(Uri=http://www.roblox.com/asset/?id=366317731)"
     },
+    "SkyboxBk": "http://www.roblox.com/asset/?id=366317731",
+    "SkyboxDn": "http://www.roblox.com/asset/?id=366317751",
     "SkyboxDownContent": {
       "Type": "Content",
       "Value": "Content(Uri=http://www.roblox.com/asset/?id=366317751)"
@@ -16,18 +19,23 @@
       "Type": "Content",
       "Value": "Content(Uri=http://www.roblox.com/asset/?id=366317771)"
     },
+    "SkyboxFt": "http://www.roblox.com/asset/?id=366317771",
     "SkyboxLeftContent": {
       "Type": "Content",
       "Value": "Content(Uri=http://www.roblox.com/asset/?id=366317794)"
     },
+    "SkyboxLf": "http://www.roblox.com/asset/?id=366317794",
     "SkyboxRightContent": {
       "Type": "Content",
       "Value": "Content(Uri=http://www.roblox.com/asset/?id=366317814)"
     },
+    "SkyboxRt": "http://www.roblox.com/asset/?id=366317814",
+    "SkyboxUp": "http://www.roblox.com/asset/?id=366317824",
     "SkyboxUpContent": {
       "Type": "Content",
       "Value": "Content(Uri=http://www.roblox.com/asset/?id=366317824)"
     },
-    "StarCount": 1334
+    "StarCount": 1334,
+    "SunTextureId": "rbxasset://sky/sun.jpg"
   }
 }

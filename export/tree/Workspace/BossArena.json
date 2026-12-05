@@ -9,6 +9,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1009,
@@ -47,7 +48,8 @@
           "Z": 15
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -59,6 +61,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1009,
@@ -97,7 +100,8 @@
           "Z": 15
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -109,6 +113,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Forest green",
         "CFrame": {
           "Position": [
             -1009,
@@ -147,7 +152,8 @@
           "Z": 15
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Forest green"
       }
     },
     {
@@ -159,6 +165,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1009,
@@ -197,7 +204,8 @@
           "Z": 159
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -209,6 +217,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -912.5,
@@ -247,7 +256,8 @@
           "Z": 245
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -259,6 +269,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1009,
@@ -297,7 +308,8 @@
           "Z": 30
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -309,6 +321,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1009,
@@ -347,7 +360,8 @@
           "Z": 55
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -359,6 +373,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1009,
@@ -397,7 +412,8 @@
           "Z": 100
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -409,6 +425,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -739,
@@ -447,7 +464,8 @@
           "Z": 362
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -459,6 +477,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1220,
@@ -497,7 +516,8 @@
           "Z": 362
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -509,6 +529,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -776.2699584960938,
@@ -547,7 +568,8 @@
           "Z": 2047
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -559,6 +581,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1186.0946044921875,
@@ -597,7 +620,8 @@
           "Z": 678
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -609,6 +633,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -974,
@@ -647,7 +672,8 @@
           "Z": 149
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -659,6 +685,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1271.6248779296875,
@@ -697,7 +724,8 @@
           "Z": 678
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -709,6 +737,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -634.6248779296875,
@@ -747,7 +776,8 @@
           "Z": 678
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -759,6 +789,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1447.1248779296875,
@@ -797,7 +828,8 @@
           "Z": 678
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -809,6 +841,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -963.1248779296875,
@@ -847,7 +880,8 @@
           "Z": 678
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -859,6 +893,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -546.1248779296875,
@@ -897,7 +932,8 @@
           "Z": 678
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -909,6 +945,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -1003.1248779296875,
@@ -947,7 +984,8 @@
           "Z": 1
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -959,6 +997,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -912.5,
@@ -998,7 +1037,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Bright red"
       }
     },
     {
@@ -1010,6 +1050,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Bright red",
         "CFrame": {
           "Position": [
             -974,
@@ -1048,7 +1089,8 @@
           "Z": 149
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Bright red"
       }
     },
     {
@@ -1060,6 +1102,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burnt Sienna",
         "CFrame": {
           "Position": [
             -903.0119018554688,
@@ -1098,7 +1141,8 @@
           "Z": 146.53321838378906
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Burnt Sienna"
       }
     },
     {
@@ -1112,6 +1156,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1009,
@@ -1150,7 +1195,8 @@
               "Z": 38
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1162,6 +1208,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1009,
@@ -1200,7 +1247,8 @@
               "Z": 38
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1212,6 +1260,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1001.5,
@@ -1250,7 +1299,8 @@
               "Z": 70
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1262,6 +1312,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -999.8176879882812,
@@ -1300,7 +1351,8 @@
               "Z": 14
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1312,6 +1364,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1000.0765991210938,
@@ -1350,7 +1403,8 @@
               "Z": 16
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1362,6 +1416,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -953.7346801757812,
@@ -1400,7 +1455,8 @@
               "Z": 16
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1412,6 +1468,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -960.2717895507812,
@@ -1450,7 +1507,8 @@
               "Z": 14
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1462,6 +1520,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -982.1179809570312,
@@ -1500,7 +1559,8 @@
               "Z": 70
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1512,6 +1572,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -976.5465087890625,
@@ -1550,7 +1611,8 @@
               "Z": 16
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1562,6 +1624,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -979.7962646484375,
@@ -1600,7 +1663,8 @@
               "Z": 14
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1612,6 +1676,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -991.9755249023438,
@@ -1650,7 +1715,8 @@
               "Z": 70
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1662,6 +1728,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -936.9435424804688,
@@ -1700,7 +1767,8 @@
               "Z": 16
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1712,6 +1780,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -940.1932983398438,
@@ -1750,7 +1819,8 @@
               "Z": 14
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1762,6 +1832,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -952.37255859375,
@@ -1800,7 +1871,8 @@
               "Z": 70
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1812,6 +1884,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1030.7584228515625,
@@ -1850,7 +1923,8 @@
               "Z": 16
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1862,6 +1936,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1034.5086669921875,
@@ -1900,7 +1975,8 @@
               "Z": 14
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1912,6 +1988,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1043.43798828125,
@@ -1950,7 +2027,8 @@
               "Z": 70
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -1962,6 +2040,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1019.87744140625,
@@ -2000,7 +2079,8 @@
               "Z": 16
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -2012,6 +2092,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1020.1365966796875,
@@ -2050,7 +2131,8 @@
               "Z": 14
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         },
         {
@@ -2062,6 +2144,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Bright red",
             "CFrame": {
               "Position": [
                 -1018.4542236328125,
@@ -2100,7 +2183,8 @@
               "Z": 70
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Bright red"
           }
         }
       ],
@@ -2141,6 +2225,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2159,6 +2244,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2177,6 +2263,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2195,6 +2282,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2213,6 +2301,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2231,6 +2320,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2249,6 +2339,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2267,6 +2358,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2285,6 +2377,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2303,6 +2396,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2321,6 +2415,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2339,6 +2434,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2357,6 +2453,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2375,6 +2472,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2393,6 +2491,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2411,6 +2510,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2429,6 +2529,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2447,6 +2548,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2465,6 +2567,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2483,6 +2586,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2501,6 +2605,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2519,6 +2624,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2537,6 +2643,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2555,6 +2662,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2573,6 +2681,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2591,6 +2700,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2609,6 +2719,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2627,6 +2738,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2645,6 +2757,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2663,6 +2776,7 @@
             "Rate": 10000,
             "Size": "0 > 6.4374995, 1 > 0.062499642",
             "Speed": "2, 2",
+            "Texture": "rbxassetid://244514423",
             "TextureContent": {
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://244514423)"
@@ -2679,6 +2793,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -1008.873046875,
@@ -2714,7 +2829,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -2756,6 +2872,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Medium stone grey",
             "CFrame": {
               "Position": [
                 -1077.6820068359375,
@@ -2784,6 +2901,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2915297478)"
             },
+            "MeshId": "rbxassetid://2915297478",
             "RenderFidelity": "Enum.RenderFidelity.Precise",
             "RightSurface": "Enum.SurfaceType.Smooth",
             "RightSurfaceInput": "Enum.InputType.NoInput",
@@ -2796,8 +2914,10 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2913129928)"
             },
+            "TextureID": "rbxassetid://2913129928",
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Medium stone grey"
           }
         },
         {
@@ -2837,6 +2957,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Medium stone grey",
             "CFrame": {
               "Position": [
                 -1065.765625,
@@ -2865,6 +2986,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2915298024)"
             },
+            "MeshId": "rbxassetid://2915298024",
             "RenderFidelity": "Enum.RenderFidelity.Precise",
             "RightSurface": "Enum.SurfaceType.Smooth",
             "RightSurfaceInput": "Enum.InputType.NoInput",
@@ -2877,8 +2999,10 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2913129928)"
             },
+            "TextureID": "rbxassetid://2913129928",
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Medium stone grey"
           }
         }
       ],
@@ -2945,6 +3069,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Medium stone grey",
             "CFrame": {
               "Position": [
                 -864.283935546875,
@@ -2973,6 +3098,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2915297478)"
             },
+            "MeshId": "rbxassetid://2915297478",
             "RenderFidelity": "Enum.RenderFidelity.Precise",
             "RightSurface": "Enum.SurfaceType.Smooth",
             "RightSurfaceInput": "Enum.InputType.NoInput",
@@ -2985,8 +3111,10 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2913129928)"
             },
+            "TextureID": "rbxassetid://2913129928",
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Medium stone grey"
           }
         },
         {
@@ -3026,6 +3154,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Medium stone grey",
             "CFrame": {
               "Position": [
                 -871.570068359375,
@@ -3054,6 +3183,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2915298024)"
             },
+            "MeshId": "rbxassetid://2915298024",
             "RenderFidelity": "Enum.RenderFidelity.Precise",
             "RightSurface": "Enum.SurfaceType.Smooth",
             "RightSurfaceInput": "Enum.InputType.NoInput",
@@ -3066,8 +3196,10 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://2913129928)"
             },
+            "TextureID": "rbxassetid://2913129928",
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Medium stone grey"
           }
         }
       ],

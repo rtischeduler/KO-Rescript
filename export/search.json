@@ -93,6 +93,12 @@
     {
       "class": "StringValue",
       "detail": "PlayerName",
+      "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/HitParts/HeiseiBlast/PlayerName",
+      "why": "name"
+    },
+    {
+      "class": "StringValue",
+      "detail": "PlayerName",
       "path": "ServerStorage/Kaijus/Evo shin/HitParts/HeiseiBlast/PlayerName",
       "why": "name"
     }

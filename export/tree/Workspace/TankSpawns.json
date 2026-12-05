@@ -9,6 +9,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -1260.749267578125,
@@ -45,7 +46,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -57,6 +59,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -97.06324005126953,
@@ -93,7 +96,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -105,6 +109,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -244.56808471679688,
@@ -141,7 +146,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -153,6 +159,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             -1258.0682373046875,
@@ -189,7 +196,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     }
   ],

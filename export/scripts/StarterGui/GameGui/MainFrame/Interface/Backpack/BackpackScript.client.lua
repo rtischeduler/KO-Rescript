@@ -99,6 +99,7 @@ local beamPredictHitbox = nil
 local beamEndsReparented = false
 local beamClientFx = nil
 local BeamClientFX = require(game:GetService("ReplicatedStorage"):WaitForChild("BeamClientFX"))
+local BeamVFX = require(game:GetService("ReplicatedStorage"):WaitForChild("BeamVFX"))
 
 local stopBeamRotation
 local startBeamRotation
@@ -313,6 +314,7 @@ end
 local function needsAimPosition(eventName)
 	return eventName == "Beam" or eventName == "Attack2Event"
 		or eventName == "Attack3" or eventName == "Attack3Event"
+		or eventName == "Attack4" or eventName == "Attack4Event"
 end
 
 local function charHasBeamRig(char)
@@ -334,6 +336,7 @@ end
 local function isBeamEvent(eventName)
 	return eventName == "Beam" or eventName == "Attack2Event"
 		or eventName == "Attack3" or eventName == "Attack3Event"
+		or eventName == "Attack4" or eventName == "Attack4Event"
 end
 
 stopBeamRotation = function()
@@ -364,7 +367,8 @@ local beamPredictServerHitbox = nil
 local beamPredictLastTime = 0
 local beamPredictLocalOnly = false
 local beamPredictOrigins = {}
-local beamPredictLocalBeams = {}
+local beamPredictLocalVfx = nil
+local beamPredictStarts = {}
 local FOUR_SECOND_CHARGE = {["GODZILLA 2014"] = true, ["TITANUS GOJIRA"] = true, ["FROSTBITE GODZILLA"] = true}
 local PRED_CONFIRM_GRACE = 2
 
@@ -459,10 +463,10 @@ local function startBeamPrediction(localOnly)
 	end
 	beamClientFx = BeamClientFX.new(beamPredictChar)
 
-	-- Local-only prediction: the server has not started the beam yet, so show it ourselves.
 	beamPredictLocalOnly = localOnly == true
 	beamPredictOrigins = {}
-	beamPredictLocalBeams = {}
+	beamPredictLocalVfx = nil
+	beamPredictStarts = {}
 	if beamPredictLocalOnly then
 		for _, d in ipairs(beamPredictChar:GetDescendants()) do
 			if d:IsA("Attachment") and d.Name == "BeamEnd" then
@@ -478,14 +482,11 @@ local function startBeamPrediction(localOnly)
 				for _, c in ipairs(d:GetChildren()) do
 					if c:IsA("ParticleEmitter") or c:IsA("Light") then c.Enabled = true end
 				end
-			elseif d:IsA("Beam") and d.Parent and d.Parent:IsA("Attachment") and d.Parent.Name == "BeamStart" then
-				d.Transparency = NumberSequence.new(0)
-				d.LightEmission = 1
-				d.LightInfluence = 0
-				d.Enabled = true
-				table.insert(beamPredictLocalBeams, d)
+			elseif d:IsA("Attachment") and d.Name == "BeamStart" then
+				table.insert(beamPredictStarts, d)
 			end
 		end
+		beamPredictLocalVfx = BeamVFX.Build(beamPredictChar, beamPredictStarts, nil, false)
 	end
 
 	beamPredictionConnection = RunService.RenderStepped:Connect(function()
@@ -498,6 +499,11 @@ local function startBeamPrediction(localOnly)
 		beamPredictLastTime = now
 
 		local serverHitbox = findServerBeamHitbox()
+
+		if beamPredictLocalVfx and BeamVFX.ServerPresent(beamPredictStarts) then
+			BeamVFX.Destroy(beamPredictLocalVfx)
+			beamPredictLocalVfx = nil
+		end
 
 		if not beamEndsReparented and serverHitbox then
 			local reparentedAny = false
@@ -610,14 +616,11 @@ local function stopBeamPrediction()
 		beamPredictHitbox = nil
 	end
 
-	if beamPredictLocalOnly then
-		for _, b in ipairs(beamPredictLocalBeams) do
-			if b.Parent then b.Enabled = false end
-		end
-	end
+	BeamVFX.Destroy(beamPredictLocalVfx)
+	beamPredictLocalVfx = nil
+	beamPredictStarts = {}
 	beamPredictLocalOnly = false
 	beamPredictOrigins = {}
-	beamPredictLocalBeams = {}
 
 	beamEndsReparented = false
 	if beamPredictChar and beamPredictChar.Parent then
@@ -692,7 +695,6 @@ Knit.OnStart():andThen(function()
 			end
 		end
 		if beamActive and beamPredictionConnection then
-			-- already predicted locally; just adopt the server generation (no restart/flicker)
 			return
 		end
 		beamActive = true
@@ -1297,14 +1299,7 @@ player.CharacterAdded:Connect(function(character)
 	onCharacterDied(character)
 end)
 
-local KEY_TO_SLOT = {
-	[Enum.KeyCode.R] = 5,
-	[Enum.KeyCode.T] = 6,
-	[Enum.KeyCode.One] = 1,
-	[Enum.KeyCode.Two] = 2,
-	[Enum.KeyCode.Three] = 3,
-	[Enum.KeyCode.Four] = 4,
-}
+local KOSettings = require(game:GetService("ReplicatedStorage"):WaitForChild("KOSettings"))
 
 local GAMEPAD_TO_SLOT = {
 	[Enum.KeyCode.ButtonY] = 2,
@@ -1318,7 +1313,9 @@ local GAMEPAD_TO_SLOT = {
 UserInputService.InputBegan:Connect(function(input, gameProcessed)
 	if gameProcessed then return end
 
-	local slot = KEY_TO_SLOT[input.KeyCode] or GAMEPAD_TO_SLOT[input.KeyCode]
+	if KOSettings.IsRebinding() then return end
+
+	local slot = KOSettings.SlotForKey(input.KeyCode) or GAMEPAD_TO_SLOT[input.KeyCode]
 	if slot then
 		local eventName = slotToEvent[slot]
 		if eventName then

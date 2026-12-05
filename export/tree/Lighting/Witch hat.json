@@ -7,6 +7,7 @@
     "BackSurfaceInput": "Enum.InputType.NoInput",
     "BottomSurface": "Enum.SurfaceType.Smooth",
     "BottomSurfaceInput": "Enum.InputType.NoInput",
+    "BrickColor": "Really black",
     "CFrame": {
       "Position": [
         -189.2221221923828,
@@ -40,6 +41,7 @@
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://8940211668)"
     },
+    "MeshId": "rbxassetid://8940211668",
     "RightSurface": "Enum.SurfaceType.Smooth",
     "RightSurfaceInput": "Enum.InputType.NoInput",
     "Size": {
@@ -47,7 +49,9 @@
       "Y": 6.699343681335449,
       "Z": 6.305903911590576
     },
+    "TextureID": "",
     "TopSurface": "Enum.SurfaceType.Smooth",
-    "TopSurfaceInput": "Enum.InputType.NoInput"
+    "TopSurfaceInput": "Enum.InputType.NoInput",
+    "brickColor": "Really black"
   }
 }

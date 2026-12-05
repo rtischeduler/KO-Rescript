@@ -122,6 +122,14 @@
             "ClassName": "ModuleScript"
           },
           "SourceFile": "scripts/ServerScriptService/Server/Services/IndicatorService.lua"
+        },
+        {
+          "ClassName": "ModuleScript",
+          "Name": "FunnelService",
+          "Properties": {
+            "ClassName": "ModuleScript"
+          },
+          "SourceFile": "scripts/ServerScriptService/Server/Services/FunnelService.lua"
         }
       ],
       "ClassName": "Folder",
@@ -137,6 +145,14 @@
         "ClassName": "ModuleScript"
       },
       "SourceFile": "scripts/ServerScriptService/Server/Config.lua"
+    },
+    {
+      "ClassName": "ModuleScript",
+      "Name": "Codes",
+      "Properties": {
+        "ClassName": "ModuleScript"
+      },
+      "SourceFile": "scripts/ServerScriptService/Server/Codes.lua"
     }
   ],
   "ClassName": "Script",

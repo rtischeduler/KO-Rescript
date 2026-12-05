@@ -16,6 +16,7 @@
           "X": 15,
           "Y": 15
         },
+        "Texture": "rbxassetid://292289455",
         "TextureContent": {
           "Type": "Content",
           "Value": "Content(Uri=rbxassetid://292289455)"

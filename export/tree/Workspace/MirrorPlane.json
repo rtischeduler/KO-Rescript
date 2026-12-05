@@ -1,0 +1,86 @@
+{
+  "Children": [
+    {
+      "ClassName": "Texture",
+      "Name": "Texture",
+      "Properties": {
+        "ClassName": "Texture",
+        "Face": "Enum.NormalId.Front",
+        "MetalnessMap": "",
+        "NormalMap": "",
+        "RoughnessMap": "",
+        "Texture": "rbxassetid://8872803295",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://8872803295)"
+        },
+        "Transparency": 0.550000011920929
+      }
+    },
+    {
+      "ClassName": "Texture",
+      "Name": "Texture",
+      "Properties": {
+        "ClassName": "Texture",
+        "Face": "Enum.NormalId.Back",
+        "MetalnessMap": "",
+        "NormalMap": "",
+        "RoughnessMap": "",
+        "Texture": "rbxassetid://8872803295",
+        "TextureContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://8872803295)"
+        },
+        "Transparency": 0.550000011920929
+      }
+    }
+  ],
+  "ClassName": "Part",
+  "Name": "MirrorPlane",
+  "Properties": {
+    "Anchored": true,
+    "BackSurface": "Enum.SurfaceType.Smooth",
+    "BackSurfaceInput": "Enum.InputType.NoInput",
+    "BottomSurface": "Enum.SurfaceType.Smooth",
+    "BottomSurfaceInput": "Enum.InputType.NoInput",
+    "BrickColor": "Medium stone grey",
+    "CFrame": {
+      "Position": [
+        51.796268463134766,
+        361.8254699707031,
+        60.26884841918945
+      ],
+      "Rotation": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ]
+    },
+    "CanCollide": false,
+    "CanTouch": false,
+    "ClassName": "Part",
+    "FormFactor": "Enum.FormFactor.Brick",
+    "FrontSurface": "Enum.SurfaceType.Smooth",
+    "FrontSurfaceInput": "Enum.InputType.NoInput",
+    "LeftSurface": "Enum.SurfaceType.Smooth",
+    "LeftSurfaceInput": "Enum.InputType.NoInput",
+    "Material": "Enum.Material.Plastic",
+    "RightSurface": "Enum.SurfaceType.Smooth",
+    "RightSurfaceInput": "Enum.InputType.NoInput",
+    "Size": {
+      "X": 23.029998779296875,
+      "Y": 54.32339859008789,
+      "Z": 0.0010000000474974513
+    },
+    "TopSurface": "Enum.SurfaceType.Smooth",
+    "TopSurfaceInput": "Enum.InputType.NoInput",
+    "Transparency": 1,
+    "brickColor": "Medium stone grey"
+  }
+}

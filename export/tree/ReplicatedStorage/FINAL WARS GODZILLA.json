@@ -34,6 +34,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -54,6 +55,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -68,6 +70,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.0460205078125,
@@ -107,7 +110,8 @@
               "Z": 2.762040615081787
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -134,6 +138,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -154,6 +159,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -168,6 +174,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.00184631347656,
@@ -207,7 +214,8 @@
               "Z": 7.503582954406738
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -234,6 +242,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -254,6 +263,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -268,6 +278,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.04608154296875,
@@ -307,7 +318,8 @@
               "Z": 2.762040615081787
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -334,6 +346,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -354,6 +367,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -368,6 +382,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 94.40433502197266,
@@ -407,7 +422,8 @@
               "Z": 5.574895858764648
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -434,6 +450,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -454,6 +471,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -468,6 +486,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 95.89510345458984,
@@ -507,7 +526,8 @@
               "Z": 5.1693854331970215
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -534,6 +554,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -554,6 +575,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -568,6 +590,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.050048828125,
@@ -607,7 +630,8 @@
               "Z": 2.312114715576172
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -634,6 +658,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -654,6 +679,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -668,6 +694,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.97618103027344,
@@ -707,7 +734,8 @@
               "Z": 3.88615345954895
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -734,6 +762,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -754,6 +783,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -768,6 +798,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 95.89789581298828,
@@ -807,7 +838,8 @@
               "Z": 7.348155975341797
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -834,6 +866,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -854,6 +887,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -868,6 +902,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.04615020751953,
@@ -907,7 +942,8 @@
               "Z": 2.762040615081787
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -934,6 +970,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -954,6 +991,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -968,6 +1006,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 95.81175994873047,
@@ -1007,7 +1046,8 @@
               "Z": 6.966829299926758
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1034,6 +1074,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1054,6 +1095,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1068,6 +1110,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 97.72528076171875,
@@ -1107,7 +1150,8 @@
               "Z": 5.574895858764648
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1134,6 +1178,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1154,6 +1199,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1168,6 +1214,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 95.97911834716797,
@@ -1207,7 +1254,8 @@
               "Z": 1.6111425161361694
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1234,6 +1282,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1254,6 +1303,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1268,6 +1318,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.04621887207031,
@@ -1307,7 +1358,8 @@
               "Z": 2.762040615081787
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1334,6 +1386,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1354,6 +1407,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1368,6 +1422,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 97.25547790527344,
@@ -1407,7 +1462,8 @@
               "Z": 2.979945182800293
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1434,6 +1490,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1454,6 +1511,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1468,6 +1526,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.05013275146484,
@@ -1507,7 +1566,8 @@
               "Z": 2.312114715576172
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1534,6 +1594,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1554,6 +1615,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1568,6 +1630,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.0321273803711,
@@ -1607,7 +1670,8 @@
               "Z": 4.493495941162109
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1634,6 +1698,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1654,6 +1719,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1668,6 +1734,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 94.17874145507812,
@@ -1707,7 +1774,8 @@
               "Z": 5.574895858764648
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1734,6 +1802,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1754,6 +1823,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1768,6 +1838,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 95.96846771240234,
@@ -1807,7 +1878,8 @@
               "Z": 3.023104190826416
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1834,6 +1906,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1854,6 +1927,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1868,6 +1942,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 94.87561798095703,
@@ -1907,7 +1982,8 @@
               "Z": 2.979945182800293
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -1934,6 +2010,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -1954,6 +2031,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -1968,6 +2046,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 94.58855438232422,
@@ -2007,7 +2086,8 @@
               "Z": 3.88615345954895
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -2034,6 +2114,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -2054,6 +2135,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -2068,6 +2150,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 96.0388412475586,
@@ -2107,7 +2190,8 @@
               "Z": 3.785745620727539
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         },
         {
@@ -2134,6 +2218,7 @@
                 "Rotation": "0, 360",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "http://www.roblox.com/asset/?id=243098098",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=http://www.roblox.com/asset/?id=243098098)"
@@ -2154,6 +2239,7 @@
                 "RotSpeed": "1, 1",
                 "Rotation": "100000, 100000",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -2168,6 +2254,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Fossil",
             "CFrame": {
               "Position": [
                 97.72516632080078,
@@ -2207,7 +2294,8 @@
               "Z": 5.574895858764648
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Fossil"
           }
         }
       ],
@@ -2262,6 +2350,7 @@
               "Type": "Content",
               "Value": "Content(Uri=1152828ea0e7a230a98247b0bd0729aa)"
             },
+            "AnimationId": "1152828ea0e7a230a98247b0bd0729aa",
             "ClassName": "Animation"
           }
         },
@@ -7891,6 +7980,7 @@
               "Type": "Content",
               "Value": "Content(Uri=1152828ea0e7a230a98247b0bd0729aa)"
             },
+            "AnimationId": "1152828ea0e7a230a98247b0bd0729aa",
             "ClassName": "Animation"
           }
         },
@@ -13537,6 +13627,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 101.6128921508789,
@@ -13576,7 +13667,8 @@
               "Z": 4.599702835083008
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -14457,6 +14549,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 96.2863540649414,
@@ -14496,7 +14589,8 @@
               "Z": 3.7445976734161377
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -14516,6 +14610,7 @@
                 "Rotation": "100000, 100000",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -14530,6 +14625,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Cyan",
             "CFrame": {
               "Position": [
                 96.3111801147461,
@@ -14571,7 +14667,8 @@
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
             "TopSurfaceInput": "Enum.InputType.NoInput",
-            "Transparency": 1
+            "Transparency": 1,
+            "brickColor": "Cyan"
           }
         },
         {
@@ -14581,7 +14678,9 @@
               "Name": "Mesh",
               "Properties": {
                 "ClassName": "SpecialMesh",
-                "MeshType": "Enum.MeshType.Sphere"
+                "MeshId": "",
+                "MeshType": "Enum.MeshType.Sphere",
+                "TextureId": ""
               }
             },
             {
@@ -14788,6 +14887,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 101.95909118652344,
@@ -14827,7 +14927,8 @@
               "Z": 1.284297227859497
             },
             "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -14837,7 +14938,9 @@
               "Name": "Mesh",
               "Properties": {
                 "ClassName": "SpecialMesh",
-                "MeshType": "Enum.MeshType.Sphere"
+                "MeshId": "",
+                "MeshType": "Enum.MeshType.Sphere",
+                "TextureId": ""
               }
             },
             {
@@ -15044,6 +15147,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 89.4574966430664,
@@ -15083,7 +15187,8 @@
               "Z": 1.4792784452438354
             },
             "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -15292,6 +15397,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 90.61388397216797,
@@ -15331,7 +15437,8 @@
               "Z": 4.599702835083008
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -15455,6 +15562,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 96.01712799072266,
@@ -15494,7 +15602,8 @@
               "Z": 6.180047035217285
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -15703,6 +15812,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 95.88822174072266,
@@ -15742,7 +15852,8 @@
               "Z": 2.6703903675079346
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -15753,6 +15864,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Black",
             "CFrame": {
               "Position": [
                 95.64138793945312,
@@ -15792,7 +15904,8 @@
               "Z": 0.6951514482498169
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
-            "TopSurfaceInput": "Enum.InputType.NoInput"
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Black"
           }
         },
         {
@@ -15812,6 +15925,7 @@
                 "Rotation": "100000, 100000",
                 "Size": "0 > 2, 1 > 2",
                 "Speed": "0, 0",
+                "Texture": "rbxasset://textures/particles/explosion01_implosion_main.dds",
                 "TextureContent": {
                   "Type": "Content",
                   "Value": "Content(Uri=rbxasset://textures/particles/explosion01_implosion_main.dds)"
@@ -15857,6 +15971,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Br. yellowish orange",
             "CFrame": {
               "Position": [
                 96.31117248535156,
@@ -15898,7 +16013,8 @@
             },
             "TopSurface": "Enum.SurfaceType.Smooth",
             "TopSurfaceInput": "Enum.InputType.NoInput",
-            "Transparency": 1
+            "Transparency": 1,
+            "brickColor": "Br. yellowish orange"
           }
         },
         {
@@ -15909,6 +16025,7 @@
             "BackSurfaceInput": "Enum.InputType.NoInput",
             "BottomSurface": "Enum.SurfaceType.Smooth",
             "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Tr. Red",
             "CFrame": {
               "Position": [
                 96.60897064208984,
@@ -15943,6 +16060,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://497065601)"
             },
+            "MeshId": "rbxassetid://497065601",
             "RenderFidelity": "Enum.RenderFidelity.Precise",
             "RightSurface": "Enum.SurfaceType.Smooth",
             "RightSurfaceInput": "Enum.InputType.NoInput",
@@ -15951,9 +16069,11 @@
               "Y": 163.30194091796875,
               "Z": 2.973176956176758
             },
+            "TextureID": "",
             "TopSurface": "Enum.SurfaceType.Smooth",
             "TopSurfaceInput": "Enum.InputType.NoInput",
-            "Transparency": 1
+            "Transparency": 1,
+            "brickColor": "Tr. Red"
           }
         }
       ],
@@ -16004,6 +16124,7 @@
                   "Value": "Content(Uri=rbxassetid://3240051349)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3240051349",
                 "Volume": 10
               }
             },
@@ -16026,6 +16147,7 @@
                   "Value": "Content(Uri=rbxassetid://3240158882)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3240158882",
                 "Volume": 10
               }
             },
@@ -16048,6 +16170,7 @@
                   "Value": "Content(Uri=rbxassetid://3240117418)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3240117418",
                 "Volume": 10
               }
             },
@@ -16070,6 +16193,7 @@
                   "Value": "Content(Uri=rbxassetid://3165303798)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3165303798",
                 "Volume": 2
               }
             },
@@ -16092,6 +16216,7 @@
                   "Value": "Content(Uri=rbxassetid://3588205950)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3588205950",
                 "Volume": 7
               }
             },
@@ -16456,6 +16581,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://124663268481239)"
             },
+            "AnimationId": "rbxassetid://124663268481239",
             "ClassName": "Animation"
           }
         },
@@ -16467,6 +16593,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://102363305127597)"
             },
+            "AnimationId": "rbxassetid://102363305127597",
             "ClassName": "Animation"
           }
         },
@@ -16478,6 +16605,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://79770174609241)"
             },
+            "AnimationId": "rbxassetid://79770174609241",
             "ClassName": "Animation"
           }
         },
@@ -16489,6 +16617,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://122040866320582)"
             },
+            "AnimationId": "rbxassetid://122040866320582",
             "ClassName": "Animation"
           }
         },
@@ -16500,6 +16629,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://123894588768100)"
             },
+            "AnimationId": "rbxassetid://123894588768100",
             "ClassName": "Animation"
           }
         },
@@ -16511,6 +16641,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://74729606530654)"
             },
+            "AnimationId": "rbxassetid://74729606530654",
             "ClassName": "Animation"
           }
         },
@@ -16522,6 +16653,7 @@
               "Type": "Content",
               "Value": "Content(Uri=rbxassetid://74729606530654)"
             },
+            "AnimationId": "rbxassetid://74729606530654",
             "ClassName": "Animation"
           }
         }
@@ -16543,12 +16675,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -16559,6 +16693,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.83373260498047,
@@ -16598,7 +16733,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -16612,12 +16748,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -16628,6 +16766,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.63562774658203,
@@ -16667,7 +16806,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -16681,12 +16821,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -16697,6 +16839,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.23560333251953,
@@ -16736,7 +16879,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -16746,7 +16890,9 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
-            "MeshType": "Enum.MeshType.Sphere"
+            "MeshId": "",
+            "MeshType": "Enum.MeshType.Sphere",
+            "TextureId": ""
           }
         },
         {
@@ -16806,6 +16952,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.10871124267578,
@@ -16845,7 +16992,8 @@
           "Z": 3.9898359775543213
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -16859,12 +17007,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -16875,6 +17025,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.7343978881836,
@@ -16914,7 +17065,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -16928,12 +17080,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -16944,6 +17098,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.89833068847656,
@@ -16983,7 +17138,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -16997,12 +17153,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17013,6 +17171,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.21782684326172,
@@ -17052,7 +17211,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17066,12 +17226,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17082,6 +17244,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.35409545898438,
@@ -17121,7 +17284,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17135,12 +17299,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17151,6 +17317,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.72154998779297,
@@ -17190,7 +17357,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17204,12 +17372,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.138636514544487,
               "Y": 0.2461036741733551,
               "Z": 0.12808199226856232
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17220,6 +17390,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.55097198486328,
@@ -17259,7 +17430,8 @@
           "Z": 0.5030154585838318
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17273,12 +17445,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.138636514544487,
               "Y": 0.2461036741733551,
               "Z": 0.12808199226856232
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17289,6 +17463,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.32341003417969,
@@ -17328,7 +17503,8 @@
           "Z": 0.5030154585838318
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17342,12 +17518,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17358,6 +17536,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.56018829345703,
@@ -17397,7 +17576,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17411,12 +17591,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17427,6 +17609,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.2695541381836,
@@ -17466,7 +17649,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17480,12 +17664,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17496,6 +17682,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.49215698242188,
@@ -17535,7 +17722,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17549,12 +17737,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17565,6 +17755,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.9671401977539,
@@ -17604,7 +17795,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17618,12 +17810,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17634,6 +17828,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.77368927001953,
@@ -17673,7 +17868,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17687,12 +17883,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.138636514544487,
               "Y": 0.2461036741733551,
               "Z": 0.12808199226856232
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17703,6 +17901,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.01065063476562,
@@ -17742,7 +17941,8 @@
           "Z": 0.5030154585838318
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17756,12 +17956,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.138636514544487,
               "Y": 0.2461036741733551,
               "Z": 0.12808199226856232
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17772,6 +17974,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.07645416259766,
@@ -17811,7 +18014,8 @@
           "Z": 0.5030154585838318
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17825,12 +18029,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.138636514544487,
               "Y": 0.2461036741733551,
               "Z": 0.12808199226856232
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17841,6 +18047,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.77580261230469,
@@ -17880,7 +18087,8 @@
           "Z": 0.5030154585838318
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17894,12 +18102,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17910,6 +18120,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.70037078857422,
@@ -17949,7 +18160,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -17963,12 +18175,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -17979,6 +18193,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.28429412841797,
@@ -18018,7 +18233,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18032,12 +18248,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18048,6 +18266,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.5179214477539,
@@ -18087,7 +18306,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18101,12 +18321,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18117,6 +18339,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.20492553710938,
@@ -18156,7 +18379,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18170,12 +18394,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18186,6 +18412,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.37215423583984,
@@ -18225,7 +18452,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18239,12 +18467,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18255,6 +18485,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.17224884033203,
@@ -18294,7 +18525,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18308,12 +18540,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18324,6 +18558,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.31459045410156,
@@ -18363,7 +18598,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18377,12 +18613,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18393,6 +18631,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.02676391601562,
@@ -18432,7 +18671,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18446,12 +18686,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18462,6 +18704,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.91073608398438,
@@ -18501,7 +18744,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18515,12 +18759,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18531,6 +18777,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.74435424804688,
@@ -18570,7 +18817,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18584,12 +18832,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18600,6 +18850,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.01679992675781,
@@ -18639,7 +18890,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18653,12 +18905,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18669,6 +18923,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.21759796142578,
@@ -18708,7 +18963,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18722,12 +18978,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18738,6 +18996,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.81809997558594,
@@ -18777,7 +19036,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18787,12 +19047,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.7459336519241333,
               "Y": 1,
               "Z": 0.6612206697463989
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18803,6 +19065,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             90.15911865234375,
@@ -18842,7 +19105,8 @@
           "Z": 0.547685444355011
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -18856,12 +19120,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18872,6 +19138,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.26897430419922,
@@ -18911,7 +19178,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18925,12 +19193,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -18941,6 +19211,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.54507446289062,
@@ -18980,7 +19251,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -18994,12 +19266,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19010,6 +19284,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.92623901367188,
@@ -19049,7 +19324,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19059,12 +19335,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.955426037311554,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19075,6 +19353,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             89.67102813720703,
@@ -19114,7 +19393,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -19128,12 +19408,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19144,6 +19426,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.19649505615234,
@@ -19183,7 +19466,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19193,12 +19477,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.955426037311554,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19209,6 +19495,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             89.6399154663086,
@@ -19248,7 +19535,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -19262,12 +19550,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19278,6 +19568,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.53172302246094,
@@ -19317,7 +19608,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19327,12 +19619,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.955426037311554,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19343,6 +19637,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             89.48431396484375,
@@ -19382,7 +19677,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -19396,12 +19692,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19412,6 +19710,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.42174530029297,
@@ -19451,7 +19750,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19465,12 +19765,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19481,6 +19783,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.48104095458984,
@@ -19520,7 +19823,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19534,12 +19838,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19550,6 +19856,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.23050689697266,
@@ -19589,7 +19896,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19603,12 +19911,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -19619,6 +19929,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.2763671875,
@@ -19658,7 +19969,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -19672,6 +19984,7 @@
               "Value": "Content(Uri=rbxassetid://1136148689)"
             },
             "ClassName": "Sound",
+            "SoundId": "rbxassetid://1136148689",
             "Volume": 10
           }
         },
@@ -19684,6 +19997,7 @@
               "Value": "Content(Uri=rbxassetid://1059748343)"
             },
             "ClassName": "Sound",
+            "SoundId": "rbxassetid://1059748343",
             "Volume": 10
           }
         },
@@ -20625,6 +20939,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.24943542480469,
@@ -20664,7 +20979,8 @@
           "Z": 4.619455337524414
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -20674,12 +20990,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.955426037311554,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -20690,6 +21008,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             101.86032104492188,
@@ -20729,7 +21048,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -20743,12 +21063,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -20759,6 +21081,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.25674438476562,
@@ -20798,7 +21121,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -20812,12 +21136,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -20828,6 +21154,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.27080535888672,
@@ -20867,7 +21194,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -20881,12 +21209,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -20897,6 +21227,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.0767822265625,
@@ -20936,7 +21267,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -20950,12 +21282,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -20966,6 +21300,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.43641662597656,
@@ -21005,7 +21340,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21019,12 +21355,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21035,6 +21373,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.36809539794922,
@@ -21074,7 +21413,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21088,12 +21428,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21104,6 +21446,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.33245086669922,
@@ -21143,7 +21486,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21153,12 +21497,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.955426037311554,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21169,6 +21515,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             102.15591430664062,
@@ -21208,7 +21555,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -21222,12 +21570,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21238,6 +21588,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.76285552978516,
@@ -21277,7 +21628,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21291,12 +21643,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21307,6 +21661,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             97.45706176757812,
@@ -21346,7 +21701,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21356,12 +21712,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.955426037311554,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21372,6 +21730,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             101.47926330566406,
@@ -21411,7 +21770,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -21425,12 +21785,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21441,6 +21803,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.46366119384766,
@@ -21480,7 +21843,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21494,12 +21858,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21510,6 +21876,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.91791534423828,
@@ -21549,7 +21916,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21563,12 +21931,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21579,6 +21949,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.67460632324219,
@@ -21618,7 +21989,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21632,12 +22004,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21648,6 +22022,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.95779418945312,
@@ -21687,7 +22062,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21701,12 +22077,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.138636514544487,
               "Y": 0.2461036741733551,
               "Z": 0.12808199226856232
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21717,6 +22095,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.30599212646484,
@@ -21756,7 +22135,8 @@
           "Z": 0.5030154585838318
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21770,12 +22150,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21786,6 +22168,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             96.93379974365234,
@@ -21825,7 +22208,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21835,12 +22219,14 @@
           "Name": "Mesh",
           "Properties": {
             "ClassName": "SpecialMesh",
+            "MeshId": "",
             "MeshType": "Enum.MeshType.Sphere",
             "Scale": {
               "X": 0.7543025612831116,
               "Y": 1,
               "Z": 0.8469212055206299
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21851,6 +22237,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.SmoothNoOutlines",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             100.95881652832031,
@@ -21890,7 +22277,8 @@
           "Z": 0.46404123306274414
         },
         "TopSurface": "Enum.SurfaceType.SmoothNoOutlines",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -21904,12 +22292,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21920,6 +22310,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.61004638671875,
@@ -21959,7 +22350,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -21973,12 +22365,14 @@
               "Type": "Content",
               "Value": "Content(Uri=http://www.roblox.com/asset/?id=249768539 )"
             },
+            "MeshId": "http://www.roblox.com/asset/?id=249768539 ",
             "MeshType": "Enum.MeshType.FileMesh",
             "Scale": {
               "X": 0.1090831533074379,
               "Y": 0.27633804082870483,
               "Z": 0.10077851265668869
-            }
+            },
+            "TextureId": ""
           }
         }
       ],
@@ -21989,6 +22383,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
         "CFrame": {
           "Position": [
             95.3835220336914,
@@ -22028,7 +22423,8 @@
           "Z": 0.49087396264076233
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
       }
     },
     {
@@ -22281,6 +22677,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.00447082519531,
@@ -22320,7 +22717,8 @@
           "Z": 5.120677471160889
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -22331,6 +22729,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             99.82984161376953,
@@ -22370,7 +22769,8 @@
           "Z": 1.428163766860962
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -22414,6 +22814,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             89.4800033569336,
@@ -22453,7 +22854,8 @@
           "Z": 1.0638086795806885
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -22464,6 +22866,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             92.53389739990234,
@@ -22503,7 +22906,8 @@
           "Z": 1.4174951314926147
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -22514,6 +22918,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             91.35584259033203,
@@ -22553,7 +22958,8 @@
           "Z": 1.4664703607559204
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -22597,6 +23003,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             89.4611587524414,
@@ -22636,7 +23043,8 @@
           "Z": 1.0638086795806885
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -22711,6 +23119,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.08668518066406,
@@ -22750,7 +23159,8 @@
           "Z": 7.400798797607422
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23008,6 +23418,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             95.84645080566406,
@@ -23047,7 +23458,8 @@
           "Z": 10.249215126037598
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23091,6 +23503,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             89.51052856445312,
@@ -23130,7 +23543,8 @@
           "Z": 1.0638086795806885
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23141,6 +23555,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             101.37110900878906,
@@ -23180,7 +23595,8 @@
           "Z": 1.4175188541412354
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23224,6 +23640,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             101.96941375732422,
@@ -23263,7 +23680,8 @@
           "Z": 1.0638086795806885
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23274,6 +23692,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             88.10810089111328,
@@ -23313,7 +23732,8 @@
           "Z": 1.6706815958023071
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -23357,6 +23777,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
         "CFrame": {
           "Position": [
             95.99070739746094,
@@ -23392,7 +23813,8 @@
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
         "TopSurfaceInput": "Enum.InputType.NoInput",
-        "Transparency": 1
+        "Transparency": 1,
+        "brickColor": "Medium stone grey"
       }
     },
     {
@@ -23650,6 +24072,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             95.89026641845703,
@@ -23689,7 +24112,8 @@
           "Z": 8.468955993652344
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23751,6 +24175,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             89.92144012451172,
@@ -23790,7 +24215,8 @@
           "Z": 2.437228202819824
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23834,6 +24260,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             101.50778198242188,
@@ -23873,7 +24300,8 @@
           "Z": 0.7146232724189758
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23884,6 +24312,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.41703796386719,
@@ -23923,7 +24352,8 @@
           "Z": 2.411012887954712
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -23934,6 +24364,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cool yellow",
         "CFrame": {
           "Position": [
             95.34740447998047,
@@ -23973,7 +24404,8 @@
           "Z": 1.3406107425689697
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cool yellow"
       }
     },
     {
@@ -24035,6 +24467,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             91.98567962646484,
@@ -24074,7 +24507,8 @@
           "Z": 7.461995601654053
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24283,6 +24717,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             95.94790649414062,
@@ -24322,7 +24757,8 @@
           "Z": 4.069167137145996
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24384,6 +24820,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             101.02783966064453,
@@ -24423,7 +24860,8 @@
           "Z": 5.569169998168945
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24467,6 +24905,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             102.29393768310547,
@@ -24506,7 +24945,8 @@
           "Z": 1.0638086795806885
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24517,6 +24957,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             97.19682312011719,
@@ -24556,7 +24997,8 @@
           "Z": 1.879516839981079
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -24618,6 +25060,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             90.84362030029297,
@@ -24657,7 +25100,8 @@
           "Z": 5.565589904785156
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24719,6 +25163,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             101.57221221923828,
@@ -24758,7 +25203,8 @@
           "Z": 2.437228202819824
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24820,6 +25266,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             100.55052185058594,
@@ -24859,7 +25306,8 @@
           "Z": 3.641024112701416
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -24921,6 +25369,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             100.00164794921875,
@@ -24960,7 +25409,8 @@
           "Z": 6.949704170227051
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25022,6 +25472,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             95.79793548583984,
@@ -25061,7 +25512,8 @@
           "Z": 1.3309568166732788
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25072,6 +25524,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             89.50191497802734,
@@ -25111,7 +25564,8 @@
           "Z": 1.7565048933029175
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -25155,6 +25609,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             89.85491943359375,
@@ -25194,7 +25649,8 @@
           "Z": 0.7146232724189758
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25205,6 +25661,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             103.28013610839844,
@@ -25244,7 +25701,8 @@
           "Z": 1.7566028833389282
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25319,6 +25777,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             95.92886352539062,
@@ -25358,7 +25817,8 @@
           "Z": 5.31441593170166
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25369,6 +25829,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.59563446044922,
@@ -25408,7 +25869,8 @@
           "Z": 1.2677264213562012
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25419,6 +25881,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Buttermilk",
         "CFrame": {
           "Position": [
             104.1360855102539,
@@ -25458,7 +25921,8 @@
           "Z": 1.4150609970092773
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Buttermilk"
       }
     },
     {
@@ -25520,6 +25984,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             91.38739013671875,
@@ -25559,7 +26024,8 @@
           "Z": 4.420947551727295
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25603,6 +26069,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             101.78483581542969,
@@ -25642,7 +26109,8 @@
           "Z": 1.0638086795806885
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     },
     {
@@ -25657,6 +26125,7 @@
             },
             "ClassName": "Sound",
             "Looped": true,
+            "SoundId": "rbxassetid://1049460767",
             "Volume": 2
           }
         },
@@ -26158,6 +26627,7 @@
         "BackSurfaceInput": "Enum.InputType.NoInput",
         "BottomSurface": "Enum.SurfaceType.Smooth",
         "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Black",
         "CFrame": {
           "Position": [
             96.15428161621094,
@@ -26197,7 +26667,8 @@
           "Z": 11.224122047424316
         },
         "TopSurface": "Enum.SurfaceType.Smooth",
-        "TopSurfaceInput": "Enum.InputType.NoInput"
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Black"
       }
     }
   ],

@@ -51,7 +51,8 @@
       "ClassName": "UICorner",
       "Name": "UICorner",
       "Properties": {
-        "ClassName": "UICorner"
+        "ClassName": "UICorner",
+        "CornerRadius": "0, 8"
       }
     },
     {

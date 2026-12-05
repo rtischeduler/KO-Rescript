@@ -6,6 +6,10 @@
       "Properties": {
         "ClassName": "Decal",
         "Face": "Enum.NormalId.Right",
+        "MetalnessMap": "",
+        "NormalMap": "",
+        "RoughnessMap": "",
+        "Texture": "rbxassetid://3133876331",
         "TextureContent": {
           "Type": "Content",
           "Value": "Content(Uri=rbxassetid://3133876331)"
@@ -21,6 +25,7 @@
     "BackSurfaceInput": "Enum.InputType.NoInput",
     "BottomSurface": "Enum.SurfaceType.Smooth",
     "BottomSurfaceInput": "Enum.InputType.NoInput",
+    "BrickColor": "Medium stone grey",
     "CFrame": {
       "Position": [
         -447.47540283203125,
@@ -55,6 +60,7 @@
       "Z": 66.49998474121094
     },
     "TopSurface": "Enum.SurfaceType.Smooth",
-    "TopSurfaceInput": "Enum.InputType.NoInput"
+    "TopSurfaceInput": "Enum.InputType.NoInput",
+    "brickColor": "Medium stone grey"
   }
 }

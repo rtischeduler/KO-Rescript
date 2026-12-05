@@ -47,6 +47,7 @@
                   "Value": "Content(Uri=rbxassetid://3588205950)"
                 },
                 "ClassName": "Sound",
+                "SoundId": "rbxassetid://3588205950",
                 "Volume": 7
               }
             }

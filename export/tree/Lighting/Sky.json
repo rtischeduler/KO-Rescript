@@ -3,10 +3,13 @@
   "Name": "Sky",
   "Properties": {
     "ClassName": "Sky",
+    "MoonTextureId": "rbxasset://sky/moon.jpg",
     "SkyboxBackContent": {
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://14053256616)"
     },
+    "SkyboxBk": "rbxassetid://14053256616",
+    "SkyboxDn": "rbxassetid://14053237521",
     "SkyboxDownContent": {
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://14053237521)"
@@ -15,17 +18,22 @@
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://14053244182)"
     },
+    "SkyboxFt": "rbxassetid://14053244182",
     "SkyboxLeftContent": {
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://14053252170)"
     },
+    "SkyboxLf": "rbxassetid://14053252170",
     "SkyboxRightContent": {
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://14053238864)"
     },
+    "SkyboxRt": "rbxassetid://14053238864",
+    "SkyboxUp": "rbxassetid://14053236181",
     "SkyboxUpContent": {
       "Type": "Content",
       "Value": "Content(Uri=rbxassetid://14053236181)"
-    }
+    },
+    "SunTextureId": "rbxasset://sky/sun.jpg"
   }
 }

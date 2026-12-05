@@ -9,6 +9,7 @@
           "Value": "Content(Uri=rbxassetid://3587004588)"
         },
         "ClassName": "Sound",
+        "SoundId": "rbxassetid://3587004588",
         "Volume": 2
       }
     },
@@ -222,6 +223,7 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageLabel",
+                    "Image": "rbxassetid://3393183123",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=rbxassetid://3393183123)"
@@ -304,6 +306,7 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageLabel",
+                    "Image": "rbxassetid://3408204743",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=rbxassetid://3408204743)"
@@ -423,6 +426,7 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageLabel",
+                    "Image": "rbxassetid://3588010932",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=rbxassetid://3588010932)"
@@ -505,6 +509,7 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageLabel",
+                    "Image": "rbxassetid://3393183497",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=rbxassetid://3393183497)"
@@ -587,6 +592,7 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageLabel",
+                    "Image": "rbxassetid://3393183859",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=rbxassetid://3393183859)"
@@ -1379,15 +1385,18 @@
                     },
                     "BorderMode": "Enum.BorderMode.Outline",
                     "ClassName": "ImageButton",
+                    "HoverImage": "http://www.roblox.com/asset/?id=5044538530",
                     "HoverImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044538530)"
                     },
+                    "Image": "http://www.roblox.com/asset/?id=5044538530",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044538530)"
                     },
                     "Position": "0, 0, 0.04, 0",
+                    "PressedImage": "",
                     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
@@ -1426,15 +1435,18 @@
                     },
                     "BorderMode": "Enum.BorderMode.Outline",
                     "ClassName": "ImageButton",
+                    "HoverImage": "http://www.roblox.com/asset/?id=5044541884",
                     "HoverImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044541884)"
                     },
+                    "Image": "http://www.roblox.com/asset/?id=5044541396",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044541396)"
                     },
                     "Position": "0, 0, 0.18, 0",
+                    "PressedImage": "",
                     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
@@ -1500,15 +1512,18 @@
                     },
                     "BorderMode": "Enum.BorderMode.Outline",
                     "ClassName": "ImageButton",
+                    "HoverImage": "http://www.roblox.com/asset/?id=5044539486",
                     "HoverImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044539486)"
                     },
+                    "Image": "http://www.roblox.com/asset/?id=5044539836",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044539836)"
                     },
                     "Position": "0, 0, 0.32, 0",
+                    "PressedImage": "",
                     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
@@ -1547,15 +1562,18 @@
                     },
                     "BorderMode": "Enum.BorderMode.Outline",
                     "ClassName": "ImageButton",
+                    "HoverImage": "http://www.roblox.com/asset/?id=5044540861",
                     "HoverImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044540861)"
                     },
+                    "Image": "http://www.roblox.com/asset/?id=5044540341",
                     "ImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=http://www.roblox.com/asset/?id=5044540341)"
                     },
                     "Position": "0, 0, 0.46, 0",
+                    "PressedImage": "",
                     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
@@ -3252,6 +3270,7 @@
                         "BottomLeftRadius": "0, 7",
                         "BottomRightRadius": "0, 7",
                         "ClassName": "UICorner",
+                        "CornerRadius": "0, 7",
                         "TopLeftRadius": "0, 7",
                         "TopRightRadius": "0, 7"
                       }
@@ -3405,10 +3424,13 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageButton",
+                    "HoverImage": "rbxassetid://0",
                     "HoverImageContent": {
                       "Type": "Content",
                       "Value": "Content(Uri=rbxassetid://0)"
                     },
+                    "Image": "",
+                    "PressedImage": "",
                     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
@@ -3430,6 +3452,7 @@
                             "BottomLeftRadius": "0, 6",
                             "BottomRightRadius": "0, 6",
                             "ClassName": "UICorner",
+                            "CornerRadius": "0, 6",
                             "TopLeftRadius": "0, 6",
                             "TopRightRadius": "0, 6"
                           }
@@ -3465,6 +3488,7 @@
                         "BottomLeftRadius": "0, 4",
                         "BottomRightRadius": "0, 4",
                         "ClassName": "UICorner",
+                        "CornerRadius": "0, 4",
                         "TopLeftRadius": "0, 4",
                         "TopRightRadius": "0, 4"
                       }
@@ -3618,7 +3642,10 @@
                     "BorderMode": "Enum.BorderMode.Outline",
                     "BorderSizePixel": 0,
                     "ClassName": "ImageButton",
+                    "HoverImage": "",
+                    "Image": "",
                     "LayoutOrder": 999,
+                    "PressedImage": "",
                     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",
                     "SelectionBehaviorRight": "Enum.SelectionBehavior.Escape",
@@ -3785,6 +3812,7 @@
   "Properties": {
     "ClassName": "ScreenGui",
     "DisplayOrder": 2,
+    "IgnoreGuiInset": false,
     "ResetOnSpawn": false,
     "SelectionBehaviorDown": "Enum.SelectionBehavior.Escape",
     "SelectionBehaviorLeft": "Enum.SelectionBehavior.Escape",

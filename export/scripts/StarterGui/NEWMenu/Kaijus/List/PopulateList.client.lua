@@ -39,6 +39,17 @@ local statsFrame = kaijusFrame:FindFirstChild("Stats")
 local kaijuNameLabel = statsFrame and statsFrame:FindFirstChild("KaijuName")
 local levelLabel = statsFrame and statsFrame:FindFirstChild("Level")
 local kaijuImageLabel = statsFrame and statsFrame:FindFirstChild("KaijuImage")
+if kaijuImageLabel and kaijuImageLabel:IsA("GuiObject") then
+	kaijuImageLabel.Size = UDim2.new(0, 0, kaijuImageLabel.Size.Y.Scale, kaijuImageLabel.Size.Y.Offset)
+	local ratio = kaijuImageLabel:FindFirstChildOfClass("UIAspectRatioConstraint") or Instance.new("UIAspectRatioConstraint")
+	ratio.AspectRatio = 1
+	ratio.AspectType = Enum.AspectType.ScaleWithParentSize
+	ratio.DominantAxis = Enum.DominantAxis.Height
+	ratio.Parent = kaijuImageLabel
+	if kaijuImageLabel:IsA("ImageLabel") then
+		kaijuImageLabel.ScaleType = Enum.ScaleType.Fit
+	end
+end
 local skillPointsTxt = statsFrame and statsFrame:FindFirstChild("SkillPointsTxt")
 local selectButton = statsFrame and statsFrame:FindFirstChild("Select")
 local selectTxt = selectButton and selectButton:FindFirstChild("TXT")
@@ -280,6 +291,32 @@ local function selectKaiju(morphName)
 		end
 	end
 end
+local TextService = game:GetService("TextService")
+local DESC_BOX_HEIGHT = 34
+local descLabels = {}
+local function applyDescSizes()
+	if #descLabels == 0 then return end
+	local width = scrollingFrame.AbsoluteSize.X * 0.968 - 90
+	if width < 100 then width = 220 end
+	local chosen = 7
+	for size = 12, 7, -1 do
+		local fits = true
+		for _, label in ipairs(descLabels) do
+			local bounds = TextService:GetTextSize(label.Text, size, label.Font, Vector2.new(width, 10000))
+			if bounds.Y > DESC_BOX_HEIGHT then
+				fits = false
+				break
+			end
+		end
+		if fits then
+			chosen = size
+			break
+		end
+	end
+	for _, label in ipairs(descLabels) do
+		label.TextSize = chosen
+	end
+end
 local function populate()
 	local function buildCard(model)
 		local clone = scrollingFrame:FindFirstChild(model.Name)
@@ -292,17 +329,19 @@ local function populate()
 		clone.AnchorPoint = Vector2.new(0, 0)
 		clone.BackgroundTransparency = 0
 		clone.ZIndex = 2
-		if model.Name == "Eater Of Worlds" and player.Name ~= "L0tzie" and player.Name ~= "badkid235321" and player.Name ~= "riotfan1223" and player.Name ~= "cjax1710" then
+		if model.Name == "MG21" and string.lower(player.Name) ~= "l0tzie" then
 			clone.Visible = false
-		elseif model.Name == "LOTZIGAN" and player.Name ~= "L0tzie" then
+		elseif model.Name == "ENTITY" and string.lower(player.Name) ~= "l0tzie" and string.lower(player.Name) ~= "badkid235321" and string.lower(player.Name) ~= "riotfan1223" and string.lower(player.Name) ~= "cjax1710" then
 			clone.Visible = false
-		elseif model.Name == "UNCMINILLA" and player.Name ~= "24X_ROCK" and player.Name ~= "BlueEnderCookie_2" and player.Name ~= "riotfan1223" and player.Name ~= "HeiseiGodzilla19933" then
+		elseif model.Name == "LOTZIGAN" and string.lower(player.Name) ~= "l0tzie" then
+			clone.Visible = false
+		elseif model.Name == "UNCMINILLA" and string.lower(player.Name) ~= "24x_rock" and string.lower(player.Name) ~= "25x_rock" and string.lower(player.Name) ~= "blueendercookie_2" and string.lower(player.Name) ~= "riotfan1223" and string.lower(player.Name) ~= "heiseigodzilla19933" then
 			clone.Visible = false
 		elseif model.Name == "Munto"
-			and player.Name ~= "DenisTheCheeseKing" and player.Name ~= "DandyDandicusDancif" and player.Name ~= "Coral" then
+			and string.lower(player.Name) ~= "denisthecheeseking" and string.lower(player.Name) ~= "dandydandicusdancif" and string.lower(player.Name) ~= "coral" then
 			clone.Visible = false
 		elseif model.Name == "thedenis"
-			and player.Name ~= "DenisTheCheeseKing" then
+			and string.lower(player.Name) ~= "denisthecheeseking" then
 			clone.Visible = false
 		elseif model.Name == "Evo shin"
 			and string.lower(player.Name) ~= "brickrig1again_alt" then
@@ -324,6 +363,14 @@ local function populate()
 		local descLabel = clone:FindFirstChild("KaijuDescription")
 		if descLabel then
 			descLabel.Text = kaijuDesc
+			descLabel.TextScaled = false
+			descLabel.TextWrapped = true
+			descLabel.TextTruncate = Enum.TextTruncate.None
+			descLabel.TextXAlignment = Enum.TextXAlignment.Left
+			descLabel.TextYAlignment = Enum.TextYAlignment.Top
+			descLabel.ClipsDescendants = true
+			descLabel.Size = UDim2.new(1, -90, 0, DESC_BOX_HEIGHT)
+			descLabels[#descLabels + 1] = descLabel
 		end
 		local imageLabel = clone:FindFirstChild("KaijuImage")
 		if imageLabel then
@@ -362,6 +409,8 @@ local function populate()
 		end
 	end
 	template.Visible = false
+	applyDescSizes()
+	scrollingFrame:GetPropertyChangedSignal("AbsoluteSize"):Connect(applyDescSizes)
 	task.defer(refreshListCanvas)
 end
 if selectButton then

@@ -1,0 +1,9 @@
+{
+  "ClassName": "Script",
+  "Name": "GrantUncMinilla",
+  "Properties": {
+    "ClassName": "Script",
+    "RunContext": "Enum.RunContext.Legacy"
+  },
+  "SourceFile": "scripts/ServerScriptService/GrantUncMinilla.server.lua"
+}
