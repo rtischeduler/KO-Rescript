@@ -37,13 +37,65 @@ local LIST_AVAILABLE = false -- true: also print every model name found in SOURC
 local Players = game:GetService("Players")
 local ChangeHistoryService = game:GetService("ChangeHistoryService")
 
+local function norm(name)
+	return (name:lower():gsub("^%s+", ""):gsub("%s+$", ""))
+end
+
+-- exact match first, then case/space-insensitive (names like "Peak " have stray spaces)
+local function child(parent, name)
+	local exact = parent:FindFirstChild(name)
+	if exact then return exact end
+	local want = norm(name)
+	for _, c in parent:GetChildren() do
+		if norm(c.Name) == want then return c end
+	end
+end
+
 local function resolve(path)
 	local cur = game
 	for seg in path:gmatch("[^/]+") do
-		cur = cur and cur:FindFirstChild(seg)
+		cur = cur and child(cur, seg)
 		if not cur then return nil end
 	end
 	return cur
+end
+
+local function pathOf(inst)
+	local parts = {}
+	while inst and inst ~= game do
+		table.insert(parts, 1, inst.Name)
+		inst = inst.Parent
+	end
+	return table.concat(parts, "/")
+end
+
+-- shown when ALL_FROM is missing: what is in its parent, and anything named like its last segment
+local function explainMissing(path)
+	local parentPath, last = path:match("^(.*)/([^/]+)$")
+	local parent = parentPath and resolve(parentPath) or game
+	local lines = { ("%s not found in this place."):format(path) }
+	if parent then
+		local kids = {}
+		for _, c in parent:GetChildren() do table.insert(kids, ("%s [%s]"):format(c.Name, c.ClassName)) end
+		table.insert(lines, ("Children of %s: %s"):format(parentPath or "game", #kids > 0 and table.concat(kids, ", ") or "(none)"))
+	end
+	local needle = norm(last or path)
+	local hits = {}
+	for _, svc in { "Lighting", "ServerStorage", "ReplicatedStorage", "ReplicatedFirst", "Workspace", "StarterPack" } do
+		local root = game:FindFirstChild(svc)
+		if root then
+			for _, d in root:GetDescendants() do
+				if norm(d.Name):find(needle, 1, true) then
+					table.insert(hits, ("%s [%s]"):format(pathOf(d), d.ClassName))
+					if #hits >= 25 then break end
+				end
+			end
+		end
+	end
+	table.insert(lines, #hits > 0 and ("Instances named like '%s': %s"):format(last or path, table.concat(hits, ", "))
+		or ("No instance named like '%s' found in Lighting/ServerStorage/ReplicatedStorage/ReplicatedFirst/Workspace/StarterPack."):format(last or path))
+	table.insert(lines, "Set ALL_FROM to the right path (or run in the place/session that has it) and run again.")
+	return table.concat(lines, "\n")
 end
 
 local function findByName(name)
@@ -87,7 +139,9 @@ local right = look:Cross(Vector3.yAxis)
 local entries = {}
 if ALL_FROM then
 	local folder = resolve(ALL_FROM)
-	assert(folder, ("%s not found in this place - nothing was changed"):format(ALL_FROM))
+	if not folder then
+		error(explainMissing(ALL_FROM), 0)
+	end
 	for _, c in folder:GetChildren() do
 		if c:IsA("Model") then
 			table.insert(entries, { label = c.Name, model = c })
