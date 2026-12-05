@@ -40,12 +40,13 @@ local carving, debrisCount, smokeCount = 0, 0, 0
 -- Explosion sprite, values copied from the reference pull (ref/particles/Workspace.json ->
 -- Workspace/Part/ParticleEmitter). EXPLOSION_SIZE is that emitter's Size, scaled per building.
 local EXPLOSION_TEXTURE = "rbxassetid://9135699136"
-local EXPLOSION_SIZE = 30
+local EXPLOSION_SIZE = 55
+local EXPLOSION_SIZE_VARIANCE = 0.25 -- each explosion is randomly +/- this fraction of its size
 local EXPLOSION_LIFETIME = 3
 local EXPLOSION_SPEED = 1
 local EXPLOSION_DISTANCE = 700
-local MAX_EXPLOSIONS = 24
-local BEAM_BOOM_INTERVAL = 0.12
+local MAX_EXPLOSIONS = 56
+local BEAM_BOOM_INTERVAL = 0.08
 local explosionCount = 0
 local carveDisabled = false
 local replaced = setmetatable({}, { __mode = "k" })
@@ -569,7 +570,7 @@ local function explosionFX(pos, scale)
 	e.FlipbookStartRandom = false
 	e.FlipbookBlendFrames = true
 	e.Color = ColorSequence.new(Color3.new(1, 1, 1))
-	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale)
+	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale * rand(1 - EXPLOSION_SIZE_VARIANCE, 1 + EXPLOSION_SIZE_VARIANCE))
 	e.Transparency = NumberSequence.new(0)
 	e.Parent = att
 	e:Emit(1)
@@ -879,7 +880,7 @@ handlers.Half = function(building, fraction, angle, direction)
 	startAnim(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction), 1.6, 1.8, easeInOut)
 	dust(s, 25, 2)
 	collapseDust(s, 1.6, 0.55)
-	collapseExplosions(s, 1.6, 4, s.epoch, 0.8)
+	collapseExplosions(s, 1.6, 12, s.epoch, 0.8)
 end
 
 handlers.Destroy = function(building, direction, angle, useBaseSound)
@@ -908,7 +909,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 		spreadLeftovers(s)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
-		collapseExplosions(s, COLLAPSE_TIME, 12, epoch, 1)
+		collapseExplosions(s, COLLAPSE_TIME, 34, epoch, 1)
 		task.spawn(function()
 			local steps = 6
 			for i = 1, steps do
@@ -928,7 +929,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			dust(s, 80, 5)
 			addJolt(s, 5, 0.9)
-			for _ = 1, 3 do
+			for _ = 1, 5 do
 				explosionFX(buildingPoint(s, rand(0, 0.25)), explosionScale(s) * rand(1, 1.3))
 			end
 		end)
