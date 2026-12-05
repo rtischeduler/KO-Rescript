@@ -993,6 +993,7 @@ local function initBuilding()
 
 		local halfTriggered = false
 		local lastFlicker = 0
+		local lastCarve = 0
 		HP.Value = 100
 		touchingParts[building] = {}
 		setFxState("Intact", nil, nil, nil)
@@ -1051,11 +1052,16 @@ local function initBuilding()
 			fireBuildingFX("Half", building, fraction, angle, direction)
 		end
 
-		local function applyDamage(amount, rewardsByPlayer)
+		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam)
 			if HP.Value <= 0 or destroyed[building] then return false end
 			HP.Value -= amount
 			if HP.Value <= 50 and not halfTriggered then halfCollapse() end
 			fireBuildingFX("Hit", building, HP.Value)
+			local nowc = os.clock()
+			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
+				lastCarve = nowc
+				fireBuildingFX("Carve", building, hitPos, isBeam == true)
+			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker > 0.35 then
 				lastFlicker = os.clock()
 				windowApi.flickerBuilding(building, 0.45, false)
@@ -1079,13 +1085,14 @@ local function initBuilding()
 					local set = touchingParts[building]
 					if not set or HP.Value <= 0 or destroyed[building] then break end
 
-					local rewards, any, beamHit = {}, false, false
+					local rewards, any, beamHit, hitPos = {}, false, false, nil
 					for hit in set do
 						if not hit.Parent then
 							set[hit] = nil
 							hitboxOwners[hit] = nil
 						else
 							any = true
+							if not hitPos then hitPos = hit.Position end
 							if string.find(hit.Name:lower(), "beam", 1, true) then beamHit = true end
 							local owner = hitboxOwners[hit]
 							if owner then rewards[owner] = (rewards[owner] or 0) + 1 end
@@ -1095,14 +1102,14 @@ local function initBuilding()
 
 					if beamHit then
 						if primed then
-							applyDamage(BEAM_BUILDING_DAMAGE, rewards)
+							applyDamage(BEAM_BUILDING_DAMAGE, rewards, hitPos, true)
 						else
 							primed = true
-							applyDamage(BEAM_INITIAL_DAMAGE, rewards)
+							applyDamage(BEAM_INITIAL_DAMAGE, rewards, hitPos, true)
 						end
 						task.wait(BEAM_BUILDING_TICK)
 					else
-						applyDamage(MELEE_BUILDING_DAMAGE, rewards)
+						applyDamage(MELEE_BUILDING_DAMAGE, rewards, hitPos, false)
 						task.wait(MELEE_BUILDING_TICK)
 					end
 				end
