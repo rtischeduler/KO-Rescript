@@ -43,7 +43,6 @@ local EXPLOSION_TEXTURE = "rbxassetid://9135699136"
 local EXPLOSION_SIZE = 30
 local EXPLOSION_LIFETIME = 3
 local EXPLOSION_SPEED = 1
-local EXPLOSION_FADE_START = 0.65 -- fraction of lifetime where the sprite starts fading out
 local EXPLOSION_DISTANCE = 700
 local MAX_EXPLOSIONS = 24
 local BEAM_BOOM_INTERVAL = 0.12
@@ -556,13 +555,22 @@ local function explosionFX(pos, scale)
 	e.LightInfluence = 1
 	e.LockedToPart = true
 	e.ZOffset = 0
+	e.Squash = NumberSequence.new(0)
+	e.TimeScale = 1
+	e.VelocityInheritance = 0
+	e.WindAffectsDrag = false
+	e.ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume
+	e.ShapeInOut = Enum.ParticleEmitterShapeInOut.Outward
+	e.ShapePartial = 1
+	-- the texture is a 1024x1024 8x8 flipbook sheet: play its 64 frames once over each particle's life
+	e.FlipbookLayout = Enum.ParticleFlipbookLayout.Grid8x8
+	e.FlipbookMode = Enum.ParticleFlipbookMode.OneShot
+	e.FlipbookFramerate = NumberRange.new(1, 1)
+	e.FlipbookStartRandom = false
+	e.FlipbookBlendFrames = true
 	e.Color = ColorSequence.new(Color3.new(1, 1, 1))
 	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale)
-	e.Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, 0),
-		NumberSequenceKeypoint.new(EXPLOSION_FADE_START, 0),
-		NumberSequenceKeypoint.new(1, 1),
-	})
+	e.Transparency = NumberSequence.new(0)
 	e.Parent = att
 	e:Emit(1)
 	task.delay(EXPLOSION_LIFETIME + 0.25, function()
