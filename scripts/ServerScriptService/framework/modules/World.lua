@@ -95,7 +95,7 @@ local function initDayNight()
 		OutdoorAmbient = Color3.new(0.25, 0.28, 0.21),
 		ColorShift_Top = Color3.new(1, 0.75, 0.57),
 		ColorShift_Bottom = Color3.new(0.15, 0.15, 0.2),
-		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 5500,
+		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 14000,
 		Density = 0.3, AtmColor = Color3.new(0.7, 0.75, 0.85), Haze = 2,
 		Cloud = Color3.new(1, 1, 1),
 	}
@@ -104,12 +104,12 @@ local function initDayNight()
 		OutdoorAmbient = Color3.new(0.19, 0.22, 0.34),
 		ColorShift_Top = Color3.new(0.12, 0.15, 0.28),
 		ColorShift_Bottom = Color3.new(0.06, 0.07, 0.14),
-		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 3000,
+		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
 		Density = 0.4, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 3,
 		Cloud = Color3.new(0.12, 0.12, 0.16),
 	}
 	local RAIN = {
-		FogEndMul = 0.55, DensityAdd = 0.1, HazeAdd = 0.7,
+		FogEndMul = 0.85, DensityAdd = 0.05, HazeAdd = 0.4,
 		FogColor = Color3.new(0.35, 0.37, 0.4),
 		AtmColor = Color3.new(0.4, 0.42, 0.45),
 		Cloud = Color3.new(0.15, 0.15, 0.18),
@@ -235,7 +235,7 @@ local function initDayNight()
 end
 
 local function initWindowLights()
-	local LIT = Color3.fromRGB(197, 166, 89)
+	local LIT = Color3.fromRGB(222, 212, 150) -- drained light yellow (default outside October)
 	local DARK = Color3.new(0, 0, 0)
 
 	local windowsOn = false
@@ -993,6 +993,7 @@ local function initBuilding()
 
 		local halfTriggered = false
 		local lastFlicker = 0
+		local lastCarve = 0
 		HP.Value = 100
 		touchingParts[building] = {}
 		setFxState("Intact", nil, nil, nil)
@@ -1051,11 +1052,16 @@ local function initBuilding()
 			fireBuildingFX("Half", building, fraction, angle, direction)
 		end
 
-		local function applyDamage(amount, rewardsByPlayer)
+		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam)
 			if HP.Value <= 0 or destroyed[building] then return false end
 			HP.Value -= amount
 			if HP.Value <= 50 and not halfTriggered then halfCollapse() end
 			fireBuildingFX("Hit", building, HP.Value)
+			local nowc = os.clock()
+			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
+				lastCarve = nowc
+				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value)
+			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker > 0.35 then
 				lastFlicker = os.clock()
 				windowApi.flickerBuilding(building, 0.45, false)
@@ -1079,13 +1085,14 @@ local function initBuilding()
 					local set = touchingParts[building]
 					if not set or HP.Value <= 0 or destroyed[building] then break end
 
-					local rewards, any, beamHit = {}, false, false
+					local rewards, any, beamHit, hitPos = {}, false, false, nil
 					for hit in set do
 						if not hit.Parent then
 							set[hit] = nil
 							hitboxOwners[hit] = nil
 						else
 							any = true
+							if not hitPos then hitPos = hit.Position end
 							if string.find(hit.Name:lower(), "beam", 1, true) then beamHit = true end
 							local owner = hitboxOwners[hit]
 							if owner then rewards[owner] = (rewards[owner] or 0) + 1 end
@@ -1095,14 +1102,14 @@ local function initBuilding()
 
 					if beamHit then
 						if primed then
-							applyDamage(BEAM_BUILDING_DAMAGE, rewards)
+							applyDamage(BEAM_BUILDING_DAMAGE, rewards, hitPos, true)
 						else
 							primed = true
-							applyDamage(BEAM_INITIAL_DAMAGE, rewards)
+							applyDamage(BEAM_INITIAL_DAMAGE, rewards, hitPos, true)
 						end
 						task.wait(BEAM_BUILDING_TICK)
 					else
-						applyDamage(MELEE_BUILDING_DAMAGE, rewards)
+						applyDamage(MELEE_BUILDING_DAMAGE, rewards, hitPos, false)
 						task.wait(MELEE_BUILDING_TICK)
 					end
 				end

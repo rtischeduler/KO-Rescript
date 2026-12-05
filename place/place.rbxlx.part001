@@ -1,4 +1,251 @@
-e</bool>
+      <Y>0</Y>
+              <Z>0</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <float name="Reflectance">0</float>
+            <token name="RenderFidelity">1</token>
+            <float name="RightParamA">-0.5</float>
+            <float name="RightParamB">0.5</float>
+            <token name="RightSurface">0</token>
+            <token name="RightSurfaceInput">0</token>
+            <int name="RootPriority">0</int>
+            <Vector3 name="RotVelocity">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <bool name="DefinesCapabilities">false</bool>
+            <BinaryString name="SerializedOverrides">
+            </BinaryString>
+            <Vector3 name="size">
+              <X>2.2037919</X>
+              <Y>1.8070178</Y>
+              <Z>5.2384267</Z>
+            </Vector3>
+            <float name="SmoothingAngle">0</float>
+            <NetAssetRef name="SolidMeshHolder">rxNJufX5oaagQE3qNtzJSQ==</NetAssetRef>
+            <int64 name="SourceAssetId">-1</int64>
+            <BinaryString name="Tags"></BinaryString>
+            <float name="TopParamA">-0.5</float>
+            <float name="TopParamB">0.5</float>
+            <token name="TopSurface">0</token>
+            <token name="TopSurfaceInput">0</token>
+            <float name="Transparency">0</float>
+            <int name="TriangleCount">0</int>
+            <UniqueId name="UniqueId">00000000000000000000000000018626</UniqueId>
+            <Vector3 name="UnscaledCofm">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <Vector3 name="UnscaledVolInertiaDiags">
+              <X>42.933674</X>
+              <Y>45.15875</Y>
+              <Z>11.356184</Z>
+            </Vector3>
+            <Vector3 name="UnscaledVolInertiaOffDiags">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <float name="UnscaledVolume">18.305584</float>
+            <bool name="UsePartColor">false</bool>
+            <Vector3 name="Velocity">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+          </Properties>
+        </Item>
+        <Item class="UnionOperation" referent="36088">
+          <Properties>
+            <string name="Name">7</string>
+            <SharedString name="AeroMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+            <bool name="Anchored">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <bool name="AudioCanCollide">true</bool>
+            <float name="BackParamA">-0.5</float>
+            <float name="BackParamB">0.5</float>
+            <token name="BackSurface">0</token>
+            <token name="BackSurfaceInput">0</token>
+            <float name="BottomParamA">-0.5</float>
+            <float name="BottomParamB">0.5</float>
+            <token name="BottomSurface">0</token>
+            <token name="BottomSurfaceInput">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-247.14998</X>
+              <Y>1192.2693</Y>
+              <Z>408.65753</Z>
+              <R00>-0.7828822</R00>
+              <R01>-0.4719898</R01>
+              <R02>-0.40536994</R02>
+              <R10>-0.42176968</R10>
+              <R11>0.8815918</R11>
+              <R12>-0.2119156</R12>
+              <R20>0.4573934</R20>
+              <R21>0.0050673485</R21>
+              <R22>-0.8892527</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">true</bool>
+            <bool name="CanTouch">true</bool>
+            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+            <bool name="CastShadow">true</bool>
+            <BinaryString name="ChildData">
+            </BinaryString>
+            <SharedString name="ChildData2">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+            <string name="CollisionGroup">Default</string>
+            <int name="CollisionGroupId">0</int>
+            <Color3uint8 name="Color3uint8">1780277</Color3uint8>
+            <int name="ComponentIndex">-1</int>
+            <Content name="Content">
+              <uri>https://www.roblox.com//asset/?id=979242818</uri>
+            </Content>
+            <PhysicalProperties name="CustomPhysicalProperties">
+              <CustomPhysics>true</CustomPhysics>
+              <Density>0.01</Density>
+              <Friction>0</Friction>
+              <Elasticity>0</Elasticity>
+              <FrictionWeight>0</FrictionWeight>
+              <ElasticityWeight>0</ElasticityWeight>
+              <AcousticAbsorption>1</AcousticAbsorption>
+            </PhysicalProperties>
+            <bool name="EnableFluidForces">false</bool>
+            <token name="FluidFidelityInternal">0</token>
+            <token name="FormFactor">3</token>
+            <float name="FrontParamA">-0.5</float>
+            <float name="FrontParamB">0.5</float>
+            <token name="FrontSurface">0</token>
+            <token name="FrontSurfaceInput">0</token>
+            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
+            <bool name="InertiaMigrated">true</bool>
+            <Vector3 name="InitialSize">
+              <X>1.9417353</X>
+              <Y>0.8664024</Y>
+              <Z>3.3979783</Z>
+            </Vector3>
+            <float name="LeftParamA">-0.5</float>
+            <float name="LeftParamB">0.5</float>
+            <token name="LeftSurface">0</token>
+            <token name="LeftSurfaceInput">0</token>
+            <bool name="Locked">false</bool>
+            <bool name="Massless">false</bool>
+            <token name="Material">800</token>
+            <string name="MaterialVariantSerialized"></string>
+            <BinaryString name="MeshData">
+            </BinaryString>
+            <SharedString name="MeshData2">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+            <bool name="OffCentered">false</bool>
+            <SharedString name="PhysicalConfigData">jMO+3ujG8WZbCV+FbCLE5Q==</SharedString>
+            <BinaryString name="PhysicsData">
+            </BinaryString>
+            <CoordinateFrame name="PivotOffset">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <float name="Reflectance">0</float>
+            <token name="RenderFidelity">1</token>
+            <float name="RightParamA">-0.5</float>
+            <float name="RightParamB">0.5</float>
+            <token name="RightSurface">0</token>
+            <token name="RightSurfaceInput">0</token>
+            <int name="RootPriority">0</int>
+            <Vector3 name="RotVelocity">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <bool name="DefinesCapabilities">false</bool>
+            <BinaryString name="SerializedOverrides">
+            </BinaryString>
+            <Vector3 name="size">
+              <X>1.7820475</X>
+              <Y>0.7951497</Y>
+              <Z>3.1185296</Z>
+            </Vector3>
+            <float name="SmoothingAngle">0</float>
+            <NetAssetRef name="SolidMeshHolder">rxNJufX5oaagQE3qNtzJSQ==</NetAssetRef>
+            <int64 name="SourceAssetId">-1</int64>
+            <BinaryString name="Tags"></BinaryString>
+            <float name="TopParamA">-0.5</float>
+            <float name="TopParamB">0.5</float>
+            <token name="TopSurface">0</token>
+            <token name="TopSurfaceInput">0</token>
+            <float name="Transparency">0</float>
+            <int name="TriangleCount">0</int>
+            <UniqueId name="UniqueId">00000000000000000000000000018627</UniqueId>
+            <Vector3 name="UnscaledCofm">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <Vector3 name="UnscaledVolInertiaDiags">
+              <X>5.8579407</X>
+              <Y>7.296442</Y>
+              <Z>2.1536863</Z>
+            </Vector3>
+            <Vector3 name="UnscaledVolInertiaOffDiags">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+            <float name="UnscaledVolume">5.7165008</float>
+            <bool name="UsePartColor">false</bool>
+            <Vector3 name="Velocity">
+              <X>0</X>
+              <Y>0</Y>
+              <Z>0</Z>
+            </Vector3>
+          </Properties>
+        </Item>
+        <Item class="UnionOperation" referent="36096">
+          <Properties>
+            <string name="Name">3</string>
+            <SharedString name="AeroMeshData">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
+            <bool name="Anchored">false</bool>
+            <BinaryString name="AttributesSerialize"></BinaryString>
+            <bool name="AudioCanCollide">true</bool>
+            <float name="BackParamA">-0.5</float>
+            <float name="BackParamB">0.5</float>
+            <token name="BackSurface">0</token>
+            <token name="BackSurfaceInput">0</token>
+            <float name="BottomParamA">-0.5</float>
+            <float name="BottomParamB">0.5</float>
+            <token name="BottomSurface">0</token>
+            <token name="BottomSurfaceInput">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-263.2046</X>
+              <Y>1193.2122</Y>
+              <Z>407.21692</Z>
+              <R00>-0.65595835</R00>
+              <R01>0.65256584</R01>
+              <R02>0.3793152</R02>
+              <R10>0.46751237</R10>
+              <R11>0.7457955</R11>
+              <R12>-0.47457698</R12>
+              <R20>-0.592584</R20>
+              <R21>-0.13396914</R21>
+              <R22>-0.7942928</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
             <bool name="CanQuery">true</bool>
             <bool name="CanTouch">true</bool>
             <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
@@ -474736,7 +474983,7 @@ HolidayConfigs.Halloween = {
 			OutdoorAmbient = Color3.new(0.32, 0.25, 0.48),
 			ColorShift_Top = Color3.new(0.5, 0.35, 0.78),
 			ColorShift_Bottom = Color3.new(0.08, 0.05, 0.14),
-			FogColor = Color3.new(0.2, 0.13, 0.32), FogEnd = 5200,
+			FogColor = Color3.new(0.2, 0.13, 0.32), FogEnd = 11000,
 			Density = 0.3, AtmColor = Color3.new(0.24, 0.14, 0.4), Haze = 2.1,
 			AtmDecay = Color3.new(0.55, 0.3, 0.6),
 			Cloud = Color3.new(0.18, 0.12, 0.28),
@@ -474746,13 +474993,13 @@ HolidayConfigs.Halloween = {
 			OutdoorAmbient = Color3.new(0.32, 0.25, 0.48),
 			ColorShift_Top = Color3.new(0.5, 0.35, 0.78),
 			ColorShift_Bottom = Color3.new(0.08, 0.05, 0.14),
-			FogColor = Color3.new(0.2, 0.13, 0.32), FogEnd = 5200,
+			FogColor = Color3.new(0.2, 0.13, 0.32), FogEnd = 11000,
 			Density = 0.3, AtmColor = Color3.new(0.24, 0.14, 0.4), Haze = 2.1,
 			AtmDecay = Color3.new(0.55, 0.3, 0.6),
 			Cloud = Color3.new(0.18, 0.12, 0.28),
 		},
 		Rain = {
-			FogEndMul = 0.65, DensityAdd = 0.07, HazeAdd = 0.5,
+			FogEndMul = 0.85, DensityAdd = 0.04, HazeAdd = 0.3,
 			FogColor = Color3.new(0.24, 0.18, 0.32),
 			AtmColor = Color3.new(0.3, 0.22, 0.4),
 			Cloud = Color3.new(0.14, 0.1, 0.2),
@@ -474782,7 +475029,7 @@ HolidayConfigs.Christmas = {
 			OutdoorAmbient = Color3.new(0.4, 0.45, 0.55),
 			ColorShift_Top = Color3.new(0.85, 0.9, 1),
 			ColorShift_Bottom = Color3.new(0.2, 0.22, 0.3),
-			FogColor = Color3.new(0.8, 0.85, 0.92), FogEnd = 4500,
+			FogColor = Color3.new(0.8, 0.85, 0.92), FogEnd = 10000,
 			Density = 0.4, AtmColor = Color3.new(0.85, 0.9, 0.97), Haze = 2.4,
 			Cloud = Color3.new(0.95, 0.97, 1),
 		},
@@ -474791,21 +475038,18 @@ HolidayConfigs.Christmas = {
 			OutdoorAmbient = Color3.new(0.2, 0.26, 0.4),
 			ColorShift_Top = Color3.new(0.2, 0.28, 0.45),
 			ColorShift_Bottom = Color3.new(0.08, 0.1, 0.18),
-			FogColor = Color3.new(0.25, 0.3, 0.42), FogEnd = 3000,
+			FogColor = Color3.new(0.25, 0.3, 0.42), FogEnd = 8500,
 			Density = 0.42, AtmColor = Color3.new(0.18, 0.24, 0.38), Haze = 3,
 			Cloud = Color3.new(0.3, 0.35, 0.45),
 		},
 		Snow = {
-			FogEndMul = 0.5, DensityAdd = 0.12, HazeAdd = 0.8,
+			FogEndMul = 0.8, DensityAdd = 0.06, HazeAdd = 0.4,
 			FogColor = Color3.new(0.7, 0.75, 0.82),
 			AtmColor = Color3.new(0.75, 0.8, 0.88),
 			Cloud = Color3.new(0.6, 0.64, 0.7),
 		},
 	},
 	Weather = { Kind = "Snow", Gap = { 60, 120 }, Duration = { 60, 180 } },
-	WindowColors = {
-		rgb(220, 40, 40), rgb(50, 190, 80), rgb(255, 235, 190),
-	},
 	GroundColor = nil,
 }
 
@@ -562255,7 +562499,7 @@ local function initDayNight()
 		OutdoorAmbient = Color3.new(0.25, 0.28, 0.21),
 		ColorShift_Top = Color3.new(1, 0.75, 0.57),
 		ColorShift_Bottom = Color3.new(0.15, 0.15, 0.2),
-		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 5500,
+		FogColor = Color3.new(0.61, 0.67, 0.77), FogEnd = 14000,
 		Density = 0.3, AtmColor = Color3.new(0.7, 0.75, 0.85), Haze = 2,
 		Cloud = Color3.new(1, 1, 1),
 	}
@@ -562264,12 +562508,12 @@ local function initDayNight()
 		OutdoorAmbient = Color3.new(0.19, 0.22, 0.34),
 		ColorShift_Top = Color3.new(0.12, 0.15, 0.28),
 		ColorShift_Bottom = Color3.new(0.06, 0.07, 0.14),
-		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 3000,
+		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
 		Density = 0.4, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 3,
 		Cloud = Color3.new(0.12, 0.12, 0.16),
 	}
 	local RAIN = {
-		FogEndMul = 0.55, DensityAdd = 0.1, HazeAdd = 0.7,
+		FogEndMul = 0.85, DensityAdd = 0.05, HazeAdd = 0.4,
 		FogColor = Color3.new(0.35, 0.37, 0.4),
 		AtmColor = Color3.new(0.4, 0.42, 0.45),
 		Cloud = Color3.new(0.15, 0.15, 0.18),
@@ -562395,7 +562639,7 @@ local function initDayNight()
 end
 
 local function initWindowLights()
-	local LIT = Color3.fromRGB(197, 166, 89)
+	local LIT = Color3.fromRGB(222, 212, 150) -- drained light yellow (default outside October)
 	local DARK = Color3.new(0, 0, 0)
 
 	local windowsOn = false
@@ -563153,6 +563397,7 @@ local function initBuilding()
 
 		local halfTriggered = false
 		local lastFlicker = 0
+		local lastCarve = 0
 		HP.Value = 100
 		touchingParts[building] = {}
 		setFxState("Intact", nil, nil, nil)
@@ -563211,11 +563456,16 @@ local function initBuilding()
 			fireBuildingFX("Half", building, fraction, angle, direction)
 		end
 
-		local function applyDamage(amount, rewardsByPlayer)
+		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam)
 			if HP.Value &lt;= 0 or destroyed[building] then return false end
 			HP.Value -= amount
 			if HP.Value &lt;= 50 and not halfTriggered then halfCollapse() end
 			fireBuildingFX("Hit", building, HP.Value)
+			local nowc = os.clock()
+			if HP.Value &gt; 0 and nowc - lastCarve &gt; (isBeam and 0.25 or 0.45) then
+				lastCarve = nowc
+				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value)
+			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker &gt; 0.35 then
 				lastFlicker = os.clock()
 				windowApi.flickerBuilding(building, 0.45, false)
@@ -563239,13 +563489,14 @@ local function initBuilding()
 					local set = touchingParts[building]
 					if not set or HP.Value &lt;= 0 or destroyed[building] then break end
 
-					local rewards, any, beamHit = {}, false, false
+					local rewards, any, beamHit, hitPos = {}, false, false, nil
 					for hit in set do
 						if not hit.Parent then
 							set[hit] = nil
 							hitboxOwners[hit] = nil
 						else
 							any = true
+							if not hitPos then hitPos = hit.Position end
 							if string.find(hit.Name:lower(), "beam", 1, true) then beamHit = true end
 							local owner = hitboxOwners[hit]
 							if owner then rewards[owner] = (rewards[owner] or 0) + 1 end
@@ -563255,14 +563506,14 @@ local function initBuilding()
 
 					if beamHit then
 						if primed then
-							applyDamage(BEAM_BUILDING_DAMAGE, rewards)
+							applyDamage(BEAM_BUILDING_DAMAGE, rewards, hitPos, true)
 						else
 							primed = true
-							applyDamage(BEAM_INITIAL_DAMAGE, rewards)
+							applyDamage(BEAM_INITIAL_DAMAGE, rewards, hitPos, true)
 						end
 						task.wait(BEAM_BUILDING_TICK)
 					else
-						applyDamage(MELEE_BUILDING_DAMAGE, rewards)
+						applyDamage(MELEE_BUILDING_DAMAGE, rewards, hitPos, false)
 						task.wait(MELEE_BUILDING_TICK)
 					end
 				end
@@ -567189,7 +567440,7 @@ return FunnelService</string>
 		SpawnHeight = 50,
 
 		RestrictedKaiju = { "EVOLVED GOJIRA", "D.E.M.O.N", "Homelander", "d", "A-train", "e", "MG21" },
-		AllowedPlayers = { "AthosGame2023", "mr_bolde2", "Brickrig1again_alt", "DenisTheCheeseKing", "BlueEnderCookie_2","JustaProGamer8" },
+		AllowedPlayers = { "AthosGame2023", "mr_bolde2", "Brickrig1again_alt", "DenisTheCheeseKing", "BlueEnderCookie_2","JustaProGamer8", },
 		AllowedUserIds = {},
 
 		-- Kaiju playable ONLY by the players listed for them (case-insensitive).
@@ -1647815,7 +1648066,7 @@ end)
       <Item class="Model" referent="89772">
         <Properties>
           <string name="Name">BIOLLANTE</string>
-          <BinaryString name="AttributesSerialize">BAAAABAAAABLYWlqdURlc2NyaXB0aW9uAhMAAABUaGUgU3VmZmVyaW5nIFNvdWwuCgAAAEthaWp1SW1hZ2UCFwAAAHJieGFzc2V0aWQ6Ly8zNTc3ODU5MjAzCQAAAEthaWp1TmFtZQIJAAAAQmlvbGxhbnRlCwAAAFJlcXVpcmVtZW50AiUAAABIRUlTRUkgR09EWklMTEE6MjUsQ0lWSUxJQU4gW0ZSRUVdOjE1</BinaryString>
+          <BinaryString name="AttributesSerialize">BAAAABAAAABLYWlqdURlc2NyaXB0aW9uAhMAAABUaGUgU3VmZmVyaW5nIFNvdWwuCgAAAEthaWp1SW1hZ2UCFwAAAHJieGFzc2V0aWQ6Ly8zNTc3ODU5MjAzCQAAAEthaWp1TmFtZQIJAAAAQmlvbGxhbnRlCwAAAFJlcXVpcmVtZW50AhIAAABIRUlTRUkgR09EWklMTEE6MjU=</BinaryString>
           <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
           <Content name="ExplorerIconContent">
             <null>
@@ -1730102,259 +1730353,4 @@ end)
               <R21>-0.2587702</R21>
               <R22>0.000012755394</R22>
             </CoordinateFrame>
-            <bool name="CanCollide">false</bool>
-            <bool name="CanQuery">true</bool>
-            <bool name="CanTouch">true</bool>
-            <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-            <bool name="CastShadow">true</bool>
-            <BinaryString name="ChildData">
-            </BinaryString>
-            <SharedString name="ChildData2">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
-            <string name="CollisionGroup">Default</string>
-            <int name="CollisionGroupId">0</int>
-            <Color3uint8 name="Color3uint8">4988960</Color3uint8>
-            <int name="ComponentIndex">-1</int>
-            <Content name="Content">
-              <uri>https://www.roblox.com//asset/?id=3241128948</uri>
-            </Content>
-            <PhysicalProperties name="CustomPhysicalProperties">
-              <CustomPhysics>false</CustomPhysics>
-            </PhysicalProperties>
-            <bool name="EnableFluidForces">true</bool>
-            <token name="FluidFidelityInternal">0</token>
-            <token name="FormFactor">3</token>
-            <float name="FrontParamA">-0.5</float>
-            <float name="FrontParamB">0.5</float>
-            <token name="FrontSurface">0</token>
-            <token name="FrontSurfaceInput">0</token>
-            <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-            <bool name="InertiaMigrated">true</bool>
-            <Vector3 name="InitialSize">
-              <X>39.947098</X>
-              <Y>46.42036</Y>
-              <Z>32.01744</Z>
-            </Vector3>
-            <float name="LeftParamA">-0.5</float>
-            <float name="LeftParamB">0.5</float>
-            <token name="LeftSurface">0</token>
-            <token name="LeftSurfaceInput">0</token>
-            <bool name="Locked">false</bool>
-            <bool name="Massless">false</bool>
-            <token name="Material">800</token>
-            <string name="MaterialVariantSerialized"></string>
-            <BinaryString name="MeshData">
-            </BinaryString>
-            <SharedString name="MeshData2">rxNJufX5oaagQE3qNtzJSQ==</SharedString>
-            <bool name="OffCentered">false</bool>
-            <SharedString name="PhysicalConfigData">jMO+3ujG8WZbCV+FbCLE5Q==</SharedString>
-            <BinaryString name="PhysicsData">
-            </BinaryString>
-            <CoordinateFrame name="PivotOffset">
-              <X>0</X>
-              <Y>0</Y>
-              <Z>0</Z>
-              <R00>1</R00>
-              <R01>0</R01>
-              <R02>0</R02>
-              <R10>0</R10>
-              <R11>1</R11>
-              <R12>0</R12>
-              <R20>0</R20>
-              <R21>0</R21>
-              <R22>1</R22>
-            </CoordinateFrame>
-            <float name="Reflectance">0</float>
-            <token name="RenderFidelity">1</token>
-            <float name="RightParamA">-0.5</float>
-            <float name="RightParamB">0.5</float>
-            <token name="RightSurface">0</token>
-            <token name="RightSurfaceInput">0</token>
-            <int name="RootPriority">0</int>
-            <Vector3 name="RotVelocity">
-              <X>0</X>
-              <Y>0</Y>
-              <Z>0</Z>
-            </Vector3>
-            <bool name="DefinesCapabilities">false</bool>
-            <BinaryString name="SerializedOverrides">
-            </BinaryString>
-            <Vector3 name="size">
-              <X>27.221312</X>
-              <Y>31.632404</Y>
-              <Z>21.81777</Z>
-            </Vector3>
-            <float name="SmoothingAngle">0</float>
-            <NetAssetRef name="SolidMeshHolder">rxNJufX5oaagQE3qNtzJSQ==</NetAssetRef>
-            <int64 name="SourceAssetId">-1</int64>
-            <BinaryString name="Tags"></BinaryString>
-            <float name="TopParamA">-0.5</float>
-            <float name="TopParamB">0.5</float>
-            <token name="TopSurface">0</token>
-            <token name="TopSurfaceInput">0</token>
-            <float name="Transparency">0</float>
-            <int name="TriangleCount">0</int>
-            <UniqueId name="UniqueId">5cf0b50e057fa2390af5c19900007c14</UniqueId>
-            <Vector3 name="UnscaledCofm">
-              <X>0</X>
-              <Y>0</Y>
-              <Z>0</Z>
-            </Vector3>
-            <Vector3 name="UnscaledVolInertiaDiags">
-              <X>15733365</X>
-              <Y>12967236</Y>
-              <Z>18556762</Z>
-            </Vector3>
-            <Vector3 name="UnscaledVolInertiaOffDiags">
-              <X>0</X>
-              <Y>0</Y>
-              <Z>0</Z>
-            </Vector3>
-            <float name="UnscaledVolume">59371.816</float>
-            <bool name="UsePartColor">true</bool>
-            <Vector3 name="Velocity">
-              <X>0</X>
-              <Y>0</Y>
-              <Z>0</Z>
-            </Vector3>
-          </Properties>
-          <Item class="Motor6D" referent="91330">
-            <Properties>
-              <string name="Name">Motor6D</string>
-              <BinaryString name="AttributesSerialize"></BinaryString>
-              <CoordinateFrame name="C0">
-                <X>-1.7717282</X>
-                <Y>6.1329045</Y>
-                <Z>0</Z>
-                <R00>1</R00>
-                <R01>0</R01>
-                <R02>0</R02>
-                <R10>0</R10>
-                <R11>1</R11>
-                <R12>0</R12>
-                <R20>0</R20>
-                <R21>0</R21>
-                <R22>1</R22>
-              </CoordinateFrame>
-              <CoordinateFrame name="C1">
-                <X>0.7886817</X>
-                <Y>-1.5561795</Y>
-                <Z>0</Z>
-                <R00>1</R00>
-                <R01>0</R01>
-                <R02>0</R02>
-                <R10>0</R10>
-                <R11>1</R11>
-                <R12>0</R12>
-                <R20>0</R20>
-                <R21>0</R21>
-                <R22>1</R22>
-              </CoordinateFrame>
-              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-              <float name="DesiredAngle">0</float>
-              <bool name="Enabled">true</bool>
-              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-              <float name="MaxVelocity">0</float>
-              <Ref name="Part0">91262</Ref>
-              <Ref name="Part1">91234</Ref>
-              <bool name="DefinesCapabilities">false</bool>
-              <BinaryString name="SerializedOverrides">
-              </BinaryString>
-              <int64 name="SourceAssetId">-1</int64>
-              <BinaryString name="Tags"></BinaryString>
-              <UniqueId name="UniqueId">5cf0b50e057fa2390af5c19900007c15</UniqueId>
-            </Properties>
-          </Item>
-          <Item class="Motor6D" referent="91331">
-            <Properties>
-              <string name="Name">Motor6D</string>
-              <BinaryString name="AttributesSerialize"></BinaryString>
-              <CoordinateFrame name="C0">
-                <X>0</X>
-                <Y>0</Y>
-                <Z>0</Z>
-                <R00>1</R00>
-                <R01>0</R01>
-                <R02>0</R02>
-                <R10>0</R10>
-                <R11>1</R11>
-                <R12>0</R12>
-                <R20>0</R20>
-                <R21>0</R21>
-                <R22>1</R22>
-              </CoordinateFrame>
-              <CoordinateFrame name="C1">
-                <X>10.655267</X>
-                <Y>-7.388157</Y>
-                <Z>3.5543778</Z>
-                <R00>-0.4812199</R00>
-                <R01>-0.298599</R01>
-                <R02>0.824176</R02>
-                <R10>0.693909</R10>
-                <R11>0.4447505</R11>
-                <R12>0.56629264</R12>
-                <R20>-0.5356471</R20>
-                <R21>0.8444145</R21>
-                <R22>-0.0068223476</R22>
-              </CoordinateFrame>
-              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-              <float name="DesiredAngle">0</float>
-              <bool name="Enabled">true</bool>
-              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-              <float name="MaxVelocity">0</float>
-              <Ref name="Part0">91262</Ref>
-              <Ref name="Part1">90382</Ref>
-              <bool name="DefinesCapabilities">false</bool>
-              <BinaryString name="SerializedOverrides">
-              </BinaryString>
-              <int64 name="SourceAssetId">-1</int64>
-              <BinaryString name="Tags"></BinaryString>
-              <UniqueId name="UniqueId">5cf0b50e057fa2390af5c19900007c16</UniqueId>
-            </Properties>
-          </Item>
-          <Item class="Motor6D" referent="91332">
-            <Properties>
-              <string name="Name">Motor6D</string>
-              <BinaryString name="AttributesSerialize"></BinaryString>
-              <CoordinateFrame name="C0">
-                <X>0</X>
-                <Y>0</Y>
-                <Z>0</Z>
-                <R00>1</R00>
-                <R01>0</R01>
-                <R02>0</R02>
-                <R10>0</R10>
-                <R11>1</R11>
-                <R12>0</R12>
-                <R20>0</R20>
-                <R21>0</R21>
-                <R22>1</R22>
-              </CoordinateFrame>
-              <CoordinateFrame name="C1">
-                <X>10.817245</X>
-                <Y>-4.2084517</Y>
-                <Z>-0.7944099</Z>
-                <R00>-0.4812199</R00>
-                <R01>-0.298599</R01>
-                <R02>0.824176</R02>
-                <R10>0.693909</R10>
-                <R11>0.4447505</R11>
-                <R12>0.56629264</R12>
-                <R20>-0.5356471</R20>
-                <R21>0.8444145</R21>
-                <R22>-0.0068223476</R22>
-              </CoordinateFrame>
-              <SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
-              <float name="DesiredAngle">0</float>
-              <bool name="Enabled">true</bool>
-              <UniqueId name="HistoryId">00000000000000000000000000000000</UniqueId>
-              <float name="MaxVelocity">0</float>
-              <Ref name="Part0">91262</Ref>
-              <Ref name="Part1">90389</Ref>
-              <bool name="DefinesCapabilities">false</bool>
-              <BinaryString name="SerializedOverrides">
-              </BinaryString>
-              <int64 name="SourceAssetId">-1</int64>
-              <BinaryString name="Tags"></BinaryString>
-              <UniqueId name="UniqueId">5cf0b50e057fa2390af5c19900007c17</UniqueId>
-            </Properties>
-          </Item>
+            <bool name="C
