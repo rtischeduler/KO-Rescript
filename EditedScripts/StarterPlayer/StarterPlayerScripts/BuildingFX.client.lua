@@ -398,8 +398,7 @@ local function throwChunks(s, count)
 	for _ = 1, count do
 		local chunk = Instance.new("Part")
 		chunk.Name = "CollapseChunk"
-		local k = math.clamp(s.dustScale * 0.35, 1, 4)
-		chunk.Size = Vector3.new(rand(0.8, 2.8) * k, rand(0.8, 2.8) * k, rand(0.8, 2.8) * k)
+		chunk.Size = Vector3.new(rand(0.8, 2.8), rand(0.8, 2.8), rand(0.8, 2.8))
 		local startSize = chunk.Size
 		chunk.Material = Enum.Material.CorrodedMetal
 		chunk.Color = s.base.Color
@@ -500,10 +499,11 @@ local function makeSpecs(s, hitPos, mode, frac)
 	end
 	local specs = {}
 	if mode == "final" then
-		local r = math.clamp(math.min(size.X, size.Z) * 0.3, 4, 20)
-		for _ = 1, 6 do
+		local r = math.clamp(math.min(size.X, size.Z) * 0.36, 5, 24)
+		local y = h.Y * 0.85 - frac * h.Y * 1.5
+		for _ = 1, 2 do
 			local lp, normal = surfacePoint(h, randomLocal())
-			lp = Vector3.new(lp.X, rand(-h.Y * 0.7, h.Y * 0.9), lp.Z)
+			lp = Vector3.new(lp.X, y + rand(-h.Y * 0.15, h.Y * 0.15), lp.Z)
 			table.insert(specs, {
 				cf = cf * CFrame.new(lp - normal * r * 0.4) * CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6)),
 				size = Vector3.new(r * rand(1.2, 2.2), r * rand(1.2, 2.2), r * rand(1.2, 2.2)),
@@ -514,7 +514,7 @@ local function makeSpecs(s, hitPos, mode, frac)
 	end
 	local lp, normal = surfacePoint(h, hitPos and cf:PointToObjectSpace(hitPos) or randomLocal())
 	local beam = mode == "beam"
-	local r = math.clamp(math.min(size.X, size.Z) * 0.24, 3, 16) * (beam and (1.2 + frac * 0.9) or 1)
+	local r = math.clamp(math.min(size.X, size.Z) * 0.34, 4, 22) * (beam and (1.3 + frac * 1.2) or 1)
 	local worldOut = cf:VectorToWorldSpace(normal)
 	for i = 1, beam and (3 + math.floor(frac * 2.99)) or 1 do
 		local jitter = i == 1 and Vector3.zero or Vector3.new(rand(-1, 1), rand(-1, 1), rand(-1, 1)) * r * 1.4
@@ -576,7 +576,7 @@ local function carve(s, hitPos, mode, frac)
 	local beam = mode == "beam"
 	if not final then
 		if s.carving or carving >= 1 or s.carves >= MAX_CARVES then return end
-		if os.clock() - s.lastCarve < (beam and 0.22 or CARVE_COOLDOWN) then return end
+		if os.clock() - s.lastCarve < (beam and 0.15 or CARVE_COOLDOWN) then return end
 		if s.building:GetAttribute("FXState") == "Destroyed" then return end
 	end
 	local cam = Workspace.CurrentCamera
@@ -641,12 +641,12 @@ local function carve(s, hitPos, mode, frac)
 		for _, sp in specs do
 			local wcf = s.offset * sp.cf
 			if smokeOk then
-				smokePuff(wcf.Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 6 or beam and 5 or 2.5, final and 40 or beam and 30 or 12, smokeCap)
+				smokePuff(wcf.Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 4 or beam and 5 or 2.5, final and 28 or beam and 30 or 12, smokeCap)
 			end
-			spawnDebris(s, wcf, sp.size, sp.out, debrisCap, final and 1.6 or 1)
+			spawnDebris(s, wcf, sp.size * 0.35, sp.out, debrisCap, final and 1.3 or 1)
 			if beam or final then
 				for _ = 1, 2 do
-					spawnDebris(s, wcf * CFrame.new(rand(-2, 2), rand(-2, 2), rand(-2, 2)), sp.size * rand(0.4, 0.65), sp.out, debrisCap, final and 1.6 or 1)
+					spawnDebris(s, wcf * CFrame.new(rand(-2, 2), rand(-2, 2), rand(-2, 2)), sp.size * rand(0.15, 0.25), sp.out, debrisCap, final and 1.3 or 1)
 				end
 			end
 		end
@@ -743,7 +743,14 @@ handlers.Destroy = function(building, direction, angle, useBaseSound)
 		startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
-		carve(s, nil, "final", 1)
+		task.spawn(function()
+			local steps = 6
+			for i = 1, steps do
+				if s.epoch ~= epoch or not s.base.Parent then return end
+				carve(s, nil, "final", (i - 1) / (steps - 1))
+				task.wait(COLLAPSE_TIME / steps)
+			end
+		end)
 		task.spawn(function()
 			local t0 = os.clock()
 			while s.epoch == epoch and s.base.Parent and os.clock() - t0 < COLLAPSE_TIME do
