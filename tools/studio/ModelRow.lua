@@ -1,13 +1,12 @@
 -- ModelRow: paste into the Roblox Studio COMMAND BAR (View > Command Bar), edit mode or Play.
--- Default: pulls every Model that lives in Lighting (the Models sitting directly in Lighting plus
--- the Models inside Lighting's folders, e.g. Lighting/KaijusUnused) into one straight row in front
--- of you, each with a name label, and prints what was placed.
+-- Default: pulls ONLY the Models inside Lighting.Models into one straight row in front of you,
+-- each with a name label, and prints what was placed. Errors (and changes nothing) if
+-- Lighting.Models does not exist in the place you run it in.
 -- Re-running removes the previous row first. To remove it by hand: workspace.ModelRow:Destroy()
 
 ---------------------------------------------------------------- CONFIG
 local ALL_FROM = "Lighting/Models" -- place EVERY Model in this container; set to nil to use the MODELS list below
-local FALLBACK_FROM = "Lighting" -- used if ALL_FROM does not exist in this place (Lighting/Models is not in the published place)
-local INTO_FOLDERS = true -- also take Models inside Folders of ALL_FROM (Lighting/KaijusUnused/...)
+local INTO_FOLDERS = true -- also take Models inside Folders that are inside ALL_FROM
 
 local MODELS = { -- used only when ALL_FROM = nil
 	-- bare names are searched in SOURCES below (first match wins, case-insensitive).
@@ -88,11 +87,7 @@ local right = look:Cross(Vector3.yAxis)
 local entries = {}
 if ALL_FROM then
 	local folder = resolve(ALL_FROM)
-	if not folder then
-		warn(("%s not found in this place, using %s instead"):format(ALL_FROM, FALLBACK_FROM))
-		folder = resolve(FALLBACK_FROM)
-	end
-	assert(folder, "Container not found: " .. ALL_FROM)
+	assert(folder, ("%s not found in this place - nothing was changed"):format(ALL_FROM))
 	for _, c in folder:GetChildren() do
 		if c:IsA("Model") then
 			table.insert(entries, { label = c.Name, model = c })
