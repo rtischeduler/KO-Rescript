@@ -4,3 +4,5 @@ ServerScriptService/Server/Config.lua
 ServerScriptService/Server/Services/HealthService.lua
 ServerScriptService/framework/modules/Data.lua
 StarterGui/NEWMenu/Kaijus/Stats/SkillPoints/Modifiers/ModifierUIHandler.client.lua
+ServerScriptService/framework/modules/World.lua
+ReplicatedStorage/HolidayConfigs.lua
