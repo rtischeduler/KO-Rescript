@@ -10,5 +10,11 @@
     "properties": {
       "Value": 250
     }
+  },
+  {
+    "path": "ServerStorage/Kaijus/BIOLLANTE",
+    "attributes": {
+      "Requirement": "HEISEI GODZILLA:25"
+    }
   }
 ]
