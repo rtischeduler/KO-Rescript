@@ -1,8 +1,8 @@
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
-local SHIELD_DURATION = 6
-local FADE_TIME = 1.2
+local SHIELD_DURATION = 12
+local FADE_TIME = 2
 local START_FREQUENCY = 0.5
 local END_FREQUENCY = 10
 local BASE_FILL_TRANSPARENCY = 0.55
@@ -97,9 +97,10 @@ local function startShield(character)
 		phase += dt * frequency * math.pi * 2
 
 		local wave = (math.sin(phase) + 1) / 2
-		local color = WHITE:Lerp(SOFT_ORANGE, wave)
+		local mix = math.clamp(wave * 1.5 - 0.25, 0, 1)
+		local color = WHITE:Lerp(SOFT_ORANGE, mix)
 		highlight.FillColor = color
-		highlight.OutlineColor = WHITE:Lerp(SOFT_ORANGE, 1 - wave)
+		highlight.OutlineColor = color
 
 		local flicker = FLICKER_DEPTH * progress * (1 - wave)
 		local fillTransparency = BASE_FILL_TRANSPARENCY + flicker
