@@ -1,0 +1,24 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "RockMaterial1",
+  "Properties": {
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "rbxassetid://16167007282",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16167007282)"
+    },
+    "NormalMap": "rbxassetid://16167007406",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16167007406)"
+    },
+    "RoughnessMap": "rbxassetid://16167007396",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16167007396)"
+    },
+    "StudsPerTile": 7.164999961853027
+  }
+}

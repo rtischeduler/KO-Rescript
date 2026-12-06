@@ -1,0 +1,23 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Bio2",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "EmissiveStrength": 0,
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://95076681486400",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://95076681486400)"
+    },
+    "RoughnessMap": "rbxassetid://108424597900534",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://108424597900534)"
+    },
+    "StudsPerTile": 7
+  }
+}

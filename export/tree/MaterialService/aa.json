@@ -1,0 +1,21 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "aa",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Pebble",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://95076681486400",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://95076681486400)"
+    },
+    "RoughnessMap": "rbxassetid://95076681486400",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://95076681486400)"
+    },
+    "StudsPerTile": 3
+  }
+}

@@ -1,0 +1,1964 @@
+{
+  "Children": [
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Silver flip/flop",
+        "CFrame": {
+          "Position": [
+            -175.96290588378906,
+            343.76104736328125,
+            -493.20556640625
+          ],
+          "Rotation": [
+            -0.22962403297424316,
+            -1.4739250093674132e-17,
+            -0.9732797145843506,
+            -0.9715157151222229,
+            -0.06017765402793884,
+            0.22920791804790497,
+            -0.05856966972351074,
+            0.9981875419616699,
+            0.013818293809890747
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.5490196347236633,
+          "G": 0.5372549295425415,
+          "R": 0.5411764979362488
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Rubber",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.6725516319274902,
+          "Y": 1.0024958848953247,
+          "Z": 1.0687198638916016
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 684,
+        "brickColor": "Silver flip/flop"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Hurricane grey",
+        "CFrame": {
+          "Position": [
+            -173.31118774414062,
+            355.4643859863281,
+            -488.8902893066406
+          ],
+          "Rotation": [
+            4.516011413951221e-17,
+            2.4073004586234277e-16,
+            -1,
+            0.18438014388084412,
+            0.9828551411628723,
+            2.4492934404725397e-16,
+            0.9828551411628723,
+            -0.18438014388084412,
+            3.3087224502121107e-23
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.5411764979362488,
+          "G": 0.5411764979362488,
+          "R": 0.5686274766921997
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Foil",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 14.780631065368652,
+          "Y": 16.23030662536621,
+          "Z": 16.162656784057617
+        },
+        "SmoothingAngle": 180,
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 562,
+        "UsePartColor": true,
+        "brickColor": "Hurricane grey"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Cylinder.050",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Teal",
+        "CFrame": {
+          "Position": [
+            -170.75228881835938,
+            342.19354248046875,
+            -489.50164794921875
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7411764860153198,
+          "G": 0.8470588326454163,
+          "R": 0.062745101749897
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842238)"
+        },
+        "MeshId": "rbxassetid://13693842238",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 5.246372699737549,
+          "Y": 1.9039945602416992,
+          "Z": 5.246372699737549
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Teal"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Icosphere.024",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Pastel orange",
+        "CFrame": {
+          "Position": [
+            -166.8964385986328,
+            343.9916687011719,
+            -488.6603088378906
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7098039388656616,
+          "G": 0.8352941274642944,
+          "R": 1
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842310)"
+        },
+        "MeshId": "rbxassetid://13693842310",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 2.3519210815429688,
+          "Y": 2.3519210815429688,
+          "Z": 2.3519210815429688
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Pastel orange"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -173.1970672607422,
+            343.35784912109375,
+            -489.39215087890625
+          ],
+          "Rotation": [
+            -2.444854723131131e-16,
+            -1.4739261674202708e-17,
+            -1,
+            -0.998187780380249,
+            -0.06017768383026123,
+            2.4492934404725397e-16,
+            -0.06017768383026123,
+            0.998187780380249,
+            3.3087224502121107e-23
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.6470588445663452,
+          "G": 0.6352941393852234,
+          "R": 0.6392157077789307
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Rubber",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.6011946201324463,
+          "Y": 9.15425968170166,
+          "Z": 11.332294464111328
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 92,
+        "UsePartColor": true,
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Burnt Sienna",
+        "CFrame": {
+          "Position": [
+            -176.02008056640625,
+            343.6299743652344,
+            -493.2337341308594
+          ],
+          "Rotation": [
+            -0.3461171090602875,
+            -1.4739261674202708e-17,
+            -0.938191294670105,
+            -0.9364911317825317,
+            -0.06017771363258362,
+            0.34548982977867126,
+            -0.056458234786987305,
+            0.998187780380249,
+            0.020828522741794586
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.03529411926865578,
+          "G": 0.2235294133424759,
+          "R": 0.4156862795352936
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Wood",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 2.976339340209961,
+          "Y": 0.6733107566833496,
+          "Z": 0.735656201839447
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 884,
+        "UsePartColor": true,
+        "brickColor": "Burnt Sienna"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Cylinder.062",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Teal",
+        "CFrame": {
+          "Position": [
+            -175.69691467285156,
+            342.19354248046875,
+            -489.50164794921875
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7411764860153198,
+          "G": 0.8470588326454163,
+          "R": 0.062745101749897
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842240)"
+        },
+        "MeshId": "rbxassetid://13693842240",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 5.246372699737549,
+          "Y": 1.9039945602416992,
+          "Z": 5.246372699737549
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Teal"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
+        "CFrame": {
+          "Position": [
+            -171.78025817871094,
+            356.5628662109375,
+            -496.8184509277344
+          ],
+          "Rotation": [
+            -1.9952027787030875e-23,
+            -0.37743669748306274,
+            -0.9260354042053223,
+            -1.7881393432617188e-7,
+            0.9260354042053223,
+            -0.37743669748306274,
+            1,
+            1.7881393432617188e-7,
+            -7.450580596923828e-8
+          ]
+        },
+        "ClassName": "Part",
+        "Color": {
+          "B": 0.06666667014360428,
+          "G": 0.06666667014360428,
+          "R": 0.06666667014360428
+        },
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Neon",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.9996752738952637,
+          "Y": 0.40348392724990845,
+          "Z": 2.7932701110839844
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
+        "CFrame": {
+          "Position": [
+            -174.6373748779297,
+            356.5313720703125,
+            -496.8318176269531
+          ],
+          "Rotation": [
+            -1.9952027787030875e-23,
+            0.4210358262062073,
+            -0.907043993473053,
+            -1.7881393432617188e-7,
+            0.9070439338684082,
+            0.42103585600852966,
+            1,
+            1.4901161193847656e-7,
+            5.960464477539063e-8
+          ]
+        },
+        "ClassName": "Part",
+        "Color": {
+          "B": 0.06666667014360428,
+          "G": 0.06666667014360428,
+          "R": 0.06666667014360428
+        },
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Neon",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.9999796152114868,
+          "Y": 0.40324679017066956,
+          "Z": 2.793794870376587
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "f",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cool yellow",
+        "CFrame": {
+          "Position": [
+            -173.17034912109375,
+            355.47320556640625,
+            -481.33953857421875
+          ],
+          "Rotation": [
+            -1.9952027787030875e-23,
+            0.7064894437789917,
+            -0.7077236175537109,
+            -1.7881393432617188e-7,
+            0.7077236771583557,
+            0.7064894437789917,
+            1,
+            1.1920928955078125e-7,
+            8.940696716308594e-8
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.5529412031173706,
+          "G": 0.9176470637321472,
+          "R": 0.9921568632125854
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.SmoothPlastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.18082813918590546,
+          "Y": 19.12903594970703,
+          "Z": 20.177608489990234
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 22,
+        "UsePartColor": true,
+        "brickColor": "Cool yellow"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really red",
+        "CFrame": {
+          "Position": [
+            -173.65895080566406,
+            355.1960754394531,
+            -481.3116149902344
+          ],
+          "Rotation": [
+            -1.9952027787030875e-23,
+            2.4492934404725397e-16,
+            -1,
+            -1.7881393432617188e-7,
+            1,
+            2.4492934404725397e-16,
+            1,
+            1.7881393432617188e-7,
+            3.3087224502121107e-23
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0,
+          "G": 0,
+          "R": 1
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.SmoothPlastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.09556209295988083,
+          "Y": 27.266977310180664,
+          "Z": 27.126195907592773
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 16,
+        "UsePartColor": true,
+        "brickColor": "Really red"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "BezierCurve.012",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Pastel orange",
+        "CFrame": {
+          "Position": [
+            -167.56561279296875,
+            346.6097717285156,
+            -488.6842956542969
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7098039388656616,
+          "G": 0.8352941274642944,
+          "R": 1
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842201)"
+        },
+        "MeshId": "rbxassetid://13693842201",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 4.041987895965576,
+          "Y": 5.42014217376709,
+          "Z": 2.585528612136841
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Pastel orange"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "BezierCurve.010",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
+        "CFrame": {
+          "Position": [
+            -173.5332489013672,
+            349.81939697265625,
+            -494.41241455078125
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.06666667014360428,
+          "G": 0.06666667014360428,
+          "R": 0.06666667014360428
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842200)"
+        },
+        "MeshId": "rbxassetid://13693842200",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 2.1940431594848633,
+          "Y": 0.4916236698627472,
+          "Z": 0.8480773568153381
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
+      }
+    },
+    {
+      "Children": [
+        {
+          "ClassName": "Weld",
+          "Name": "Weld",
+          "Properties": {
+            "C0": {
+              "Position": [
+                0,
+                -0.46742603182792664,
+                0
+              ],
+              "Rotation": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                -1,
+                0,
+                1,
+                0
+              ]
+            },
+            "C1": {
+              "Position": [
+                188.31396484375,
+                18.08281707763672,
+                -106.19209289550781
+              ],
+              "Rotation": [
+                -1.9952027787030875e-23,
+                1,
+                1.6292067073209182e-7,
+                2.4492934404725397e-16,
+                1.6292067073209182e-7,
+                -1,
+                -1,
+                1.9952024631587254e-23,
+                -2.4492934404725397e-16
+              ]
+            },
+            "ClassName": "Weld",
+            "Part0": {
+              "Ref": "Workspace/HumanKite/Sphere.005"
+            }
+          }
+        }
+      ],
+      "ClassName": "MeshPart",
+      "Name": "Sphere.005",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
+        "CFrame": {
+          "Position": [
+            -175.7113800048828,
+            341.42095947265625,
+            -490.0929260253906
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.06666667014360428,
+          "G": 0.06666667014360428,
+          "R": 0.06666667014360428
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842327)"
+        },
+        "MeshId": "rbxassetid://13693842327",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 5.6580376625061035,
+          "Y": 0.9348520636558533,
+          "Z": 6.672979831695557
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Icosphere.022",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Pastel orange",
+        "CFrame": {
+          "Position": [
+            -179.55287170410156,
+            343.9916687011719,
+            -488.6603088378906
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7098039388656616,
+          "G": 0.8352941274642944,
+          "R": 1
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842277)"
+        },
+        "MeshId": "rbxassetid://13693842277",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 2.3519210815429688,
+          "Y": 2.3519210815429688,
+          "Z": 2.3519210815429688
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Pastel orange"
+      }
+    },
+    {
+      "Children": [
+        {
+          "ClassName": "Weld",
+          "Name": "Weld",
+          "Properties": {
+            "C0": {
+              "Position": [
+                0,
+                -0.46742603182792664,
+                0
+              ],
+              "Rotation": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                -1,
+                0,
+                1,
+                0
+              ]
+            },
+            "C1": {
+              "Position": [
+                188.31396484375,
+                18.08281707763672,
+                -111.1655502319336
+              ],
+              "Rotation": [
+                -1.9952027787030875e-23,
+                1,
+                1.6292067073209182e-7,
+                2.4492934404725397e-16,
+                1.6292067073209182e-7,
+                -1,
+                -1,
+                1.9952024631587254e-23,
+                -2.4492934404725397e-16
+              ]
+            },
+            "ClassName": "Weld",
+            "Part0": {
+              "Ref": "Workspace/HumanKite/Sphere.004"
+            }
+          }
+        }
+      ],
+      "ClassName": "MeshPart",
+      "Name": "Sphere.004",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Really black",
+        "CFrame": {
+          "Position": [
+            -170.73793029785156,
+            341.42095947265625,
+            -490.0929260253906
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.06666667014360428,
+          "G": 0.06666667014360428,
+          "R": 0.06666667014360428
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842321)"
+        },
+        "MeshId": "rbxassetid://13693842321",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 5.658037185668945,
+          "Y": 0.9348520636558533,
+          "Z": 6.672979831695557
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Really black"
+      }
+    },
+    {
+      "Children": [
+        {
+          "ClassName": "MeshPart",
+          "Name": "Cylinder.081",
+          "Properties": {
+            "BackSurface": "Enum.SurfaceType.Smooth",
+            "BackSurfaceInput": "Enum.InputType.NoInput",
+            "BottomSurface": "Enum.SurfaceType.Smooth",
+            "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Really black",
+            "CFrame": {
+              "Position": [
+                -174.4451141357422,
+                354.4935607910156,
+                -496.92657470703125
+              ],
+              "Rotation": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "ClassName": "MeshPart",
+            "Color": {
+              "B": 0.06666667014360428,
+              "G": 0.06666667014360428,
+              "R": 0.06666667014360428
+            },
+            "FrontSurface": "Enum.SurfaceType.Smooth",
+            "FrontSurfaceInput": "Enum.InputType.NoInput",
+            "LeftSurface": "Enum.SurfaceType.Smooth",
+            "LeftSurfaceInput": "Enum.InputType.NoInput",
+            "Material": "Enum.Material.Plastic",
+            "MeshContent": {
+              "Type": "Content",
+              "Value": "Content(Uri=rbxassetid://13693842245)"
+            },
+            "MeshId": "rbxassetid://13693842245",
+            "RightSurface": "Enum.SurfaceType.Smooth",
+            "RightSurfaceInput": "Enum.InputType.NoInput",
+            "Size": {
+              "X": 0.5376855731010437,
+              "Y": 0.5376850366592407,
+              "Z": 0.5964934229850769
+            },
+            "TextureID": "",
+            "TopSurface": "Enum.SurfaceType.Smooth",
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Really black"
+          }
+        },
+        {
+          "ClassName": "MeshPart",
+          "Name": "Cylinder.080",
+          "Properties": {
+            "BackSurface": "Enum.SurfaceType.Smooth",
+            "BackSurfaceInput": "Enum.InputType.NoInput",
+            "BottomSurface": "Enum.SurfaceType.Smooth",
+            "BottomSurfaceInput": "Enum.InputType.NoInput",
+            "BrickColor": "Really black",
+            "CFrame": {
+              "Position": [
+                -172.0695343017578,
+                354.4935607910156,
+                -496.92657470703125
+              ],
+              "Rotation": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "ClassName": "MeshPart",
+            "Color": {
+              "B": 0.06666667014360428,
+              "G": 0.06666667014360428,
+              "R": 0.06666667014360428
+            },
+            "FrontSurface": "Enum.SurfaceType.Smooth",
+            "FrontSurfaceInput": "Enum.InputType.NoInput",
+            "LeftSurface": "Enum.SurfaceType.Smooth",
+            "LeftSurfaceInput": "Enum.InputType.NoInput",
+            "Material": "Enum.Material.Plastic",
+            "MeshContent": {
+              "Type": "Content",
+              "Value": "Content(Uri=rbxassetid://13693842246)"
+            },
+            "MeshId": "rbxassetid://13693842246",
+            "RightSurface": "Enum.SurfaceType.Smooth",
+            "RightSurfaceInput": "Enum.InputType.NoInput",
+            "Size": {
+              "X": 0.5376858115196228,
+              "Y": 0.5376850366592407,
+              "Z": 0.5964939594268799
+            },
+            "TextureID": "",
+            "TopSurface": "Enum.SurfaceType.Smooth",
+            "TopSurfaceInput": "Enum.InputType.NoInput",
+            "brickColor": "Really black"
+          }
+        }
+      ],
+      "ClassName": "Model",
+      "Name": "Model",
+      "Properties": {
+        "ClassName": "Model",
+        "Scale": 1.8082815408706665,
+        "WorldPivotData": {
+          "Position": [
+            -173.25732421875,
+            354.4935607910156,
+            -496.92657470703125
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Icosphere.021",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
+        "CFrame": {
+          "Position": [
+            -175.43203735351562,
+            354.52899169921875,
+            -496.1453552246094
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.9725490212440491,
+          "G": 0.9725490212440491,
+          "R": 0.9725490212440491
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842274)"
+        },
+        "MeshId": "rbxassetid://13693842274",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 4.1097493171691895,
+          "Y": 4.4705281257629395,
+          "Z": 2.391087055206299
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Icosphere.020",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Institutional white",
+        "CFrame": {
+          "Position": [
+            -171.08261108398438,
+            354.52899169921875,
+            -496.1453552246094
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.9725490212440491,
+          "G": 0.9725490212440491,
+          "R": 0.9725490212440491
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842266)"
+        },
+        "MeshId": "rbxassetid://13693842266",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 4.109748840332031,
+          "Y": 4.4705281257629395,
+          "Z": 2.391087532043457
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Institutional white"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -175.99447631835938,
+            343.6658630371094,
+            -493.1974182128906
+          ],
+          "Rotation": [
+            -0.3461171090602875,
+            -1.4739261674202708e-17,
+            -0.938191294670105,
+            -0.9364911317825317,
+            -0.06017771363258362,
+            0.34548982977867126,
+            -0.056458234786987305,
+            0.998187780380249,
+            0.020828522741794586
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.6470588445663452,
+          "G": 0.6352941393852234,
+          "R": 0.6392157077789307
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Rubber",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.9614711999893188,
+          "Y": 0.9747698903083801,
+          "Z": 0.9747697710990906
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "TriangleCount": 92,
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cocoa",
+        "CFrame": {
+          "Position": [
+            -173.20489501953125,
+            355.4222717285156,
+            -481.30682373046875
+          ],
+          "Rotation": [
+            -1.9952027787030875e-23,
+            2.4492934404725397e-16,
+            -1,
+            -1.7881393432617188e-7,
+            1,
+            2.4492934404725397e-16,
+            1,
+            1.7881393432617188e-7,
+            3.3087224502121107e-23
+          ]
+        },
+        "ClassName": "Part",
+        "Color": {
+          "B": 0.019607843831181526,
+          "G": 0.12156862765550613,
+          "R": 0.22745098173618317
+        },
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Wood",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.7222617268562317,
+          "Y": 1.5815626382827759,
+          "Z": 27.81010627746582
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cocoa"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "BezierCurve.011",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Pastel orange",
+        "CFrame": {
+          "Position": [
+            -178.8835906982422,
+            346.6097717285156,
+            -488.6842956542969
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7098039388656616,
+          "G": 0.8352941274642944,
+          "R": 1
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842205)"
+        },
+        "MeshId": "rbxassetid://13693842205",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 4.041987419128418,
+          "Y": 5.42014217376709,
+          "Z": 2.58552885055542
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Pastel orange"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Cylinder.044",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Teal",
+        "CFrame": {
+          "Position": [
+            -173.2246551513672,
+            345.591552734375,
+            -489.4794006347656
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7411764860153198,
+          "G": 0.8470588326454163,
+          "R": 0.062745101749897
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842242)"
+        },
+        "MeshId": "rbxassetid://13693842242",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 11.213555335998535,
+          "Y": 6.343587875366211,
+          "Z": 8.965556144714355
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Teal"
+      }
+    },
+    {
+      "ClassName": "UnionOperation",
+      "Name": "Union",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Light grey",
+        "CFrame": {
+          "Position": [
+            -173.3037872314453,
+            355.51068115234375,
+            -488.9106750488281
+          ],
+          "Rotation": [
+            4.516011413951221e-17,
+            2.4073004586234277e-16,
+            -1,
+            0.18438014388084412,
+            0.9828551411628723,
+            2.4492934404725397e-16,
+            0.9828551411628723,
+            -0.18438014388084412,
+            3.3087224502121107e-23
+          ]
+        },
+        "ClassName": "UnionOperation",
+        "Color": {
+          "B": 0.7529411911964417,
+          "G": 0.729411780834198,
+          "R": 0.7607843279838562
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.SmoothPlastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 15.05836009979248,
+          "Y": 16.328781127929688,
+          "Z": 16.270151138305664
+        },
+        "SmoothingAngle": 180,
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "Transparency": 0.30000001192092896,
+        "TriangleCount": 562,
+        "UsePartColor": true,
+        "brickColor": "Light grey"
+      }
+    },
+    {
+      "ClassName": "MeshPart",
+      "Name": "Icosphere.017",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Pastel orange",
+        "CFrame": {
+          "Position": [
+            -173.2497100830078,
+            355.464111328125,
+            -489.5252990722656
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7098039388656616,
+          "G": 0.8352941274642944,
+          "R": 1
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842276)"
+        },
+        "MeshId": "rbxassetid://13693842276",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 15.10186767578125,
+          "Y": 15.131927490234375,
+          "Z": 15.096502304077148
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Pastel orange"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Cocoa",
+        "CFrame": {
+          "Position": [
+            -173.41326904296875,
+            355.4779968261719,
+            -481.30682373046875
+          ],
+          "Rotation": [
+            -1.9952027787030875e-23,
+            1,
+            2.4492934404725397e-16,
+            -1.7881393432617188e-7,
+            -2.4492934404725397e-16,
+            1,
+            1,
+            -3.3087224502121107e-23,
+            1.7881393432617188e-7
+          ]
+        },
+        "ClassName": "Part",
+        "Color": {
+          "B": 0.019607843831181526,
+          "G": 0.12156862765550613,
+          "R": 0.22745098173618317
+        },
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Wood",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 0.7222617268562317,
+          "Y": 1.2296314239501953,
+          "Z": 27.18545150756836
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Cocoa"
+      }
+    },
+    {
+      "Children": [
+        {
+          "ClassName": "Decal",
+          "Name": "Decal",
+          "Properties": {
+            "ClassName": "Decal",
+            "Face": "Enum.NormalId.Front",
+            "MetalnessMap": "",
+            "NormalMap": "",
+            "RoughnessMap": "",
+            "Texture": "rbxassetid://129809380072513",
+            "TextureContent": {
+              "Type": "Content",
+              "Value": "Content(Uri=rbxassetid://129809380072513)"
+            }
+          }
+        }
+      ],
+      "ClassName": "MeshPart",
+      "Name": "Cylinder.044",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Teal",
+        "CFrame": {
+          "Position": [
+            -173.0366973876953,
+            345.8499450683594,
+            -491.34814453125
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "MeshPart",
+        "Color": {
+          "B": 0.7411764860153198,
+          "G": 0.8470588326454163,
+          "R": 0.062745101749897
+        },
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "MeshContent": {
+          "Type": "Content",
+          "Value": "Content(Uri=rbxassetid://13693842242)"
+        },
+        "MeshId": "rbxassetid://13693842242",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 7.084234714508057,
+          "Y": 3.466702699661255,
+          "Z": 4.678915500640869
+        },
+        "TextureID": "",
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "Transparency": 1,
+        "brickColor": "Teal"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -175.739990234375,
+            342.0953674316406,
+            -489.6836853027344
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "Part",
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 4,
+          "Y": 2.9588115215301514,
+          "Z": 6.0235466957092285
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -170.69570922851562,
+            342.0953674316406,
+            -489.6836853027344
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "Part",
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 4,
+          "Y": 2.9588115215301514,
+          "Z": 6.0235466957092285
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -173.19187927246094,
+            345.4953308105469,
+            -489.6836853027344
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "Part",
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 8.992353439331055,
+          "Y": 5.604735374450684,
+          "Z": 6.0235466957092285
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -179.13604736328125,
+            345.4953308105469,
+            -488.760498046875
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "Part",
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 2.2485814094543457,
+          "Y": 5.604735374450684,
+          "Z": 3.1868228912353516
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -167.37100219726562,
+            345.4953308105469,
+            -488.760498046875
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "Part",
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 2.2485814094543457,
+          "Y": 5.604735374450684,
+          "Z": 3.1868228912353516
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Medium stone grey"
+      }
+    },
+    {
+      "ClassName": "Part",
+      "Name": "Part",
+      "Properties": {
+        "BackSurface": "Enum.SurfaceType.Smooth",
+        "BackSurfaceInput": "Enum.InputType.NoInput",
+        "BottomSurface": "Enum.SurfaceType.Smooth",
+        "BottomSurfaceInput": "Enum.InputType.NoInput",
+        "BrickColor": "Medium stone grey",
+        "CFrame": {
+          "Position": [
+            -173.17115783691406,
+            354.0169677734375,
+            -488.98321533203125
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "ClassName": "Part",
+        "FormFactor": "Enum.FormFactor.Brick",
+        "FrontSurface": "Enum.SurfaceType.Smooth",
+        "FrontSurfaceInput": "Enum.InputType.NoInput",
+        "LeftSurface": "Enum.SurfaceType.Smooth",
+        "LeftSurfaceInput": "Enum.InputType.NoInput",
+        "Material": "Enum.Material.Plastic",
+        "RightSurface": "Enum.SurfaceType.Smooth",
+        "RightSurfaceInput": "Enum.InputType.NoInput",
+        "Size": {
+          "X": 10,
+          "Y": 10,
+          "Z": 10
+        },
+        "TopSurface": "Enum.SurfaceType.Smooth",
+        "TopSurfaceInput": "Enum.InputType.NoInput",
+        "brickColor": "Medium stone grey"
+      }
+    }
+  ],
+  "ClassName": "Model",
+  "Name": "HumanKite",
+  "Properties": {
+    "ClassName": "Model",
+    "Scale": 1.8082815408706665,
+    "WorldPivotData": {
+      "Position": [
+        -173.2246551513672,
+        351.9917907714844,
+        -489.6589660644531
+      ],
+      "Rotation": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

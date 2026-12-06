@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "TGTextures2",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "rbxassetid://16018752571",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018752571)"
+    },
+    "NormalMap": "rbxassetid://16079606039",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16079606039)"
+    },
+    "RoughnessMap": "rbxassetid://16018745938",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018745938)"
+    },
+    "StudsPerTile": 3.384000062942505
+  }
+}

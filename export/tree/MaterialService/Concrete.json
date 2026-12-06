@@ -1,0 +1,30 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Concrete",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Asphalt",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://15217440826",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15217440826)"
+    },
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "rbxassetid://15217441658",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15217441658)"
+    },
+    "NormalMap": "rbxassetid://15217430764",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15217430764)"
+    },
+    "RoughnessMap": "rbxassetid://15217430840",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15217430840)"
+    },
+    "StudsPerTile": 50
+  }
+}

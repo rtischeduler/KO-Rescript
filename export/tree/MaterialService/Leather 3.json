@@ -1,0 +1,28 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Leather 3",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://13881069859",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://13881069859)"
+    },
+    "MetalnessMap": "rbxassetid://13879836574",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://13879836574)"
+    },
+    "NormalMap": "rbxassetid://13884616477",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://13884616477)"
+    },
+    "RoughnessMap": "rbxassetid://13879784097",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://13879784097)"
+    }
+  }
+}

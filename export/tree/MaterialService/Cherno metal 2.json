@@ -1,0 +1,28 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Cherno metal 2",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Metal",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://14534419365",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14534419365)"
+    },
+    "MetalnessMap": "rbxassetid://14534434334",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14534434334)"
+    },
+    "NormalMap": "rbxassetid://14534420188",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14534420188)"
+    },
+    "RoughnessMap": "rbxassetid://14534433234",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14534433234)"
+    }
+  }
+}

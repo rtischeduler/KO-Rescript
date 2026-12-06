@@ -1,0 +1,26 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Mushroom 2",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://18238914951",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://18238914951)"
+    },
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://18151063594",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://18151063594)"
+    },
+    "RoughnessMap": "rbxassetid://18238916469",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://18238916469)"
+    },
+    "StudsPerTile": 0.75
+  }
+}

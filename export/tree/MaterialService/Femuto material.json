@@ -1,0 +1,30 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Femuto material",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Ground",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://138981657329922",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://138981657329922)"
+    },
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "rbxassetid://84019361026754",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://84019361026754)"
+    },
+    "NormalMap": "rbxassetid://124990689533833",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://124990689533833)"
+    },
+    "RoughnessMap": "rbxassetid://105124360018122",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://105124360018122)"
+    },
+    "StudsPerTile": 2
+  }
+}

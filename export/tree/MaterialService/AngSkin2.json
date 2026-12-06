@@ -1,0 +1,24 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "AngSkin2",
+  "Properties": {
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "rbxassetid://16018752571",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018752571)"
+    },
+    "NormalMap": "rbxassetid://15507180856",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15507180856)"
+    },
+    "RoughnessMap": "rbxassetid://16018800667",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018800667)"
+    },
+    "StudsPerTile": 8.656999588012695
+  }
+}

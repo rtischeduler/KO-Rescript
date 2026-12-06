@@ -47,47 +47,47 @@
   },
   {
     "count": 4569,
-    "name": "TargetObjectId",
+    "name": "TargetPath",
     "samples": [
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item1",
-        "value": "48e612bb-d1f4-4d38-9285-bd8856114f94"
+        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{25C68FA7-76C4-473D-8A21-769AB3A59456}\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item2",
-        "value": "84f45183-01a7-40a4-8ab4-e38ac61fe898"
+        "value": "[{\"class\":\"Model\",\"name\":\"HitParts\",\"index\":1},{\"class\":\"Part\",\"name\":\"{BD635C34-0DAE-4348-B12F-65EBDDE1B1E6}\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item3",
-        "value": "b5cdc5a6-e08f-4e03-afd2-014f2be275a6"
+        "value": "[{\"class\":\"Part\",\"name\":\"{85A4A906-3328-4C89-B66B-9B592E0BEF00}\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item4",
-        "value": "7f1c9f6a-6f21-4b5d-abe4-9cd67218cdd9"
+        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{C41E4C1F-A257-40E9-A2A6-71229F10915B}\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item5",
-        "value": "78309874-b5ee-4d6a-9a8d-8c2e70dc0217"
+        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{2E533E46-82D5-4BD8-8FF1-B3619BB42393}\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item6",
-        "value": "bfb20d77-c30c-4584-8d47-5af6fab60070"
+        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{CE31AA56-462A-4734-8AAB-29D1B68B3086}\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item7",
-        "value": "b9de7d3b-630c-4eab-98a9-dd1d283c3288"
+        "value": "[{\"class\":\"Part\",\"name\":\"w9\",\"index\":1}]"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item8",
-        "value": "345ed21e-1974-4c0d-aa70-9ecec0bbdf89"
+        "value": "[{\"class\":\"Part\",\"name\":\"w25\",\"index\":1}]"
       }
     ]
   },
@@ -277,47 +277,47 @@
   },
   {
     "count": 4569,
-    "name": "TargetPath",
+    "name": "TargetObjectId",
     "samples": [
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item1",
-        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{25C68FA7-76C4-473D-8A21-769AB3A59456}\",\"index\":1}]"
+        "value": "48e612bb-d1f4-4d38-9285-bd8856114f94"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item2",
-        "value": "[{\"class\":\"Model\",\"name\":\"HitParts\",\"index\":1},{\"class\":\"Part\",\"name\":\"{BD635C34-0DAE-4348-B12F-65EBDDE1B1E6}\",\"index\":1}]"
+        "value": "84f45183-01a7-40a4-8ab4-e38ac61fe898"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item3",
-        "value": "[{\"class\":\"Part\",\"name\":\"{85A4A906-3328-4C89-B66B-9B592E0BEF00}\",\"index\":1}]"
+        "value": "b5cdc5a6-e08f-4e03-afd2-014f2be275a6"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item4",
-        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{C41E4C1F-A257-40E9-A2A6-71229F10915B}\",\"index\":1}]"
+        "value": "7f1c9f6a-6f21-4b5d-abe4-9cd67218cdd9"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item5",
-        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{2E533E46-82D5-4BD8-8FF1-B3619BB42393}\",\"index\":1}]"
+        "value": "78309874-b5ee-4d6a-9a8d-8c2e70dc0217"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item6",
-        "value": "[{\"class\":\"UnionOperation\",\"name\":\"{CE31AA56-462A-4734-8AAB-29D1B68B3086}\",\"index\":1}]"
+        "value": "bfb20d77-c30c-4584-8d47-5af6fab60070"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item7",
-        "value": "[{\"class\":\"Part\",\"name\":\"w9\",\"index\":1}]"
+        "value": "b9de7d3b-630c-4eab-98a9-dd1d283c3288"
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item8",
-        "value": "[{\"class\":\"Part\",\"name\":\"w25\",\"index\":1}]"
+        "value": "345ed21e-1974-4c0d-aa70-9ecec0bbdf89"
       }
     ]
   },
@@ -369,52 +369,6 @@
   },
   {
     "count": 4529,
-    "name": "Placed",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item1",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item2",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item3",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item4",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item5",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item6",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item7",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item8",
-        "value": true
-      }
-    ]
-  },
-  {
-    "count": 4529,
     "name": "ParentKind",
     "samples": [
       {
@@ -460,48 +414,48 @@
     ]
   },
   {
-    "count": 4486,
-    "name": "ParentRigId",
+    "count": 4529,
+    "name": "Placed",
     "samples": [
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item1",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item2",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item3",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item4",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item5",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item6",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item7",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       },
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item8",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "value": true
       }
     ]
   },
@@ -548,6 +502,52 @@
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item8",
         "value": "REDBOSS"
+      }
+    ]
+  },
+  {
+    "count": 4486,
+    "name": "ParentRigId",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item1",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item2",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item3",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item4",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item5",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item6",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item7",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization/Item8",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
       }
     ]
   },
@@ -1057,52 +1057,6 @@
   },
   {
     "count": 783,
-    "name": "EclipseParentingDefault",
-    "samples": [
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/{C863E75D-8F15-406D-B011-9B2399C62DB8}/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/{F0120828-0D7C-4F41-AB84-2C5987B75440}/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/{7B48D54C-25D1-42D9-95F3-3819CF235ACD}/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/w4/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/{303AE735-3A8B-4C48-B24D-7EDEC5A548E7}/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/w8/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/w6/Joint",
-        "value": true
-      },
-      {
-        "class": "Motor6D",
-        "path": "Workspace/Boss/REDBOSS/{F1F1C3B2-FEF6-41D5-A9D7-CCFDBEBA8F52}/Joint",
-        "value": true
-      }
-    ]
-  },
-  {
-    "count": 783,
     "name": "EclipseRigRestC0",
     "samples": [
       {
@@ -1284,6 +1238,52 @@
     ]
   },
   {
+    "count": 783,
+    "name": "EclipseParentingDefault",
+    "samples": [
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/{C863E75D-8F15-406D-B011-9B2399C62DB8}/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/{F0120828-0D7C-4F41-AB84-2C5987B75440}/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/{7B48D54C-25D1-42D9-95F3-3819CF235ACD}/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/w4/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/{303AE735-3A8B-4C48-B24D-7EDEC5A548E7}/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/w8/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/w6/Joint",
+        "value": true
+      },
+      {
+        "class": "Motor6D",
+        "path": "Workspace/Boss/REDBOSS/{F1F1C3B2-FEF6-41D5-A9D7-CCFDBEBA8F52}/Joint",
+        "value": true
+      }
+    ]
+  },
+  {
     "count": 769,
     "name": "EclipseTrackId",
     "samples": [
@@ -1422,7 +1422,7 @@
     ]
   },
   {
-    "count": 243,
+    "count": 248,
     "name": "Charge",
     "samples": [
       {
@@ -1468,7 +1468,7 @@
     ]
   },
   {
-    "count": 242,
+    "count": 247,
     "name": "AttackDuration",
     "samples": [
       {
@@ -1514,7 +1514,7 @@
     ]
   },
   {
-    "count": 242,
+    "count": 247,
     "name": "CooldownDuration",
     "samples": [
       {
@@ -1560,7 +1560,7 @@
     ]
   },
   {
-    "count": 239,
+    "count": 244,
     "name": "AttackType",
     "samples": [
       {
@@ -1606,7 +1606,7 @@
     ]
   },
   {
-    "count": 232,
+    "count": 237,
     "name": "AttackName",
     "samples": [
       {
@@ -1652,7 +1652,7 @@
     ]
   },
   {
-    "count": 219,
+    "count": 224,
     "name": "AttackImage",
     "samples": [
       {
@@ -1698,7 +1698,7 @@
     ]
   },
   {
-    "count": 150,
+    "count": 154,
     "name": "DamageStat",
     "samples": [
       {
@@ -1744,53 +1744,7 @@
     ]
   },
   {
-    "count": 146,
-    "name": "HitboxOffsetX",
-    "samples": [
-      {
-        "class": "RemoteEvent",
-        "path": "Workspace/Boss/REDBOSS/CharacterScripts/Beam",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Workspace/Boss/REDBOSS/CharacterScripts/Attack",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack3",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack3",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack",
-        "value": 0
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack3",
-        "value": 0
-      }
-    ]
-  },
-  {
-    "count": 146,
+    "count": 150,
     "name": "HitboxOffsetY",
     "samples": [
       {
@@ -1836,7 +1790,53 @@
     ]
   },
   {
-    "count": 146,
+    "count": 150,
+    "name": "HitboxOffsetX",
+    "samples": [
+      {
+        "class": "RemoteEvent",
+        "path": "Workspace/Boss/REDBOSS/CharacterScripts/Beam",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Workspace/Boss/REDBOSS/CharacterScripts/Attack",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack3",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack3",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack",
+        "value": 0
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack3",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "count": 150,
     "name": "HitboxOffsetZ",
     "samples": [
       {
@@ -1882,7 +1882,7 @@
     ]
   },
   {
-    "count": 134,
+    "count": 136,
     "name": "GlowColor",
     "samples": [
       {
@@ -2007,52 +2007,6 @@
   },
   {
     "count": 123,
-    "name": "Version",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseEvents",
-        "value": 8
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseSubtitles/EclipseEvents",
-        "value": 8
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization",
-        "value": 2
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseEvents",
-        "value": 8
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseSubtitles/EclipseEvents",
-        "value": 8
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseTrackOrganization",
-        "value": 2
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseTrackOrganization",
-        "value": 2
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseSubtitles/EclipseEvents",
-        "value": 8
-      }
-    ]
-  },
-  {
-    "count": 123,
     "name": "FPS",
     "samples": [
       {
@@ -2094,6 +2048,52 @@
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseSubtitles/EclipseEvents",
         "value": 60
+      }
+    ]
+  },
+  {
+    "count": 123,
+    "name": "Version",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseEvents",
+        "value": 8
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseSubtitles/EclipseEvents",
+        "value": 8
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization",
+        "value": 2
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseEvents",
+        "value": 8
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseSubtitles/EclipseEvents",
+        "value": 8
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseTrackOrganization",
+        "value": 2
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseTrackOrganization",
+        "value": 2
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseSubtitles/EclipseEvents",
+        "value": 8
       }
     ]
   },
@@ -2190,53 +2190,7 @@
     ]
   },
   {
-    "count": 116,
-    "name": "HitboxSizeY",
-    "samples": [
-      {
-        "class": "RemoteEvent",
-        "path": "Workspace/Boss/REDBOSS/CharacterScripts/Attack",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack3",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack3",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack3",
-        "value": 15
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "Lighting/Peak /GODZILLA 2014/CharacterScripts/Attack",
-        "value": 6
-      }
-    ]
-  },
-  {
-    "count": 116,
+    "count": 119,
     "name": "HitboxSizeX",
     "samples": [
       {
@@ -2282,7 +2236,7 @@
     ]
   },
   {
-    "count": 116,
+    "count": 119,
     "name": "HitboxSizeZ",
     "samples": [
       {
@@ -2328,7 +2282,53 @@
     ]
   },
   {
-    "count": 113,
+    "count": 119,
+    "name": "HitboxSizeY",
+    "samples": [
+      {
+        "class": "RemoteEvent",
+        "path": "Workspace/Boss/REDBOSS/CharacterScripts/Attack",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/TITANUS GHIDORAH/CharacterScripts/Attack3",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/HEISEI GODZILLA/CharacterScripts/Attack3",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/KaijusUnused/Space Godzilla/CharacterScripts/Attack3",
+        "value": 15
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "Lighting/Peak /GODZILLA 2014/CharacterScripts/Attack",
+        "value": 6
+      }
+    ]
+  },
+  {
+    "count": 114,
     "name": "BeamGlow",
     "samples": [
       {
@@ -2374,7 +2374,7 @@
     ]
   },
   {
-    "count": 107,
+    "count": 110,
     "name": "HitboxDuration",
     "samples": [
       {
@@ -2420,8 +2420,8 @@
     ]
   },
   {
-    "count": 93,
-    "name": "KnockbackSpeed",
+    "count": 96,
+    "name": "TravelDuration",
     "samples": [
       {
         "class": "RemoteEvent",
@@ -2466,7 +2466,7 @@
     ]
   },
   {
-    "count": 93,
+    "count": 96,
     "name": "TravelDistance",
     "samples": [
       {
@@ -2512,7 +2512,7 @@
     ]
   },
   {
-    "count": 93,
+    "count": 96,
     "name": "KnockbackDuration",
     "samples": [
       {
@@ -2558,7 +2558,7 @@
     ]
   },
   {
-    "count": 93,
+    "count": 96,
     "name": "KnockbackDistance",
     "samples": [
       {
@@ -2604,7 +2604,7 @@
     ]
   },
   {
-    "count": 93,
+    "count": 96,
     "name": "TravelSpeed",
     "samples": [
       {
@@ -2650,8 +2650,8 @@
     ]
   },
   {
-    "count": 93,
-    "name": "TravelDuration",
+    "count": 96,
+    "name": "KnockbackSpeed",
     "samples": [
       {
         "class": "RemoteEvent",
@@ -2743,12 +2743,12 @@
   },
   {
     "count": 80,
-    "name": "VFXFollowsFPS",
+    "name": "ProjectSubtitles",
     "samples": [
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseEvents",
-        "value": true
+        "value": false
       },
       {
         "class": "Folder",
@@ -2758,7 +2758,7 @@
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseEvents",
-        "value": true
+        "value": false
       },
       {
         "class": "Folder",
@@ -2773,7 +2773,7 @@
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseEvents",
-        "value": true
+        "value": false
       },
       {
         "class": "Folder",
@@ -2784,6 +2784,52 @@
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/EclipseSubtitles/EclipseEvents",
         "value": true
+      }
+    ]
+  },
+  {
+    "count": 80,
+    "name": "FacesEnabled",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseSubtitles/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseSubtitles/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseSubtitles/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseSubtitles/EclipseEvents",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/EclipseSubtitles/EclipseEvents",
+        "value": false
       }
     ]
   },
@@ -2881,58 +2927,12 @@
   },
   {
     "count": 80,
-    "name": "FacesEnabled",
+    "name": "VFXFollowsFPS",
     "samples": [
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseSubtitles/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseSubtitles/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseSubtitles/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseSubtitles/EclipseEvents",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/EclipseSubtitles/EclipseEvents",
-        "value": false
-      }
-    ]
-  },
-  {
-    "count": 80,
-    "name": "ProjectSubtitles",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseEvents",
-        "value": false
+        "value": true
       },
       {
         "class": "Folder",
@@ -2942,7 +2942,7 @@
       {
         "class": "Folder",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseEvents",
-        "value": false
+        "value": true
       },
       {
         "class": "Folder",
@@ -2957,7 +2957,7 @@
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseEvents",
-        "value": false
+        "value": true
       },
       {
         "class": "Folder",
@@ -3060,6 +3060,52 @@
         "class": "Pose",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IKTarget",
         "value": "RightFoot"
+      }
+    ]
+  },
+  {
+    "count": 55,
+    "name": "EclipseR6Control",
+    "samples": [
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_IK",
+        "value": "root"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_IKTarget",
+        "value": "target"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_FootRoll",
+        "value": "roll"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_IKPole",
+        "value": "pole"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IK",
+        "value": "root"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_FootRoll",
+        "value": "roll"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IKPole",
+        "value": "pole"
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IKTarget",
+        "value": "target"
       }
     ]
   },
@@ -3246,145 +3292,7 @@
     ]
   },
   {
-    "count": 55,
-    "name": "EclipseR6Control",
-    "samples": [
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_IK",
-        "value": "root"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_IKTarget",
-        "value": "target"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_FootRoll",
-        "value": "roll"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot/LeftFoot_IKPole",
-        "value": "pole"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IK",
-        "value": "root"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_FootRoll",
-        "value": "roll"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IKPole",
-        "value": "pole"
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot/RightFoot_IKTarget",
-        "value": "target"
-      }
-    ]
-  },
-  {
-    "count": 49,
-    "name": "KaijuImage",
-    "samples": [
-      {
-        "class": "Model",
-        "path": "Workspace/Boss/REDBOSS",
-        "value": "rbxassetid://85904763604854"
-      },
-      {
-        "class": "Model",
-        "path": "Lighting/Peak /GODZILLA 2014",
-        "value": "rbxassetid://3608592733"
-      },
-      {
-        "class": "Model",
-        "path": "ReplicatedStorage/MINILLA",
-        "value": "rbxassetid://119247707195998"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/TITANUS GHIDORAH",
-        "value": "http://www.roblox.com/asset/?id=3695320574"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/HEISEI GODZILLA",
-        "value": "rbxassetid://3577886093"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/F16C [FREE]",
-        "value": "http://www.roblox.com/asset/?id=3682389095"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/GIGAN",
-        "value": "rbxassetid://106375322370713"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/BURNING GODZILLA",
-        "value": "rbxassetid://3577859666"
-      }
-    ]
-  },
-  {
-    "count": 49,
-    "name": "KaijuName",
-    "samples": [
-      {
-        "class": "Model",
-        "path": "Workspace/Boss/REDBOSS",
-        "value": "RED"
-      },
-      {
-        "class": "Model",
-        "path": "Lighting/Peak /GODZILLA 2014",
-        "value": "Godzilla 2014"
-      },
-      {
-        "class": "Model",
-        "path": "ReplicatedStorage/MINILLA",
-        "value": "MINILLA"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/TITANUS GHIDORAH",
-        "value": "Titanus Ghidorah"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/HEISEI GODZILLA",
-        "value": "Heisei Godzilla"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/F16C [FREE]",
-        "value": "F16C"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/GIGAN",
-        "value": "Gigan"
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/BURNING GODZILLA",
-        "value": "Burning Godzilla"
-      }
-    ]
-  },
-  {
-    "count": 49,
+    "count": 50,
     "name": "KaijuDescription",
     "samples": [
       {
@@ -3430,7 +3338,99 @@
     ]
   },
   {
-    "count": 45,
+    "count": 50,
+    "name": "KaijuImage",
+    "samples": [
+      {
+        "class": "Model",
+        "path": "Workspace/Boss/REDBOSS",
+        "value": "rbxassetid://85904763604854"
+      },
+      {
+        "class": "Model",
+        "path": "Lighting/Peak /GODZILLA 2014",
+        "value": "rbxassetid://3608592733"
+      },
+      {
+        "class": "Model",
+        "path": "ReplicatedStorage/MINILLA",
+        "value": "rbxassetid://119247707195998"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/TITANUS GHIDORAH",
+        "value": "http://www.roblox.com/asset/?id=3695320574"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/HEISEI GODZILLA",
+        "value": "rbxassetid://3577886093"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/F16C [FREE]",
+        "value": "http://www.roblox.com/asset/?id=3682389095"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/GIGAN",
+        "value": "rbxassetid://106375322370713"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/BURNING GODZILLA",
+        "value": "rbxassetid://3577859666"
+      }
+    ]
+  },
+  {
+    "count": 50,
+    "name": "KaijuName",
+    "samples": [
+      {
+        "class": "Model",
+        "path": "Workspace/Boss/REDBOSS",
+        "value": "RED"
+      },
+      {
+        "class": "Model",
+        "path": "Lighting/Peak /GODZILLA 2014",
+        "value": "Godzilla 2014"
+      },
+      {
+        "class": "Model",
+        "path": "ReplicatedStorage/MINILLA",
+        "value": "MINILLA"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/TITANUS GHIDORAH",
+        "value": "Titanus Ghidorah"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/HEISEI GODZILLA",
+        "value": "Heisei Godzilla"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/F16C [FREE]",
+        "value": "F16C"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/GIGAN",
+        "value": "Gigan"
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/BURNING GODZILLA",
+        "value": "Burning Godzilla"
+      }
+    ]
+  },
+  {
+    "count": 46,
     "name": "BeamChargeTime",
     "samples": [
       {
@@ -3476,7 +3476,7 @@
     ]
   },
   {
-    "count": 44,
+    "count": 45,
     "name": "BeamDuration",
     "samples": [
       {
@@ -3517,144 +3517,6 @@
       {
         "class": "RemoteEvent",
         "path": "ServerStorage/Kaijus/MALE MUTO/CharacterScripts/Beam",
-        "value": 1
-      }
-    ]
-  },
-  {
-    "count": 43,
-    "name": "EclipseSkipFrames",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": 0
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 0
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
-        "value": 0
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 0
-      }
-    ]
-  },
-  {
-    "count": 43,
-    "name": "EclipsePlaybackStartFrame",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": 0
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 0
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
-        "value": 0
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive",
-        "value": 0
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 0
-      }
-    ]
-  },
-  {
-    "count": 43,
-    "name": "NextNumber",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/EclipseTrackOrganization",
-        "value": 1
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
         "value": 1
       }
     ]
@@ -3707,6 +3569,98 @@
   },
   {
     "count": 43,
+    "name": "NextNumber",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/EclipseTrackOrganization",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": 1
+      }
+    ]
+  },
+  {
+    "count": 43,
+    "name": "EclipseSkipFrames",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": 0
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 0
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
+        "value": 0
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 0
+      }
+    ]
+  },
+  {
+    "count": 43,
     "name": "EclipseTimelineEnd",
     "samples": [
       {
@@ -3748,6 +3702,52 @@
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
         "value": 270
+      }
+    ]
+  },
+  {
+    "count": 43,
+    "name": "EclipsePlaybackStartFrame",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": 0
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 0
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
+        "value": 0
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive",
+        "value": 0
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 0
       }
     ]
   },
@@ -3983,6 +3983,144 @@
   },
   {
     "count": 27,
+    "name": "SingleRigId",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation/EclipseTrackOrganization",
+        "value": "e5fe6dbe-d1f6-49a4-8e00-7f690f3f9125"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      }
+    ]
+  },
+  {
+    "count": 27,
+    "name": "EclipseAuthoredScale",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation",
+        "value": 1.4823682308197021
+      }
+    ]
+  },
+  {
+    "count": 27,
+    "name": "EclipseBuild",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation",
+        "value": 10970
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation",
+        "value": 10970
+      }
+    ]
+  },
+  {
+    "count": 27,
     "name": "EclipsePoseSpace",
     "samples": [
       {
@@ -4074,322 +4212,48 @@
     ]
   },
   {
-    "count": 27,
-    "name": "EclipseBuild",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 10970
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation",
-        "value": 10970
-      }
-    ]
-  },
-  {
-    "count": 27,
-    "name": "EclipseAuthoredScale",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation",
-        "value": 1.4823682308197021
-      }
-    ]
-  },
-  {
-    "count": 27,
-    "name": "SingleRigId",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      },
-      {
-        "class": "Folder",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation/EclipseTrackOrganization",
-        "value": "e5fe6dbe-d1f6-49a4-8e00-7f690f3f9125"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation/EclipseTrackOrganization",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
-      }
-    ]
-  },
-  {
     "count": 25,
-    "name": "EclipseAuthoredRoot",
+    "name": "EclipseHadArmature",
     "samples": [
       {
         "class": "KeyframeSequence",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": {
-          "Position": [
-            -1010.8594360351562,
-            351.6230163574219,
-            -142.09539794921875
-          ],
-          "Rotation": [
-            0.9960603713989258,
-            0.08534810692071915,
-            0.024072639644145966,
-            -0.0001809912355383858,
-            0.2734171450138092,
-            -0.9618956446647644,
-            -0.08867784589529037,
-            0.9581016302108765,
-            0.27235549688339233
-          ]
-        }
+        "value": false
       },
       {
         "class": "KeyframeSequence",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": {
-          "Position": [
-            -1010.8594360351562,
-            351.6230163574219,
-            -142.09539794921875
-          ],
-          "Rotation": [
-            0.9960603713989258,
-            0.08534810692071915,
-            0.024072639644145966,
-            -0.0001809912355383858,
-            0.2734171450138092,
-            -0.9618956446647644,
-            -0.08867784589529037,
-            0.9581016302108765,
-            0.27235549688339233
-          ]
-        }
+        "value": false
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
-        "value": {
-          "Position": [
-            -1011.4459228515625,
-            352.0564270019531,
-            -148.640380859375
-          ],
-          "Rotation": [
-            0.9960545897483826,
-            0.08824582397937775,
-            -0.009497846476733685,
-            -0.00004929869464831427,
-            -0.10646654665470123,
-            -0.9943181872367859,
-            -0.08875520527362823,
-            0.9903954863548279,
-            -0.10604168474674225
-          ]
-        }
+        "value": false
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
+        "value": false
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
-        "value": {
-          "Position": [
-            -886.0966796875,
-            363.3602600097656,
-            1258.969970703125
-          ],
-          "Rotation": [
-            0.996059238910675,
-            0.08868727833032608,
-            0.0011680759489536285,
-            -0.00017481407849118114,
-            0.015132308006286621,
-            -0.9998857378959656,
-            -0.08869472146034241,
-            0.9959446787834167,
-            0.015088260173797607
-          ]
-        }
+        "value": false
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation",
-        "value": {
-          "Position": [
-            -1010.8594360351562,
-            351.6230163574219,
-            -142.09539794921875
-          ],
-          "Rotation": [
-            0.9960603713989258,
-            0.08534810692071915,
-            0.024072639644145966,
-            -0.0001809912355383858,
-            0.2734171450138092,
-            -0.9618956446647644,
-            -0.08867784589529037,
-            0.9581016302108765,
-            0.27235549688339233
-          ]
-        }
+        "value": false
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation",
-        "value": {
-          "Position": [
-            -1010.8594360351562,
-            351.6230163574219,
-            -142.09539794921875
-          ],
-          "Rotation": [
-            0.9960603713989258,
-            0.08534810692071915,
-            0.024072639644145966,
-            -0.0001809912355383858,
-            0.2734171450138092,
-            -0.9618956446647644,
-            -0.08867784589529037,
-            0.9581016302108765,
-            0.27235549688339233
-          ]
-        }
+        "value": false
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation",
-        "value": {
-          "Position": [
-            -1011.0195922851562,
-            358.0207214355469,
-            -143.90687561035156
-          ],
-          "Rotation": [
-            0.9960603713989258,
-            0.08534847944974899,
-            0.02407275140285492,
-            -0.00018134069978259504,
-            0.2734188437461853,
-            -0.9618984460830688,
-            -0.08867847174406052,
-            0.9581009149551392,
-            0.2723570168018341
-          ]
-        }
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive/Rigs/REDBOSS/Animation",
-        "value": {
-          "Position": [
-            -1011.0195922851562,
-            358.0207214355469,
-            -143.90687561035156
-          ],
-          "Rotation": [
-            0.9960603713989258,
-            0.08534847944974899,
-            0.02407275140285492,
-            -0.00018134069978259504,
-            0.2734188437461853,
-            -0.9618984460830688,
-            -0.08867847174406052,
-            0.9581009149551392,
-            0.2723570168018341
-          ]
-        }
+        "value": false
       }
     ]
   },
@@ -4577,47 +4441,183 @@
   },
   {
     "count": 25,
-    "name": "EclipseHadArmature",
+    "name": "EclipseAuthoredRoot",
     "samples": [
       {
         "class": "KeyframeSequence",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": false
+        "value": {
+          "Position": [
+            -1010.8594360351562,
+            351.6230163574219,
+            -142.09539794921875
+          ],
+          "Rotation": [
+            0.9960603713989258,
+            0.08534810692071915,
+            0.024072639644145966,
+            -0.0001809912355383858,
+            0.2734171450138092,
+            -0.9618956446647644,
+            -0.08867784589529037,
+            0.9581016302108765,
+            0.27235549688339233
+          ]
+        }
       },
       {
         "class": "KeyframeSequence",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": false
+        "value": {
+          "Position": [
+            -1010.8594360351562,
+            351.6230163574219,
+            -142.09539794921875
+          ],
+          "Rotation": [
+            0.9960603713989258,
+            0.08534810692071915,
+            0.024072639644145966,
+            -0.0001809912355383858,
+            0.2734171450138092,
+            -0.9618956446647644,
+            -0.08867784589529037,
+            0.9581016302108765,
+            0.27235549688339233
+          ]
+        }
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS/Animation",
-        "value": false
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart/Animation",
-        "value": false
+        "value": {
+          "Position": [
+            -1011.4459228515625,
+            352.0564270019531,
+            -148.640380859375
+          ],
+          "Rotation": [
+            0.9960545897483826,
+            0.08824582397937775,
+            -0.009497846476733685,
+            -0.00004929869464831427,
+            -0.10646654665470123,
+            -0.9943181872367859,
+            -0.08875520527362823,
+            0.9903954863548279,
+            -0.10604168474674225
+          ]
+        }
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS/Animation",
-        "value": false
+        "value": {
+          "Position": [
+            -886.0966796875,
+            363.3602600097656,
+            1258.969970703125
+          ],
+          "Rotation": [
+            0.996059238910675,
+            0.08868727833032608,
+            0.0011680759489536285,
+            -0.00017481407849118114,
+            0.015132308006286621,
+            -0.9998857378959656,
+            -0.08869472146034241,
+            0.9959446787834167,
+            0.015088260173797607
+          ]
+        }
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS/Animation",
-        "value": false
+        "value": {
+          "Position": [
+            -1010.8594360351562,
+            351.6230163574219,
+            -142.09539794921875
+          ],
+          "Rotation": [
+            0.9960603713989258,
+            0.08534810692071915,
+            0.024072639644145966,
+            -0.0001809912355383858,
+            0.2734171450138092,
+            -0.9618956446647644,
+            -0.08867784589529037,
+            0.9581016302108765,
+            0.27235549688339233
+          ]
+        }
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS/Animation",
-        "value": false
+        "value": {
+          "Position": [
+            -1010.8594360351562,
+            351.6230163574219,
+            -142.09539794921875
+          ],
+          "Rotation": [
+            0.9960603713989258,
+            0.08534810692071915,
+            0.024072639644145966,
+            -0.0001809912355383858,
+            0.2734171450138092,
+            -0.9618956446647644,
+            -0.08867784589529037,
+            0.9581016302108765,
+            0.27235549688339233
+          ]
+        }
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS/Animation",
-        "value": false
+        "value": {
+          "Position": [
+            -1011.0195922851562,
+            358.0207214355469,
+            -143.90687561035156
+          ],
+          "Rotation": [
+            0.9960603713989258,
+            0.08534847944974899,
+            0.02407275140285492,
+            -0.00018134069978259504,
+            0.2734188437461853,
+            -0.9618984460830688,
+            -0.08867847174406052,
+            0.9581009149551392,
+            0.2723570168018341
+          ]
+        }
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive/Rigs/REDBOSS/Animation",
+        "value": {
+          "Position": [
+            -1011.0195922851562,
+            358.0207214355469,
+            -143.90687561035156
+          ],
+          "Rotation": [
+            0.9960603713989258,
+            0.08534847944974899,
+            0.02407275140285492,
+            -0.00018134069978259504,
+            0.2734188437461853,
+            -0.9618984460830688,
+            -0.08867847174406052,
+            0.9581009149551392,
+            0.2723570168018341
+          ]
+        }
       }
     ]
   },
@@ -4664,6 +4664,370 @@
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive/Rigs/Evolved Godzilla/Animation",
         "value": true
+      }
+    ]
+  },
+  {
+    "count": 18,
+    "name": "EclipseIKPole",
+    "samples": [
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -80.89130401611328,
+            354.277099609375,
+            -275.65570068359375
+          ],
+          "Rotation": [
+            1.0000003576278687,
+            -1.3073986337985843e-12,
+            -2.9802322387695312e-8,
+            -1.4779288903810084e-12,
+            1,
+            4.547473508864641e-13,
+            0,
+            4.547473508864641e-13,
+            1.0000003576278687
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -94.22005462646484,
+            354.29180908203125,
+            -281.1428527832031
+          ],
+          "Rotation": [
+            1.0000005960464478,
+            -3.240074875066057e-12,
+            -4.470348358154297e-8,
+            -3.581135388230905e-12,
+            1,
+            9.094947017729282e-13,
+            -1.4901161193847656e-8,
+            4.547473508864641e-13,
+            1.0000005960464478
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -91.93101501464844,
+            354.29180908203125,
+            -281.142822265625
+          ],
+          "Rotation": [
+            1.0000005960464478,
+            -3.240074875066057e-12,
+            -4.470348358154297e-8,
+            -3.581135388230905e-12,
+            1,
+            9.094947017729282e-13,
+            -1.4901161193847656e-8,
+            4.547473508864641e-13,
+            1.0000005960464478
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -80.34298706054688,
+            351.1258850097656,
+            -276.9823913574219
+          ],
+          "Rotation": [
+            0.9903755784034729,
+            0.10536320507526398,
+            0.0897672027349472,
+            -0.05716400966048241,
+            0.9019697308540344,
+            -0.42800021171569824,
+            -0.12606294453144073,
+            0.41874969005584717,
+            0.899314284324646
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -91.93101501464844,
+            354.29180908203125,
+            -281.142822265625
+          ],
+          "Rotation": [
+            1.0000007152557373,
+            -3.240074875066057e-12,
+            -4.470348358154297e-8,
+            -3.694822225952521e-12,
+            1,
+            9.094947017729282e-13,
+            -1.4901161193847656e-8,
+            4.547473508864641e-13,
+            1.0000007152557373
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -80.89130401611328,
+            354.277099609375,
+            -275.65570068359375
+          ],
+          "Rotation": [
+            1.0000003576278687,
+            -1.3073986337985843e-12,
+            -2.9802322387695312e-8,
+            -1.4779288903810084e-12,
+            1,
+            4.547473508864641e-13,
+            0,
+            4.547473508864641e-13,
+            1.0000003576278687
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/68/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -93.98058319091797,
+            354.2773742675781,
+            -277.9633483886719
+          ],
+          "Rotation": [
+            0.9397120475769043,
+            0.000043267202272545546,
+            -0.34196799993515015,
+            -0.00004326720954850316,
+            1,
+            7.627935701748356e-6,
+            0.3419681191444397,
+            7.62793752073776e-6,
+            0.9397117495536804
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso",
+        "value": {
+          "Position": [
+            -1018.3023681640625,
+            365.5440979003906,
+            -149.9214630126953
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "count": 18,
+    "name": "EclipseIKRoot",
+    "samples": [
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -82.41068267822266,
+            352.1665954589844,
+            -282.95806884765625
+          ],
+          "Rotation": [
+            -0.155354842543602,
+            -0.20341506600379944,
+            -0.9666891694068909,
+            0.9544599056243896,
+            -0.2832118570804596,
+            -0.09379484504461288,
+            -0.25469836592674255,
+            -0.9372377991676331,
+            0.23815031349658966
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -89.96662902832031,
+            352.0846862792969,
+            -284.3396301269531
+          ],
+          "Rotation": [
+            -0.007420245558023453,
+            0.5163674354553223,
+            -0.8563358187675476,
+            0.9539990425109863,
+            -0.25301897525787354,
+            -0.1608361154794693,
+            -0.29971981048583984,
+            -0.8181372284889221,
+            -0.4907366633415222
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -90.10692596435547,
+            353.0930480957031,
+            -284.7400817871094
+          ],
+          "Rotation": [
+            -0.007420245558023453,
+            0.5163674354553223,
+            -0.8563358187675476,
+            0.9539990425109863,
+            -0.25301897525787354,
+            -0.1608361154794693,
+            -0.29971981048583984,
+            -0.8181372284889221,
+            -0.4907366633415222
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -82.70344543457031,
+            355.1391906738281,
+            -282.97564697265625
+          ],
+          "Rotation": [
+            -0.07615664601325989,
+            -0.31541693210601807,
+            -0.9458928108215332,
+            0.9787867665290833,
+            0.15731187164783478,
+            -0.13126222789287567,
+            0.19020245969295502,
+            -0.9358243346214294,
+            0.2967458963394165
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -90.09809112548828,
+            351.9567565917969,
+            -284.3830871582031
+          ],
+          "Rotation": [
+            -0.007420249283313751,
+            0.5163677930831909,
+            -0.8563359975814819,
+            0.9539992809295654,
+            -0.2530190348625183,
+            -0.1608361452817917,
+            -0.2997199296951294,
+            -0.8181378245353699,
+            -0.49073681235313416
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -82.41068267822266,
+            352.1665954589844,
+            -282.95806884765625
+          ],
+          "Rotation": [
+            -0.155354842543602,
+            -0.20341506600379944,
+            -0.9666891694068909,
+            0.9544599056243896,
+            -0.2832118570804596,
+            -0.09379484504461288,
+            -0.25469836592674255,
+            -0.9372377991676331,
+            0.23815031349658966
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/68/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -90.05572509765625,
+            352.166748046875,
+            -284.305908203125
+          ],
+          "Rotation": [
+            -0.23312874138355255,
+            0.5116446018218994,
+            0.8269652128219604,
+            -0.9544512033462524,
+            -0.2832278311252594,
+            -0.09383489191532135,
+            0.18620939552783966,
+            -0.8111741542816162,
+            0.5543679594993591
+          ]
+        }
+      },
+      {
+        "class": "Pose",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso",
+        "value": {
+          "Position": [
+            -1011.4894409179688,
+            365.5440979003906,
+            -148.0053253173828
+          ],
+          "Rotation": [
+            0.9960526823997498,
+            0.000042349594878032804,
+            0.08876403421163559,
+            -0.000040515496948501095,
+            0.9999999403953552,
+            -0.000022456049919128418,
+            -0.08876403421163559,
+            0.000018776467186398804,
+            0.9960528612136841
+          ]
+        }
       }
     ]
   },
@@ -5033,27 +5397,27 @@
   },
   {
     "count": 18,
-    "name": "EclipseIKPole",
+    "name": "EclipseIKRigWorld",
     "samples": [
       {
         "class": "Pose",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
         "value": {
           "Position": [
-            -80.89130401611328,
-            354.277099609375,
-            -275.65570068359375
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            1.0000003576278687,
-            -1.3073986337985843e-12,
-            -2.9802322387695312e-8,
-            -1.4779288903810084e-12,
+            -0.9848126173019409,
+            0.000022529298803419806,
+            0.17362084984779358,
+            0.000021967223801766522,
             1,
-            4.547473508864641e-13,
-            0,
-            4.547473508864641e-13,
-            1.0000003576278687
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.266628032681183e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5062,20 +5426,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -94.22005462646484,
-            354.29180908203125,
-            -281.1428527832031
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            1.0000005960464478,
-            -3.240074875066057e-12,
-            -4.470348358154297e-8,
-            -3.581135388230905e-12,
+            -0.9848126173019409,
+            0.000022529298803419806,
+            0.17362084984779358,
+            0.000021967223801766522,
             1,
-            9.094947017729282e-13,
-            -1.4901161193847656e-8,
-            4.547473508864641e-13,
-            1.0000005960464478
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.266628032681183e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5084,20 +5448,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -91.93101501464844,
-            354.29180908203125,
-            -281.142822265625
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            1.0000005960464478,
-            -3.240074875066057e-12,
-            -4.470348358154297e-8,
-            -3.581135388230905e-12,
+            -0.9848126173019409,
+            0.000022529298803419806,
+            0.17362084984779358,
+            0.000021967223801766522,
             1,
-            9.094947017729282e-13,
-            -1.4901161193847656e-8,
-            4.547473508864641e-13,
-            1.0000005960464478
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.266628032681183e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5106,20 +5470,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
         "value": {
           "Position": [
-            -80.34298706054688,
-            351.1258850097656,
-            -276.9823913574219
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            0.9903755784034729,
-            0.10536320507526398,
-            0.0897672027349472,
-            -0.05716400966048241,
-            0.9019697308540344,
-            -0.42800021171569824,
-            -0.12606294453144073,
-            0.41874969005584717,
-            0.899314284324646
+            -0.9848126173019409,
+            0.000022529298803419806,
+            0.17362084984779358,
+            0.000021967223801766522,
+            1,
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.266628032681183e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5128,20 +5492,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -91.93101501464844,
-            354.29180908203125,
-            -281.142822265625
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            1.0000007152557373,
-            -3.240074875066057e-12,
-            -4.470348358154297e-8,
-            -3.694822225952521e-12,
+            -0.9848126173019409,
+            0.000022529298803419806,
+            0.17362084984779358,
+            0.000021967223801766522,
             1,
-            9.094947017729282e-13,
-            -1.4901161193847656e-8,
-            4.547473508864641e-13,
-            1.0000007152557373
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.266628032681183e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5150,20 +5514,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
         "value": {
           "Position": [
-            -80.89130401611328,
-            354.277099609375,
-            -275.65570068359375
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            1.0000003576278687,
-            -1.3073986337985843e-12,
-            -2.9802322387695312e-8,
-            -1.4779288903810084e-12,
+            -0.9848126173019409,
+            0.000022529298803419806,
+            0.17362084984779358,
+            0.000021967223801766522,
             1,
-            4.547473508864641e-13,
-            0,
-            4.547473508864641e-13,
-            1.0000003576278687
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.266628032681183e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5172,202 +5536,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/68/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -93.98058319091797,
-            354.2773742675781,
-            -277.9633483886719
+            -86.63822937011719,
+            359.2734680175781,
+            -281.3337097167969
           ],
           "Rotation": [
-            0.9397120475769043,
-            0.000043267202272545546,
-            -0.34196799993515015,
-            -0.00004326720954850316,
+            -0.9848127365112305,
+            0.000022529296984430403,
+            0.17362083494663239,
+            0.00002196722743974533,
             1,
-            7.627935701748356e-6,
-            0.3419681191444397,
-            7.62793752073776e-6,
-            0.9397117495536804
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso",
-        "value": {
-          "Position": [
-            -1018.3023681640625,
-            365.5440979003906,
-            -149.9214630126953
-          ],
-          "Rotation": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "count": 18,
-    "name": "EclipseIKAnchor",
-    "samples": [
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -86.16524505615234,
-            358.8011169433594,
-            -283.12347412109375
-          ],
-          "Rotation": [
-            -0.09586230665445328,
-            0.11710582673549652,
-            -0.9884820580482483,
-            0.8517053723335266,
-            0.5236173272132874,
-            -0.020564667880535126,
-            0.5151781439781189,
-            -0.8438669443130493,
-            -0.1499348133802414
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -86.16524505615234,
-            358.8011169433594,
-            -283.12347412109375
-          ],
-          "Rotation": [
-            -0.09586230665445328,
-            0.11710582673549652,
-            -0.9884820580482483,
-            0.8517053723335266,
-            0.5236173272132874,
-            -0.020564667880535126,
-            0.5151781439781189,
-            -0.8438669443130493,
-            -0.1499348133802414
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -86.16524505615234,
-            358.8011169433594,
-            -283.12347412109375
-          ],
-          "Rotation": [
-            -0.09586230665445328,
-            0.11710582673549652,
-            -0.9884820580482483,
-            0.8517053723335266,
-            0.5236173272132874,
-            -0.020564667880535126,
-            0.5151781439781189,
-            -0.8438669443130493,
-            -0.1499348133802414
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -86.16524505615234,
-            358.8011169433594,
-            -283.12347412109375
-          ],
-          "Rotation": [
-            -0.09586230665445328,
-            0.11710582673549652,
-            -0.9884820580482483,
-            0.8517053723335266,
-            0.5236173272132874,
-            -0.020564667880535126,
-            0.5151781439781189,
-            -0.8438669443130493,
-            -0.1499348133802414
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -86.16524505615234,
-            358.8011169433594,
-            -283.12347412109375
-          ],
-          "Rotation": [
-            -0.09586230665445328,
-            0.11710582673549652,
-            -0.9884820580482483,
-            0.8517053723335266,
-            0.5236173272132874,
-            -0.020564667880535126,
-            0.5151781439781189,
-            -0.8438669443130493,
-            -0.1499348133802414
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -86.16524505615234,
-            358.8011169433594,
-            -283.12347412109375
-          ],
-          "Rotation": [
-            -0.09586230665445328,
-            0.11710582673549652,
-            -0.9884820580482483,
-            0.8517053723335266,
-            0.5236173272132874,
-            -0.020564667880535126,
-            0.5151781439781189,
-            -0.8438669443130493,
-            -0.1499348133802414
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/68/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -86.47066497802734,
-            358.8011169433594,
-            -283.17730712890625
-          ],
-          "Rotation": [
-            0.08605466783046722,
-            0.17855243384838104,
-            0.9801600575447083,
-            -0.8517051339149475,
-            0.5236159563064575,
-            -0.020608579739928246,
-            -0.5169073343276978,
-            -0.8330341577529907,
-            0.19713357090950012
+            -5.158947260497371e-6,
+            -0.17362084984779358,
+            -1.2666283737416961e-6,
+            -0.9848126769065857
           ]
         }
       },
@@ -5390,188 +5572,6 @@
             -0.0887644812464714,
             -0.14766734838485718,
             -0.9850459098815918
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "count": 18,
-    "name": "EclipseIKRoot",
-    "samples": [
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -82.41068267822266,
-            352.1665954589844,
-            -282.95806884765625
-          ],
-          "Rotation": [
-            -0.155354842543602,
-            -0.20341506600379944,
-            -0.9666891694068909,
-            0.9544599056243896,
-            -0.2832118570804596,
-            -0.09379484504461288,
-            -0.25469836592674255,
-            -0.9372377991676331,
-            0.23815031349658966
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -89.96662902832031,
-            352.0846862792969,
-            -284.3396301269531
-          ],
-          "Rotation": [
-            -0.007420245558023453,
-            0.5163674354553223,
-            -0.8563358187675476,
-            0.9539990425109863,
-            -0.25301897525787354,
-            -0.1608361154794693,
-            -0.29971981048583984,
-            -0.8181372284889221,
-            -0.4907366633415222
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -90.10692596435547,
-            353.0930480957031,
-            -284.7400817871094
-          ],
-          "Rotation": [
-            -0.007420245558023453,
-            0.5163674354553223,
-            -0.8563358187675476,
-            0.9539990425109863,
-            -0.25301897525787354,
-            -0.1608361154794693,
-            -0.29971981048583984,
-            -0.8181372284889221,
-            -0.4907366633415222
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -82.70344543457031,
-            355.1391906738281,
-            -282.97564697265625
-          ],
-          "Rotation": [
-            -0.07615664601325989,
-            -0.31541693210601807,
-            -0.9458928108215332,
-            0.9787867665290833,
-            0.15731187164783478,
-            -0.13126222789287567,
-            0.19020245969295502,
-            -0.9358243346214294,
-            0.2967458963394165
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -90.09809112548828,
-            351.9567565917969,
-            -284.3830871582031
-          ],
-          "Rotation": [
-            -0.007420249283313751,
-            0.5163677930831909,
-            -0.8563359975814819,
-            0.9539992809295654,
-            -0.2530190348625183,
-            -0.1608361452817917,
-            -0.2997199296951294,
-            -0.8181378245353699,
-            -0.49073681235313416
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -82.41068267822266,
-            352.1665954589844,
-            -282.95806884765625
-          ],
-          "Rotation": [
-            -0.155354842543602,
-            -0.20341506600379944,
-            -0.9666891694068909,
-            0.9544599056243896,
-            -0.2832118570804596,
-            -0.09379484504461288,
-            -0.25469836592674255,
-            -0.9372377991676331,
-            0.23815031349658966
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/68/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -90.05572509765625,
-            352.166748046875,
-            -284.305908203125
-          ],
-          "Rotation": [
-            -0.23312874138355255,
-            0.5116446018218994,
-            0.8269652128219604,
-            -0.9544512033462524,
-            -0.2832278311252594,
-            -0.09383489191532135,
-            0.18620939552783966,
-            -0.8111741542816162,
-            0.5543679594993591
-          ]
-        }
-      },
-      {
-        "class": "Pose",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso",
-        "value": {
-          "Position": [
-            -1011.4894409179688,
-            365.5440979003906,
-            -148.0053253173828
-          ],
-          "Rotation": [
-            0.9960526823997498,
-            0.000042349594878032804,
-            0.08876403421163559,
-            -0.000040515496948501095,
-            0.9999999403953552,
-            -0.000022456049919128418,
-            -0.08876403421163559,
-            0.000018776467186398804,
-            0.9960528612136841
           ]
         }
       }
@@ -5761,27 +5761,27 @@
   },
   {
     "count": 18,
-    "name": "EclipseIKRigWorld",
+    "name": "EclipseIKAnchor",
     "samples": [
       {
         "class": "Pose",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.16524505615234,
+            358.8011169433594,
+            -283.12347412109375
           ],
           "Rotation": [
-            -0.9848126173019409,
-            0.000022529298803419806,
-            0.17362084984779358,
-            0.000021967223801766522,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.266628032681183e-6,
-            -0.9848126769065857
+            -0.09586230665445328,
+            0.11710582673549652,
+            -0.9884820580482483,
+            0.8517053723335266,
+            0.5236173272132874,
+            -0.020564667880535126,
+            0.5151781439781189,
+            -0.8438669443130493,
+            -0.1499348133802414
           ]
         }
       },
@@ -5790,20 +5790,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/0/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.16524505615234,
+            358.8011169433594,
+            -283.12347412109375
           ],
           "Rotation": [
-            -0.9848126173019409,
-            0.000022529298803419806,
-            0.17362084984779358,
-            0.000021967223801766522,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.266628032681183e-6,
-            -0.9848126769065857
+            -0.09586230665445328,
+            0.11710582673549652,
+            -0.9884820580482483,
+            0.8517053723335266,
+            0.5236173272132874,
+            -0.020564667880535126,
+            0.5151781439781189,
+            -0.8438669443130493,
+            -0.1499348133802414
           ]
         }
       },
@@ -5812,20 +5812,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.16524505615234,
+            358.8011169433594,
+            -283.12347412109375
           ],
           "Rotation": [
-            -0.9848126173019409,
-            0.000022529298803419806,
-            0.17362084984779358,
-            0.000021967223801766522,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.266628032681183e-6,
-            -0.9848126769065857
+            -0.09586230665445328,
+            0.11710582673549652,
+            -0.9884820580482483,
+            0.8517053723335266,
+            0.5236173272132874,
+            -0.020564667880535126,
+            0.5151781439781189,
+            -0.8438669443130493,
+            -0.1499348133802414
           ]
         }
       },
@@ -5834,20 +5834,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/30/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.16524505615234,
+            358.8011169433594,
+            -283.12347412109375
           ],
           "Rotation": [
-            -0.9848126173019409,
-            0.000022529298803419806,
-            0.17362084984779358,
-            0.000021967223801766522,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.266628032681183e-6,
-            -0.9848126769065857
+            -0.09586230665445328,
+            0.11710582673549652,
+            -0.9884820580482483,
+            0.8517053723335266,
+            0.5236173272132874,
+            -0.020564667880535126,
+            0.5151781439781189,
+            -0.8438669443130493,
+            -0.1499348133802414
           ]
         }
       },
@@ -5856,20 +5856,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.16524505615234,
+            358.8011169433594,
+            -283.12347412109375
           ],
           "Rotation": [
-            -0.9848126173019409,
-            0.000022529298803419806,
-            0.17362084984779358,
-            0.000021967223801766522,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.266628032681183e-6,
-            -0.9848126769065857
+            -0.09586230665445328,
+            0.11710582673549652,
+            -0.9884820580482483,
+            0.8517053723335266,
+            0.5236173272132874,
+            -0.020564667880535126,
+            0.5151781439781189,
+            -0.8438669443130493,
+            -0.1499348133802414
           ]
         }
       },
@@ -5878,20 +5878,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/60/HumanoidRootPart/Torso/LeftHip/LeftLeg/LeftFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.16524505615234,
+            358.8011169433594,
+            -283.12347412109375
           ],
           "Rotation": [
-            -0.9848126173019409,
-            0.000022529298803419806,
-            0.17362084984779358,
-            0.000021967223801766522,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.266628032681183e-6,
-            -0.9848126769065857
+            -0.09586230665445328,
+            0.11710582673549652,
+            -0.9884820580482483,
+            0.8517053723335266,
+            0.5236173272132874,
+            -0.020564667880535126,
+            0.5151781439781189,
+            -0.8438669443130493,
+            -0.1499348133802414
           ]
         }
       },
@@ -5900,20 +5900,20 @@
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation/68/HumanoidRootPart/Torso/RightHip/RightLeg/RightFoot",
         "value": {
           "Position": [
-            -86.63822937011719,
-            359.2734680175781,
-            -281.3337097167969
+            -86.47066497802734,
+            358.8011169433594,
+            -283.17730712890625
           ],
           "Rotation": [
-            -0.9848127365112305,
-            0.000022529296984430403,
-            0.17362083494663239,
-            0.00002196722743974533,
-            1,
-            -5.158947260497371e-6,
-            -0.17362084984779358,
-            -1.2666283737416961e-6,
-            -0.9848126769065857
+            0.08605466783046722,
+            0.17855243384838104,
+            0.9801600575447083,
+            -0.8517051339149475,
+            0.5236159563064575,
+            -0.020608579739928246,
+            -0.5169073343276978,
+            -0.8330341577529907,
+            0.19713357090950012
           ]
         }
       },
@@ -5989,93 +5989,93 @@
   },
   {
     "count": 16,
-    "name": "RigId",
+    "name": "Token",
     "samples": [
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1",
+        "value": "2e3882bb-a682-4ef1-a37a-9913b40913c1"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart",
-        "value": "e5fe6dbe-d1f6-49a4-8e00-7f690f3f9125"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2",
+        "value": "f786e628-fa9a-47d8-9ac7-d04d19701a58"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1",
+        "value": "1f4f481d-d846-4dcc-a205-86553cb21b87"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2",
+        "value": "c614ac18-faab-474e-931d-a1a4aac01bc3"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1",
+        "value": "54a8dd73-bc41-4459-b4f0-5535a13c47f1"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2",
+        "value": "6a23126b-c23c-49a0-9b3a-0b0ed12d8f42"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive/Rigs/REDBOSS",
-        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1",
+        "value": "059adf7d-bc04-43a1-a204-d458f85f1ea2"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive/Rigs/Evolved Godzilla",
-        "value": "fc85ce7e-6466-4216-b6f2-5b539f3e2fc4"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
+        "value": "1356d93d-8194-4288-a1c4-e65a716cdc39"
       }
     ]
   },
   {
     "count": 16,
-    "name": "ProjectId",
+    "name": "RigName",
     "samples": [
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1",
-        "value": "ff8ba613-4776-4d46-8b50-446c7b013dd4"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS",
+        "value": "REDBOSS"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2",
-        "value": "1c527b48-cd1b-469f-82d7-05c07e303e5b"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart",
+        "value": "HumanoidRootPart"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1",
-        "value": "0b3fe753-3d93-4d12-a25a-31533fb2cfdf"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS",
+        "value": "REDBOSS"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2",
-        "value": "973a3ead-6925-4a63-ae10-952ea5c64131"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS",
+        "value": "REDBOSS"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1",
-        "value": "973a3ead-6925-4a63-ae10-952ea5c64131"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS",
+        "value": "REDBOSS"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2",
-        "value": "6cb3fe0f-d06c-427f-9532-1de757eebf7d"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS",
+        "value": "REDBOSS"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1",
-        "value": "6cb3fe0f-d06c-427f-9532-1de757eebf7d"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive/Rigs/REDBOSS",
+        "value": "REDBOSS"
       },
       {
         "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
-        "value": "151ed153-8f8f-4ae5-8b85-4faa7fad9363"
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive/Rigs/Evolved Godzilla",
+        "value": "Evolved Godzilla"
       }
     ]
   },
@@ -6173,93 +6173,47 @@
   },
   {
     "count": 16,
-    "name": "RigName",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS",
-        "value": "REDBOSS"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart",
-        "value": "HumanoidRootPart"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS",
-        "value": "REDBOSS"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS",
-        "value": "REDBOSS"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS",
-        "value": "REDBOSS"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS",
-        "value": "REDBOSS"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive/Rigs/REDBOSS",
-        "value": "REDBOSS"
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive/Rigs/Evolved Godzilla",
-        "value": "Evolved Godzilla"
-      }
-    ]
-  },
-  {
-    "count": 16,
-    "name": "Bank",
+    "name": "ProjectId",
     "samples": [
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1",
-        "value": 1
+        "value": "ff8ba613-4776-4d46-8b50-446c7b013dd4"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2",
-        "value": 2
+        "value": "1c527b48-cd1b-469f-82d7-05c07e303e5b"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1",
-        "value": 1
+        "value": "0b3fe753-3d93-4d12-a25a-31533fb2cfdf"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2",
-        "value": 2
+        "value": "973a3ead-6925-4a63-ae10-952ea5c64131"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1",
-        "value": 1
+        "value": "973a3ead-6925-4a63-ae10-952ea5c64131"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2",
-        "value": 2
+        "value": "6cb3fe0f-d06c-427f-9532-1de757eebf7d"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1",
-        "value": 1
+        "value": "6cb3fe0f-d06c-427f-9532-1de757eebf7d"
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
-        "value": 1
+        "value": "151ed153-8f8f-4ae5-8b85-4faa7fad9363"
       }
     ]
   },
@@ -6311,47 +6265,139 @@
   },
   {
     "count": 16,
-    "name": "Token",
+    "name": "Loop",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive",
+        "value": true
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive",
+        "value": true
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive",
+        "value": true
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive",
+        "value": true
+      }
+    ]
+  },
+  {
+    "count": 16,
+    "name": "Slot",
     "samples": [
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1",
-        "value": "2e3882bb-a682-4ef1-a37a-9913b40913c1"
+        "value": 2
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2",
-        "value": "f786e628-fa9a-47d8-9ac7-d04d19701a58"
+        "value": 3
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1",
-        "value": "1f4f481d-d846-4dcc-a205-86553cb21b87"
+        "value": 6
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2",
-        "value": "c614ac18-faab-474e-931d-a1a4aac01bc3"
+        "value": 8
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1",
-        "value": "54a8dd73-bc41-4459-b4f0-5535a13c47f1"
+        "value": 8
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2",
-        "value": "6a23126b-c23c-49a0-9b3a-0b0ed12d8f42"
+        "value": 5
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1",
-        "value": "059adf7d-bc04-43a1-a204-d458f85f1ea2"
+        "value": 5
       },
       {
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
-        "value": "1356d93d-8194-4288-a1c4-e65a716cdc39"
+        "value": 1
+      }
+    ]
+  },
+  {
+    "count": 16,
+    "name": "Bank",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2",
+        "value": 2
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2",
+        "value": 2
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2",
+        "value": 2
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1",
+        "value": 1
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
+        "value": 1
       }
     ]
   },
@@ -6398,6 +6444,52 @@
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
         "value": 1793764566490
+      }
+    ]
+  },
+  {
+    "count": 16,
+    "name": "RigId",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive/Rigs/REDBOSS",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive/Rigs/HumanoidRootPart",
+        "value": "e5fe6dbe-d1f6-49a4-8e00-7f690f3f9125"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive/Rigs/REDBOSS",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive/Rigs/REDBOSS",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive/Rigs/REDBOSS",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive/Rigs/REDBOSS",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive/Rigs/REDBOSS",
+        "value": "6e74cae6-bd54-4022-acb9-157fe2892abf"
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive/Rigs/Evolved Godzilla",
+        "value": "fc85ce7e-6466-4216-b6f2-5b539f3e2fc4"
       }
     ]
   },
@@ -6495,52 +6587,6 @@
   },
   {
     "count": 16,
-    "name": "Loop",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1/Archive",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2/Archive",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1/Archive",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2/Archive",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1/Archive",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2/Archive",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1/Archive",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive",
-        "value": true
-      }
-    ]
-  },
-  {
-    "count": 16,
     "name": "RigGamePath",
     "samples": [
       {
@@ -6582,52 +6628,6 @@
         "class": "Folder",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1/Archive/Rigs/Evolved Godzilla",
         "value": "[{\"class\":\"Workspace\",\"name\":\"Workspace\",\"index\":1},{\"class\":\"Model\",\"name\":\"Evolved Godzilla\",\"index\":1}]"
-      }
-    ]
-  },
-  {
-    "count": 16,
-    "name": "Slot",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy2_1",
-        "value": 2
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy3_2",
-        "value": 3
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy6_1",
-        "value": 6
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_2",
-        "value": 8
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy8_1",
-        "value": 8
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_2",
-        "value": 5
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy5_1",
-        "value": 5
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseRecovery/Copy1_1",
-        "value": 1
       }
     ]
   },
@@ -6674,6 +6674,52 @@
         "class": "Model",
         "path": "ServerStorage/Kaijus/Halloween/Candy Corn Space Godzilla",
         "value": "SPACE GODZILLA:1"
+      }
+    ]
+  },
+  {
+    "count": 11,
+    "name": "EclipseStandaloneAnimation",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation 2",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Pumpkin Biollante/AnimSaves/Bio Roar",
+        "value": true
       }
     ]
   },
@@ -6766,234 +6812,6 @@
         "class": "KeyframeSequence",
         "path": "ServerStorage/Kaijus/Halloween/Pumpkin Biollante/AnimSaves/Bio Roar",
         "value": 137
-      }
-    ]
-  },
-  {
-    "count": 11,
-    "name": "EclipseStandaloneAnimation",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation 2",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
-        "value": true
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Pumpkin Biollante/AnimSaves/Bio Roar",
-        "value": true
-      }
-    ]
-  },
-  {
-    "count": 10,
-    "name": "EclipseAutoIKRest2",
-    "samples": [
-      {
-        "class": "Motor6D",
-        "path": "ReplicatedStorage/MINILLA/RL2/RFOOT",
-        "value": {
-          "Position": [
-            -0.0015439987182617188,
-            -2.993806838989258,
-            -0.23973703384399414
-          ],
-          "Rotation": [
-            -0.00013148791913408786,
-            0.13913428783416748,
-            0.9902734756469727,
-            0.00007037840987322852,
-            0.9902735948562622,
-            -0.1391342729330063,
-            -1,
-            0.00005139940185472369,
-            -0.00014000105147715658
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/FEMALE MUTO/LLeg/Motor6D",
-        "value": {
-          "Position": [
-            -2.51930832862854,
-            0,
-            0
-          ],
-          "Rotation": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/FEMALE MUTO/RSmallHand/Motor6D",
-        "value": {
-          "Position": [
-            0,
-            -1.9314697980880737,
-            0
-          ],
-          "Rotation": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/FEMALE MUTO/RLeg/Motor6D",
-        "value": {
-          "Position": [
-            -2.099423885345459,
-            4.702709197998047,
-            0
-          ],
-          "Rotation": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /Neck2/Head",
-        "value": {
-          "Position": [
-            3.2437744140625,
-            -0.524871826171875,
-            -0.0384063720703125
-          ],
-          "Rotation": [
-            0.9829704165458679,
-            0.1494830697774887,
-            0.10688352584838867,
-            -0.1391967236995697,
-            0.9854033589363098,
-            -0.09800273925065994,
-            -0.11997313797473907,
-            0.08145595341920853,
-            0.9894298315048218
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /LeftLeg/LeftFoot",
-        "value": {
-          "Position": [
-            -7.200439453125,
-            1.0307159423828125,
-            -0.17946243286132812
-          ],
-          "Rotation": [
-            0.9642184376716614,
-            0.26510393619537354,
-            -0.0015873461961746216,
-            -0.26510804891586304,
-            0.9641867280006409,
-            -0.007886797189712524,
-            -0.0005602885503321886,
-            0.008025318384170532,
-            0.9999678134918213
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /RightLeg/RightFoot",
-        "value": {
-          "Position": [
-            -6.8818359375,
-            0.5184173583984375,
-            1.994110107421875
-          ],
-          "Rotation": [
-            0.9148077964782715,
-            0.3618212640285492,
-            0.17947755753993988,
-            -0.28095442056655884,
-            0.8893193006515503,
-            -0.36079907417297363,
-            -0.29015761613845825,
-            0.27963677048683167,
-            0.9152113795280457
-          ]
-        }
-      },
-      {
-        "class": "Motor6D",
-        "path": "ServerStorage/Kaijus/Halloween/Headless Female Muto/LLeg/Motor6D",
-        "value": {
-          "Position": [
-            -2.51930832862854,
-            0,
-            0
-          ],
-          "Rotation": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
       }
     ]
   },
@@ -7181,52 +6999,6 @@
   },
   {
     "count": 10,
-    "name": "Active",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/bb496d2e-5c61-4e72-bec6-7e0dd0c41267_d1ca2306-215d-4c06-ab2b-2193487ecaba",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/bb496d2e-5c61-4e72-bec6-7e0dd0c41267_743eee57-5517-43fd-bce7-52a03e7b7c1d",
-        "value": true
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/a747f51c-a242-419f-933a-0749eaf3500b_d1ca2306-215d-4c06-ab2b-2193487ecaba",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/a747f51c-a242-419f-933a-0749eaf3500b_743eee57-5517-43fd-bce7-52a03e7b7c1d",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/7ffe8413-4dcb-446c-bcb9-1a85734fff5f_0cf4d67a-3fdf-4e6d-8fc1-daea8587b418",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/7ffe8413-4dcb-446c-bcb9-1a85734fff5f_743eee57-5517-43fd-bce7-52a03e7b7c1d",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/e80528f0-6741-478f-9034-b2cba5c12398_7708101e-da0d-4107-81c5-da12034757e0",
-        "value": false
-      },
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/e80528f0-6741-478f-9034-b2cba5c12398_743eee57-5517-43fd-bce7-52a03e7b7c1d",
-        "value": false
-      }
-    ]
-  },
-  {
-    "count": 10,
     "name": "EclipseAutoIK",
     "samples": [
       {
@@ -7274,6 +7046,234 @@
   {
     "count": 10,
     "name": "Unsaved",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/bb496d2e-5c61-4e72-bec6-7e0dd0c41267_d1ca2306-215d-4c06-ab2b-2193487ecaba",
+        "value": true
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/bb496d2e-5c61-4e72-bec6-7e0dd0c41267_743eee57-5517-43fd-bce7-52a03e7b7c1d",
+        "value": true
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/a747f51c-a242-419f-933a-0749eaf3500b_d1ca2306-215d-4c06-ab2b-2193487ecaba",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/a747f51c-a242-419f-933a-0749eaf3500b_743eee57-5517-43fd-bce7-52a03e7b7c1d",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/7ffe8413-4dcb-446c-bcb9-1a85734fff5f_0cf4d67a-3fdf-4e6d-8fc1-daea8587b418",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/7ffe8413-4dcb-446c-bcb9-1a85734fff5f_743eee57-5517-43fd-bce7-52a03e7b7c1d",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/e80528f0-6741-478f-9034-b2cba5c12398_7708101e-da0d-4107-81c5-da12034757e0",
+        "value": false
+      },
+      {
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEventRecovery/e80528f0-6741-478f-9034-b2cba5c12398_743eee57-5517-43fd-bce7-52a03e7b7c1d",
+        "value": false
+      }
+    ]
+  },
+  {
+    "count": 10,
+    "name": "EclipseAutoIKRest2",
+    "samples": [
+      {
+        "class": "Motor6D",
+        "path": "ReplicatedStorage/MINILLA/RL2/RFOOT",
+        "value": {
+          "Position": [
+            -0.0015439987182617188,
+            -2.993806838989258,
+            -0.23973703384399414
+          ],
+          "Rotation": [
+            -0.00013148791913408786,
+            0.13913428783416748,
+            0.9902734756469727,
+            0.00007037840987322852,
+            0.9902735948562622,
+            -0.1391342729330063,
+            -1,
+            0.00005139940185472369,
+            -0.00014000105147715658
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/FEMALE MUTO/LLeg/Motor6D",
+        "value": {
+          "Position": [
+            -2.51930832862854,
+            0,
+            0
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/FEMALE MUTO/RSmallHand/Motor6D",
+        "value": {
+          "Position": [
+            0,
+            -1.9314697980880737,
+            0
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/FEMALE MUTO/RLeg/Motor6D",
+        "value": {
+          "Position": [
+            -2.099423885345459,
+            4.702709197998047,
+            0
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /Neck2/Head",
+        "value": {
+          "Position": [
+            3.2437744140625,
+            -0.524871826171875,
+            -0.0384063720703125
+          ],
+          "Rotation": [
+            0.9829704165458679,
+            0.1494830697774887,
+            0.10688352584838867,
+            -0.1391967236995697,
+            0.9854033589363098,
+            -0.09800273925065994,
+            -0.11997313797473907,
+            0.08145595341920853,
+            0.9894298315048218
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /LeftLeg/LeftFoot",
+        "value": {
+          "Position": [
+            -7.200439453125,
+            1.0307159423828125,
+            -0.17946243286132812
+          ],
+          "Rotation": [
+            0.9642184376716614,
+            0.26510393619537354,
+            -0.0015873461961746216,
+            -0.26510804891586304,
+            0.9641867280006409,
+            -0.007886797189712524,
+            -0.0005602885503321886,
+            0.008025318384170532,
+            0.9999678134918213
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /RightLeg/RightFoot",
+        "value": {
+          "Position": [
+            -6.8818359375,
+            0.5184173583984375,
+            1.994110107421875
+          ],
+          "Rotation": [
+            0.9148077964782715,
+            0.3618212640285492,
+            0.17947755753993988,
+            -0.28095442056655884,
+            0.8893193006515503,
+            -0.36079907417297363,
+            -0.29015761613845825,
+            0.27963677048683167,
+            0.9152113795280457
+          ]
+        }
+      },
+      {
+        "class": "Motor6D",
+        "path": "ServerStorage/Kaijus/Halloween/Headless Female Muto/LLeg/Motor6D",
+        "value": {
+          "Position": [
+            -2.51930832862854,
+            0,
+            0
+          ],
+          "Rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "count": 10,
+    "name": "Active",
     "samples": [
       {
         "class": "Folder",
@@ -7411,98 +7411,6 @@
   },
   {
     "count": 8,
-    "name": "EclipseMoonEasingVersion",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar1",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar2",
-        "value": 1
-      }
-    ]
-  },
-  {
-    "count": 8,
-    "name": "EclipseParentingVersion",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar1",
-        "value": 1
-      },
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar2",
-        "value": 1
-      }
-    ]
-  },
-  {
-    "count": 8,
     "name": "EclipseBakeSignature",
     "samples": [
       {
@@ -7549,47 +7457,47 @@
   },
   {
     "count": 8,
-    "name": "EclipseBaked",
+    "name": "EclipseParentingVersion",
     "samples": [
       {
         "class": "KeyframeSequence",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar1",
-        "value": true
+        "value": 1
       },
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar2",
-        "value": true
+        "value": 1
       }
     ]
   },
@@ -7776,6 +7684,98 @@
     ]
   },
   {
+    "count": 8,
+    "name": "EclipseBaked",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar1",
+        "value": true
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar2",
+        "value": true
+      }
+    ]
+  },
+  {
+    "count": 8,
+    "name": "EclipseMoonEasingVersion",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Grab",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "Workspace/Boss/REDBOSS/AnimSaves/Pull",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell /AnimSaves/Eclipse Animation",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar1",
+        "value": 1
+      },
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/AnimSaves/Roar2",
+        "value": 1
+      }
+    ]
+  },
+  {
     "count": 7,
     "name": "PulseMaxSize",
     "samples": [
@@ -7854,6 +7854,47 @@
         "class": "RemoteEvent",
         "path": "ServerStorage/Kaijus/Evo shin/CharacterScripts/Attack3",
         "value": 0.5
+      }
+    ]
+  },
+  {
+    "count": 7,
+    "name": "EmitCount",
+    "samples": [
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Spikes/Spikes3/Pulse",
+        "value": 0
+      },
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Spikes/Spikes1/Pulse",
+        "value": 0
+      },
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Spikes/Spikes2/Pulse",
+        "value": 0
+      },
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Spikes/Spikes6/Pulse",
+        "value": 0
+      },
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Spikes/Spikes4/Pulse",
+        "value": 0
+      },
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Spikes/Spikes5/Pulse",
+        "value": 0
+      },
+      {
+        "class": "ParticleEmitter",
+        "path": "ServerStorage/Kaijus/ZILLA/Fakehead/BeamEnd/Pulse",
+        "value": 0
       }
     ]
   },
@@ -7979,49 +8020,6 @@
   },
   {
     "count": 5,
-    "name": "PulseColor",
-    "samples": [
-      {
-        "class": "RemoteEvent",
-        "path": "ServerStorage/Kaijus/HEISEI GODZILLA/CharacterScripts/Attack3",
-        "value": "0078ff"
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "ServerStorage/Kaijus/BURNING GODZILLA/CharacterScripts/Attack3",
-        "value": {
-          "B": 0,
-          "G": 0.47058823704719543,
-          "R": 1
-        }
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "ServerStorage/Kaijus/THERMONUCLEAR GODZILLA/CharacterScripts/Beam",
-        "value": "ff860c"
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/CharacterScripts/Attack3",
-        "value": {
-          "B": 0,
-          "G": 0.47058823704719543,
-          "R": 1
-        }
-      },
-      {
-        "class": "RemoteEvent",
-        "path": "ServerStorage/Kaijus/Evo shin/CharacterScripts/Attack3",
-        "value": {
-          "B": 0,
-          "G": 1,
-          "R": 0
-        }
-      }
-    ]
-  },
-  {
-    "count": 5,
     "name": "BlastActive",
     "samples": [
       {
@@ -8083,6 +8081,49 @@
     ]
   },
   {
+    "count": 5,
+    "name": "PulseColor",
+    "samples": [
+      {
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/HEISEI GODZILLA/CharacterScripts/Attack3",
+        "value": "0078ff"
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/BURNING GODZILLA/CharacterScripts/Attack3",
+        "value": {
+          "B": 0,
+          "G": 0.47058823704719543,
+          "R": 1
+        }
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/THERMONUCLEAR GODZILLA/CharacterScripts/Beam",
+        "value": "ff860c"
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/Halloween/Final Meltdown/CharacterScripts/Attack3",
+        "value": {
+          "B": 0,
+          "G": 0.47058823704719543,
+          "R": 1
+        }
+      },
+      {
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/Evo shin/CharacterScripts/Attack3",
+        "value": {
+          "B": 0,
+          "G": 1,
+          "R": 0
+        }
+      }
+    ]
+  },
+  {
     "count": 3,
     "name": "EclipseBackupTime",
     "samples": [
@@ -8100,6 +8141,22 @@
         "class": "KeyframeSequence",
         "path": "ServerStorage/Eclipse Animator Saves/EclipseAnimator_Backups/Eclipse Animation",
         "value": 1793675649211
+      }
+    ]
+  },
+  {
+    "count": 2,
+    "name": "EclipseMasterControl",
+    "samples": [
+      {
+        "class": "Model",
+        "path": "Workspace/Boss/REDBOSS",
+        "value": false
+      },
+      {
+        "class": "Model",
+        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell ",
+        "value": false
       }
     ]
   },
@@ -8136,18 +8193,13 @@
     ]
   },
   {
-    "count": 2,
-    "name": "EclipseMasterControl",
+    "count": 1,
+    "name": "CommandLimitPerMinute",
     "samples": [
       {
-        "class": "Model",
-        "path": "Workspace/Boss/REDBOSS",
-        "value": false
-      },
-      {
-        "class": "Model",
-        "path": "ServerStorage/Kaijus/Halloween/Godzilla in Hell ",
-        "value": false
+        "class": "Configuration",
+        "path": "Workspace/HD Admin/Config",
+        "value": "60"
       }
     ]
   },
@@ -8164,23 +8216,23 @@
   },
   {
     "count": 1,
-    "name": "RBX_ReimportId",
+    "name": "DestroyBuildings",
     "samples": [
       {
-        "class": "Model",
-        "path": "Workspace/titanusGJaw_lowpoly",
-        "value": "ab571b0e-1795-4f6f-8d7c-b25cab1d1516"
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Attack3",
+        "value": true
       }
     ]
   },
   {
     "count": 1,
-    "name": "CommandLimitPerMinute",
+    "name": "EclipseEffectStorage",
     "samples": [
       {
-        "class": "Configuration",
-        "path": "Workspace/HD Admin/Config",
-        "value": "60"
+        "class": "Folder",
+        "path": "ServerStorage/Eclipse Animator Saves/EclipseEffectStorage",
+        "value": true
       }
     ]
   },
@@ -8197,23 +8249,34 @@
   },
   {
     "count": 1,
+    "name": "RBX_ReimportId",
+    "samples": [
+      {
+        "class": "Model",
+        "path": "Workspace/titanusGJaw_lowpoly",
+        "value": "ab571b0e-1795-4f6f-8d7c-b25cab1d1516"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "HitboxFollow",
+    "samples": [
+      {
+        "class": "RemoteEvent",
+        "path": "ServerStorage/Kaijus/ZILLA/CharacterScripts/Attack3",
+        "value": true
+      }
+    ]
+  },
+  {
+    "count": 1,
     "name": "BackBeamActive",
     "samples": [
       {
         "class": "RemoteEvent",
         "path": "ServerStorage/Kaijus/SHIN GOJIRA/CharacterScripts/Attack3",
         "value": 7
-      }
-    ]
-  },
-  {
-    "count": 1,
-    "name": "EclipseEffectStorage",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "ServerStorage/Eclipse Animator Saves/EclipseEffectStorage",
-        "value": true
       }
     ]
   }

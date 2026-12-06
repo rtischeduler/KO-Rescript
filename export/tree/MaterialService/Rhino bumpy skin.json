@@ -1,0 +1,26 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Rhino bumpy skin",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://17354092106",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17354092106)"
+    },
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://17244613670",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17244613670)"
+    },
+    "RoughnessMap": "rbxassetid://17244639692",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17244639692)"
+    },
+    "StudsPerTile": 6.765999794006348
+  }
+}

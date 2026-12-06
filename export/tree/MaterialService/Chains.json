@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Chains",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.CorrodedMetal",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://16060422651",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16060422651)"
+    },
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://16060418380",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16060418380)"
+    },
+    "RoughnessMap": "rbxassetid://16060418237",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16060418237)"
+    },
+    "StudsPerTile": 1.7999999523162842
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Doug skin",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Mud",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://15227616111",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15227616111)"
+    },
+    "CustomPhysicalProperties": "0.9, 0.3, 0.07, 4, 4",
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://15227585288",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15227585288)"
+    },
+    "RoughnessMap": "",
+    "StudsPerTile": 9
+  }
+}

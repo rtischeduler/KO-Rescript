@@ -1,0 +1,24 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Bio1",
+  "Properties": {
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "rbxassetid://15507180856",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15507180856)"
+    },
+    "NormalMap": "rbxassetid://108424597900534",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://108424597900534)"
+    },
+    "RoughnessMap": "rbxassetid://16011291706",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16011291706)"
+    },
+    "StudsPerTile": 7
+  }
+}

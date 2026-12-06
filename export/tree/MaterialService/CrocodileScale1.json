@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "CrocodileScale1",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "rbxassetid://16018752571",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018752571)"
+    },
+    "NormalMap": "rbxassetid://16167252704",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16167252704)"
+    },
+    "RoughnessMap": "rbxassetid://16018745938",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018745938)"
+    },
+    "StudsPerTile": 1.0950000286102295
+  }
+}

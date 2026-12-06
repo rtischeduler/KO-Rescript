@@ -1,0 +1,20 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Metalic 1",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Metal",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MetalnessMap": "rbxassetid://16060339851",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16060339851)"
+    },
+    "NormalMap": "rbxassetid://16060296966",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16060296966)"
+    },
+    "RoughnessMap": ""
+  }
+}

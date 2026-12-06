@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Goro Skin",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://17354209559",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17354209559)"
+    },
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://14419358052",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14419358052)"
+    },
+    "RoughnessMap": "rbxassetid://14419254196",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14419254196)"
+    },
+    "StudsPerTile": 22.5
+  }
+}

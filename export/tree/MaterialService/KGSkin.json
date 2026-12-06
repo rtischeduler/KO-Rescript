@@ -1,0 +1,26 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "KGSkin",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Mud",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "rbxassetid://16018800667",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018800667)"
+    },
+    "NormalMap": "rbxassetid://16018857399",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://16018857399)"
+    },
+    "RoughnessMap": "rbxassetid://15507180856",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15507180856)"
+    },
+    "StudsPerTile": 3
+  }
+}

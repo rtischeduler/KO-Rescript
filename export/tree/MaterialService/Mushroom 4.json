@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Mushroom 4",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://18160314715",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://18160314715)"
+    },
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://18151441434",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://18151441434)"
+    },
+    "RoughnessMap": "rbxassetid://18151173881",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://18151173881)"
+    },
+    "StudsPerTile": 2.5
+  }
+}

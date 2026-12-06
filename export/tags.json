@@ -1,91 +1,41 @@
 [
   {
     "count": 1,
-    "name": "1793496399",
+    "name": "1793502661",
     "samples": [
       {
         "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Attack3"
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Melee2"
       }
     ]
   },
   {
     "count": 1,
-    "name": "1793498348",
+    "name": "1796518056",
     "samples": [
       {
         "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Automatic Save"
+        "path": "ServerStorage/RBX_ANIMSAVES/Model/beam"
       }
     ]
   },
   {
     "count": 1,
-    "name": "1794338318",
+    "name": "1619485445",
     "samples": [
       {
         "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/SpaceG/Untitled Animation Clip"
+        "path": "ServerStorage/Kaijus/Halloween/ENTITY/AnimSaves/Automatic Save"
       }
     ]
   },
   {
     "count": 1,
-    "name": "1793498889",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Untitled Animation Clip"
-      }
-    ]
-  },
-  {
-    "count": 1,
-    "name": "Assistant:b1abe821-399f-4ea6-81d9-2258d9261dc1",
-    "samples": [
-      {
-        "class": "Folder",
-        "path": "ReplicatedStorage/Knit"
-      }
-    ]
-  },
-  {
-    "count": 1,
-    "name": "1793487116",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Beam"
-      }
-    ]
-  },
-  {
-    "count": 1,
-    "name": "1795896594",
+    "name": "1796517486",
     "samples": [
       {
         "class": "KeyframeSequence",
         "path": "ServerStorage/RBX_ANIMSAVES/Model/IDle"
-      }
-    ]
-  },
-  {
-    "count": 1,
-    "name": "1793497104",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Stand Tall"
-      }
-    ]
-  },
-  {
-    "count": 1,
-    "name": "1795900427",
-    "samples": [
-      {
-        "class": "KeyframeSequence",
-        "path": "ServerStorage/RBX_ANIMSAVES/Model/Automatic Save"
       }
     ]
   },
@@ -101,6 +51,96 @@
   },
   {
     "count": 1,
+    "name": "1793502846",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Walk"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1794338318",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/SpaceG/Untitled Animation Clip"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793487116",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Beam"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1630938701",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Get Up"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793497104",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Stand Tall"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "Assistant:b1abe821-399f-4ea6-81d9-2258d9261dc1",
+    "samples": [
+      {
+        "class": "Folder",
+        "path": "ReplicatedStorage/Knit"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1796518484",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/Model/Automatic Save"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793496399",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Attack3"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793502822",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Idle"
+      }
+    ]
+  },
+  {
+    "count": 1,
     "name": "1657144698",
     "samples": [
       {
@@ -111,11 +151,81 @@
   },
   {
     "count": 1,
-    "name": "1619485445",
+    "name": "1793502733",
     "samples": [
       {
         "class": "KeyframeSequence",
-        "path": "ServerStorage/Kaijus/Halloween/ENTITY/AnimSaves/Automatic Save"
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/SwimWalk"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1630940562",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Fall"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793502690",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Melee2"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793498889",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Untitled Animation Clip"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793498348",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/RBX_ANIMSAVES/zilla jr/Automatic Save"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793759304",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Beam"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1630590167",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Charge"
+      }
+    ]
+  },
+  {
+    "count": 1,
+    "name": "1793502785",
+    "samples": [
+      {
+        "class": "KeyframeSequence",
+        "path": "ServerStorage/Kaijus/ZILLA/AnimSaves/Sprint"
       }
     ]
   }

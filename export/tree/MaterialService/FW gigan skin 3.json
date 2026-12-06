@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "FW gigan skin 3",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Snow",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://15560370424",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15560370424)"
+    },
+    "MetalnessMap": "rbxassetid://15555701980",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15555701980)"
+    },
+    "NormalMap": "rbxassetid://15560370961",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://15560370961)"
+    },
+    "RoughnessMap": "",
+    "StudsPerTile": 7
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Scales",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Slate",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "",
+    "CustomPhysicalProperties": "0.01, 0.05, 0.15, 2, 1",
+    "MaterialPattern": "Enum.MaterialPattern.Organic",
+    "MetalnessMap": "rbxassetid://11687305884",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://11687305884)"
+    },
+    "NormalMap": "rbxassetid://128492212641897",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://128492212641897)"
+    },
+    "RoughnessMap": "rbxassetid://11687304848",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://11687304848)"
+    },
+    "StudsPerTile": 7
+  }
+}

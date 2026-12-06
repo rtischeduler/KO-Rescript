@@ -89,32 +89,55 @@ local function evalColorSequence(seq, t)
 	return keypoints[#keypoints].Value
 end
 
+local BEAM_PIERCE_RANGE = 1500
+
+local function findBuilding(inst)
+	if inst.Name:lower():find("leftover") then return nil end
+	local model = inst:FindFirstAncestorOfClass("Model")
+	while model do
+		if model.Name:lower():find("building") and model:FindFirstChild("BuildingBase") then return model end
+		model = model:FindFirstAncestorOfClass("Model")
+	end
+	return nil
+end
+
 local function clampTipToWalls(startPos, tip, character)
 	local direction = tip - startPos
 	local distance = direction.Magnitude
 	if distance < 1 then return tip end
 	local unit = direction.Unit
+	local range = math.max(distance, BEAM_PIERCE_RANGE)
 	local params = RaycastParams.new()
 	params.FilterType = Enum.RaycastFilterType.Exclude
-	local excluded = {character}
+	local excluded = { character }
 	local origin = startPos
-	local remaining = distance
-	for _ = 1, 12 do
+	local travelled = 0
+	local pierced = false
+	for _ = 1, 48 do
 		params.FilterDescendantsInstances = excluded
-		local result = Workspace:Raycast(origin, unit * remaining, params)
-		if not result then return tip end
+		local result = Workspace:Raycast(origin, unit * (range - travelled), params)
+		if not result then break end
 		local inst = result.Instance
-		local model = inst:FindFirstAncestorOfClass("Model")
-		local isCharacter = model ~= nil and model:FindFirstChildOfClass("Humanoid") ~= nil
-		local skip = isCharacter or result.Material == Enum.Material.Water or inst.Transparency >= 0.95 or not inst.CanCollide
-		if not skip then
-			return result.Position - unit * 0.5
+		local hitDistance = travelled + (result.Position - origin).Magnitude
+		if not pierced and hitDistance > distance + 2 then return tip end
+		local building = findBuilding(inst)
+		if building then
+			pierced = true
+			table.insert(excluded, building)
+		else
+			local model = inst:FindFirstAncestorOfClass("Model")
+			local isCharacter = model ~= nil and model:FindFirstChildOfClass("Humanoid") ~= nil
+			local skip = isCharacter or result.Material == Enum.Material.Water or inst.Transparency >= 0.95 or not inst.CanCollide
+			if not skip then
+				return result.Position - unit * 0.5
+			end
+			table.insert(excluded, inst)
 		end
-		remaining = remaining - (result.Position - origin).Magnitude
-		if remaining <= 0.1 then return tip end
+		travelled = hitDistance
 		origin = result.Position
-		table.insert(excluded, inst)
+		if range - travelled <= 0.1 then break end
 	end
+	if pierced then return startPos + unit * range end
 	return tip
 end
 

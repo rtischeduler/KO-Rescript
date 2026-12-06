@@ -1,0 +1,25 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Fur",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Grass",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://17850112571",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17850112571)"
+    },
+    "MetalnessMap": "",
+    "NormalMap": "rbxassetid://17850119615",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17850119615)"
+    },
+    "RoughnessMap": "rbxassetid://17043759086",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://17043759086)"
+    },
+    "StudsPerTile": 3
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ClassName": "MaterialVariant",
+  "Name": "Dirty Mecha Material INGAME",
+  "Properties": {
+    "BaseMaterial": "Enum.Material.Metal",
+    "ClassName": "MaterialVariant",
+    "ColorMap": "rbxassetid://14839563736",
+    "ColorMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14839563736)"
+    },
+    "MetalnessMap": "rbxassetid://14838686210",
+    "MetalnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14838686210)"
+    },
+    "NormalMap": "rbxassetid://13215729687",
+    "NormalMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://13215729687)"
+    },
+    "RoughnessMap": "rbxassetid://14839578653",
+    "RoughnessMapContent": {
+      "Type": "Content",
+      "Value": "Content(Uri=rbxassetid://14839578653)"
+    },
+    "StudsPerTile": 2.5
+  }
+}
