@@ -25,6 +25,14 @@ on:
         description: "Also apply EditedValues (attributes, properties, deletions)"
         type: boolean
         default: true
+      move_models:
+        description: "Move the models listed in tools/move_to_incomplete.txt from Workspace into Lighting/Incomplete"
+        type: boolean
+        default: true
+      force_move:
+        description: "Move models even when scripts reference them by Workspace path (default: skip and report them)"
+        type: boolean
+        default: false
       universe_id:
         description: "Roblox Universe ID"
         required: false
@@ -147,8 +155,12 @@ jobs:
           [ "${{ inputs.create_missing }}" = "true" ] && CREATE=1
           VALUES_DIR=""
           [ "${{ inputs.apply_values }}" = "true" ] && VALUES_DIR="EditedValues"
+          MOVE_LIST=""
+          [ "${{ inputs.move_models }}" = "true" ] && MOVE_LIST="tools/move_to_incomplete.txt"
+          FORCE=0
+          [ "${{ inputs.force_move }}" = "true" ] && FORCE=1
           set +e
-          lune run tools/apply_edited_scripts place.rbxl edited.rbxl report.md EditedScripts manifest.txt "$CREATE" "$VALUES_DIR"
+          lune run tools/apply_edited_scripts place.rbxl edited.rbxl report.md EditedScripts manifest.txt "$CREATE" "$VALUES_DIR" "$MOVE_LIST" "$FORCE"
           CODE=$?
           set -e
           [ -f report.md ] && cat report.md >> "$GITHUB_STEP_SUMMARY"

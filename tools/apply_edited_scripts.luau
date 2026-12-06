@@ -231,6 +231,119 @@ if valuesDir and valuesDir ~= "" and fs.isDir(valuesDir) then
 	end
 end
 
+local movePath = process.args[8]
+local forceMove = process.args[9] == "1"
+local moved, moveBlocked, moveWarn, moveMissing = {}, {}, {}, {}
+
+local function normName(s: string): string
+	return (s:lower():gsub("[%s;]+$", ""))
+end
+
+if movePath and movePath ~= "" and fs.isFile(movePath) then
+	local wanted, order = {}, {}
+	for line in fs.readFile(movePath):gmatch("[^\r\n]+") do
+		local name = (line:gsub("^%s+", ""):gsub("%s+$", ""))
+		if name ~= "" and name:sub(1, 1) ~= "#" then
+			local key = normName(name)
+			if not wanted[key] then
+				wanted[key] = { name = name, models = {} }
+				table.insert(order, key)
+			end
+		end
+	end
+
+	local workspaceSvc = place:GetService("Workspace")
+	local lighting = place:GetService("Lighting")
+	local selected = {}
+	for _, d in workspaceSvc:GetDescendants() do
+		local entry = d.ClassName == "Model" and wanted[normName(d.Name)]
+		if entry then
+			local inside = false
+			local p = d.Parent
+			while p and p ~= workspaceSvc do
+				if selected[p] then inside = true break end
+				p = p.Parent
+			end
+			if not inside then
+				selected[d] = true
+				table.insert(entry.models, d)
+			end
+		end
+	end
+
+	local anyFound = false
+	for _, key in order do
+		if #wanted[key].models > 0 then anyFound = true end
+	end
+
+	local scripts, objectValues = {}, {}
+	if anyFound then
+		for _, d in place:GetDescendants() do
+			local c = d.ClassName
+			if c == "Script" or c == "LocalScript" or c == "ModuleScript" then
+				table.insert(scripts, d)
+			elseif c == "ObjectValue" then
+				table.insert(objectValues, d)
+			end
+		end
+	end
+
+	local folder = lighting:FindFirstChild("Incomplete")
+	for _, key in order do
+		local entry = wanted[key]
+		if #entry.models == 0 then
+			local already = folder and folder:FindFirstChild(entry.name)
+			table.insert(moveMissing, entry.name .. (already and " (already in Lighting/Incomplete)" or " (not found in Workspace)"))
+			continue
+		end
+		local needle = entry.name:lower():gsub(";+$", "")
+		local conflicts = {}
+		for _, s in scripts do
+			local inModel = false
+			for _, m in entry.models do
+				if s:IsDescendantOf(m) then inModel = true break end
+			end
+			if inModel then continue end
+			local ok, src = pcall(function() return s.Source end)
+			if ok and type(src) == "string" and src:lower():find(needle, 1, true) then
+				local n = 0
+				for line in (src .. "\n"):gmatch("([^\n]*)\n") do
+					n += 1
+					local l = line:lower()
+					if l:find(needle, 1, true) and l:find("orkspace", 1, true) then
+						table.insert(conflicts, ("%s:%d  `%s`"):format(pathOf(s), n, (line:gsub("^%s+", "")):sub(1, 120)))
+					end
+				end
+			end
+		end
+		for _, ov in objectValues do
+			local ok, v = pcall(function() return ov.Value end)
+			if ok and v then
+				for _, m in entry.models do
+					if v:IsDescendantOf(m) and not ov:IsDescendantOf(m) then
+						table.insert(moveWarn, ("%s: ObjectValue %s points into it (reference is kept, target leaves Workspace)"):format(entry.name, pathOf(ov)))
+					end
+				end
+			end
+		end
+		if #conflicts > 0 and not forceMove then
+			table.insert(moveBlocked, { name = entry.name, conflicts = conflicts })
+			continue
+		end
+		if not folder then
+			folder = roblox.Instance.new("Folder")
+			folder.Name = "Incomplete"
+			folder.Parent = lighting
+			createdClasses.Folder = (createdClasses.Folder or 0) + 1
+		end
+		for _, m in entry.models do
+			local from = pathOf(m)
+			m.Parent = folder
+			table.insert(moved, from .. "  ->  " .. pathOf(m))
+		end
+	end
+end
+
 local problems = {}
 local expected = {}
 for k, v in before do expected[k] = v end
@@ -241,7 +354,7 @@ local afterClasses = countClasses(place)
 for _, d in diffCounts(expected, afterClasses) do table.insert(problems, "after edit: " .. d) end
 
 local serialized = nil
-if #changed + #created + #valueResult.changed > 0 and #problems == 0 then
+if #changed + #created + #valueResult.changed + #moved > 0 and #problems == 0 then
 	serialized = roblox.serializePlace(place)
 	local reloaded = roblox.deserializePlace(serialized)
 	local reClasses = countClasses(reloaded)
@@ -319,10 +432,23 @@ if #unchanged > 0 then
 	add("</details>")
 end
 
+if movePath and movePath ~= "" then
+	add("")
+	add("## Move to Lighting/Incomplete")
+	add((" - moved: **%d**, blocked: **%d**, not moved: **%d**"):format(#moved, #moveBlocked, #moveMissing))
+	for _, m in moved do add("- moved: " .. m) end
+	for _, m in moveMissing do add("- nothing to move: " .. m) end
+	for _, w in moveWarn do add("- warning: " .. w) end
+	for _, b in moveBlocked do
+		add("- **BLOCKED** " .. b.name .. " (scripts reference it by Workspace path; re-run with force_move to move anyway):")
+		for _, c in b.conflicts do add("  - " .. c) end
+	end
+end
+
 fs.writeFile(reportPath, table.concat(out, "\n") .. "\n")
 fs.writeFile(
 	reportPath .. ".result",
-	("changed=%d\ncreated=%d\nmissing=%d\nfailed=%d\n"):format(#changed + #valueResult.changed, #created, #missing + #valueResult.missing, #problems > 0 and 1 or 0)
+	("changed=%d\ncreated=%d\nmissing=%d\nfailed=%d\n"):format(#changed + #valueResult.changed + #moved, #created, #missing + #valueResult.missing, #problems > 0 and 1 or 0)
 )
 print(table.concat(out, "\n"))
 
