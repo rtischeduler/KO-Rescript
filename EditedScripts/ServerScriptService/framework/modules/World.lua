@@ -84,11 +84,18 @@ local function maxAxis(part)
 end
 
 local function initDayNight()
-	local DAY_LENGTH_MIN = 30
+	local DAY_LENGTH_MIN = 24
+	local NIGHT_LENGTH_MIN = 6
+	local NIGHT_START = 1140
+	local NIGHT_END = 300
+	local NIGHT_CLOUD_WEATHER = 0.12
 	local WEATHER_FADE = 10
 	local START_MINUTES = 720
-	local timeRatio = (24 * 60) / (math.max(DAY_LENGTH_MIN, 1) * 60)
-	local t0 = os.clock()
+	local nightSpan = (1440 - NIGHT_START) + NIGHT_END
+	local dayRate = (1440 - nightSpan) / (DAY_LENGTH_MIN * 60)
+	local nightRate = nightSpan / (NIGHT_LENGTH_MIN * 60)
+	local gameMinutes = START_MINUTES
+	local lastTime = os.clock()
 
 	local DAY = {
 		Brightness = 3, Ambient = Color3.new(0.58, 0.54, 0.48),
@@ -108,7 +115,7 @@ local function initDayNight()
 		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
 		Density = 0.28, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 1.3,
 		AtmDecay = Color3.new(0.35, 0.4, 0.55),
-		Cloud = Color3.new(0.12, 0.12, 0.16),
+		Cloud = Color3.new(0.045, 0.045, 0.065),
 	}
 	local RAIN = {
 		FogEndMul = 0.85, DensityAdd = 0.03, HazeAdd = 0.3,
@@ -184,7 +191,10 @@ local function initDayNight()
 		local atmosphere = Lighting:FindFirstChildOfClass("Atmosphere")
 		local clouds = workspace.Terrain:FindFirstChildOfClass("Clouds")
 
-		local minutes = forceNight and FORCED_NIGHT_MINUTES or (START_MINUTES + (os.clock() - t0) * timeRatio) % 1440
+		local isNight = gameMinutes >= NIGHT_START or gameMinutes < NIGHT_END
+		gameMinutes = (gameMinutes + (clock - lastTime) * (isNight and nightRate or dayRate)) % 1440
+		lastTime = clock
+		local minutes = forceNight and FORCED_NIGHT_MINUTES or gameMinutes
 		Lighting:SetMinutesAfterMidnight(minutes)
 		local t = forceNight and 0 or dayFactor(minutes)
 
@@ -213,7 +223,8 @@ local function initDayNight()
 		if wxTable and k > 0 then
 			fogColor = fogColor:Lerp(wxTable.FogColor, k)
 			atmColor = atmColor:Lerp(wxTable.AtmColor, k)
-			cloudColor = cloudColor:Lerp(wxTable.Cloud, k)
+			local wxShade = forceNight and 1 or lerp(NIGHT_CLOUD_WEATHER, 1, t)
+			cloudColor = cloudColor:Lerp(Color3.new():Lerp(wxTable.Cloud, wxShade), k)
 			fogEnd *= lerp(1, wxTable.FogEndMul, k)
 			density += wxTable.DensityAdd * k
 			haze += wxTable.HazeAdd * k
