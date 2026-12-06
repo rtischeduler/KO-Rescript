@@ -3,3 +3,4 @@ ServerScriptService/framework/modules/World.lua
 ReplicatedStorage/BeamSystem.lua
 ReplicatedStorage/BeamClientFX.lua
 ReplicatedStorage/HolidayConfigs.lua
+StarterPlayer/StarterPlayerScripts/FootstepFX.client.lua
