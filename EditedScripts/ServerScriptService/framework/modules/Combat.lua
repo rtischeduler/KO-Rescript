@@ -567,6 +567,9 @@ local function initPulse()
 					if hitHumanoid and hitPlayer and hitPlayer ~= player and not hitThisTick[hitPlayer] and not isFlying(hitHumanoid.Parent) then
 						hitThisTick[hitPlayer] = true
 						setCreator(hitHumanoid, player)
+						if character:GetAttribute("SpawnShield") then
+							character:SetAttribute("SpawnShieldBreak", true)
+						end
 						hitHumanoid:TakeDamage(damagePerTick)
 						if _G.ShowIndicator then _G.ShowIndicator(player, damagePerTick, 0, 0, hitHumanoid.Parent) end
 						pulseHitEvent:FireClient(hitPlayer)
@@ -871,6 +874,9 @@ local function initAttackHandler()
 	local function registerHit(attacker, attackerChar, humanoid, damage, gcells, noKnockback)
 		if humanoid.Parent and humanoid.Parent:GetAttribute("SpawnShield") then return end
 		setCreator(humanoid, attacker)
+		if attackerChar and attackerChar:GetAttribute("SpawnShield") then
+			attackerChar:SetAttribute("SpawnShieldBreak", true)
+		end
 		humanoid:TakeDamage(damage)
 		if Knockback and not noKnockback then
 			Knockback.push(humanoid.Parent, attackerChar, "attack")
@@ -1352,10 +1358,6 @@ local function initAttackHandler()
 
 			debounces[remote] = true
 
-			if char:GetAttribute("SpawnShield") then
-				char:SetAttribute("SpawnShieldBreak", true)
-			end
-
 			local args = table.pack(...)
 			local ok, err = pcall(function()
 				if attackType == "Melee" then
@@ -1474,6 +1476,10 @@ local function initDPS()
 				multiplier = multiplier * levelScale(attacker)
 			end
 			if attacker then setCreator(humanoid, attacker) end
+			local attackerCharacter = attacker and attacker.Character
+			if attackerCharacter and attackerCharacter:GetAttribute("SpawnShield") then
+				attackerCharacter:SetAttribute("SpawnShieldBreak", true)
+			end
 			humanoid.Health = humanoid.Health - (part:GetAttribute("Damage") or 0.9) * multiplier
 			if attacker then
 				humanoid:SetAttribute("LastDPSAttacker", attacker.UserId)

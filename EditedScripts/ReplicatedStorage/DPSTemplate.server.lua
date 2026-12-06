@@ -184,6 +184,9 @@ task.spawn(function()
 									end
 									creator.Value = attacker
 									humanoid:SetAttribute("LastDPSAttacker", attacker.UserId)
+									if attackerChar and attackerChar:GetAttribute("SpawnShield") then
+										attackerChar:SetAttribute("SpawnShieldBreak", true)
+									end
 									humanoid.Health = humanoid.Health - DAMAGE_AMOUNT
 									if _G.ShowIndicator then _G.ShowIndicator(attacker, DAMAGE_AMOUNT, 0, 0, char) end
 									awardGCells(attacker, char)
