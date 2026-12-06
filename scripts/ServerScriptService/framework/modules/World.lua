@@ -805,12 +805,12 @@ local function initBuilding()
 	local DAMAGE_KEYWORDS = { "hitbox", "beam", "blast", "firebomb" }
 	local MELEE_BUILDING_DAMAGE = 20
 	local MELEE_BUILDING_TICK = 0.5
-	local BEAM_INITIAL_DAMAGE = 50
-	local BEAM_BUILDING_DAMAGE = 25
+	local BEAM_INITIAL_DAMAGE = 35
+	local BEAM_BUILDING_DAMAGE = 17
 	local BEAM_BUILDING_TICK = 0.2
-	local BEAM_COLLAPSE_DELAY = 0.9
+	local BEAM_COLLAPSE_DELAY = 1.3
 	local TUNNEL_COOLDOWN = 0.35
-	local TUNNEL_MOVE = 8
+	local TUNNEL_MOVE = 6
 
 	local function isValidDamager(name)
 		name = name:lower()
@@ -892,8 +892,8 @@ local function initBuilding()
 		task.spawn(function()
 			while blast.Parent and blast:GetAttribute("BlastActive") do
 				local pos, r = blast.Position, maxAxis(blast)
-				for _, refs in liveRefs() do
-					if (pos - refs.pos).Magnitude <= r + refs.radius then
+				for building, refs in buildingRefs do
+					if not destroyed[building] and refs.base and refs.base.Parent and (pos - refs.pos).Magnitude <= r + refs.radius then
 						playHitSound(refs.base)
 						refs.HP.Value = 0
 						refs.onDestroyed()
@@ -979,9 +979,9 @@ local function initBuilding()
 		task.spawn(function()
 			while hitbox.Parent do
 				local pos, r = hitbox.Position, maxAxis(hitbox)
-				for building, refs in liveRefs() do
+				for building, refs in buildingRefs do
 					local set = touchingParts[building]
-					if set then
+					if set and not destroyed[building] and refs.base and refs.base.Parent then
 						if beamReaches(hitbox, pos, r, refs) then
 							if not set[hitbox] then
 								set[hitbox] = true
@@ -1055,6 +1055,7 @@ local function initBuilding()
 		local lastCarve = 0
 		local lastTunnel, lastTunnelAt = 0, nil
 		local doomed = false
+		local pierceHits = 0
 		local cycle = 0
 		HP.Value = 100
 		touchingParts[building] = {}
@@ -1065,6 +1066,7 @@ local function initBuilding()
 			HP.Value = 100
 			halfTriggered = false
 			doomed = false
+			pierceHits = 0
 			cycle += 1
 			lastTunnel, lastTunnelAt = 0, nil
 			for _, l in leftovers do l.Transparency, l.CanCollide = 1, false end
@@ -1083,7 +1085,7 @@ local function initBuilding()
 			if destroyed[building] then return end
 			destroyed[building] = true
 
-			for _, p in parts do p.Material, p.CanCollide = Enum.Material.CorrodedMetal, false end
+			for _, p in parts do p.CanCollide = false end
 
 			local direction = math.random() * math.pi * 2
 			local angle = math.rad(rand(10, 22))
@@ -1108,7 +1110,6 @@ local function initBuilding()
 
 		local function halfCollapse()
 			halfTriggered = true
-			for _, p in parts do p.Material = Enum.Material.CorrodedMetal end
 			local fraction = rand(0.25, 0.75)
 			local angle = math.rad(rand(3, 8))
 			local direction = math.random() * math.pi * 2
@@ -1141,7 +1142,8 @@ local function initBuilding()
 			local pierced = isBeam and exitPos ~= nil
 			if pierced then
 				tunnel(hitPos, exitPos)
-				doom()
+				pierceHits += 1
+				if pierceHits >= 6 or HP.Value <= 30 then doom() end
 				if HP.Value <= 1 then return false end
 				HP.Value = math.max(HP.Value - amount, 1)
 			else

@@ -16,9 +16,9 @@ local DARK = Color3.new(0, 0, 0)
 
 local CARVE_DISTANCE = 260
 local SMOKE_DISTANCE = 450
-local MAX_CARVES = 14
-local MAX_CHUNKS = 80
-local CHUNK_LIFE = 4
+local MAX_CARVES = 8
+local MAX_CHUNKS = 48
+local CHUNK_LIFE = 3
 local CHUNK_SETTLE = 2
 local MIN_CHUNK_SIZE = 1.5
 local SOUND_GAP = 0.35
@@ -26,9 +26,9 @@ local SHOCKWAVE_GAP = 1.2
 local CHUNK_FADE = 1.5
 local TUNNEL_DISTANCE = 900
 local FRACTURE_DISTANCE = 900
-local MAX_TUNNELS = 2
+local MAX_TUNNELS = 4
 local MAX_FRACTURES = 3
-local MAX_SMOKE = 10
+local MAX_SMOKE = 6
 local CARVE_COOLDOWN = 0.35
 local LEFTOVER_SPREAD = 0.85
 local LEFTOVER_HEIGHT = 0.14
@@ -51,12 +51,14 @@ local PIECE_OPTIONS = {
 local SHAKE = 0.3
 local STUB_SINK = 0.9
 local STUB_TILT = 0.35
-local SCAR_HOLES = 2
+local SCAR_HOLES = 1
 local SCAR_STEP = 0.35
-local HOLE_SMOKE_PER_BUILDING = 14
-local MAX_HOLE_SMOKE = 60
+local HOLE_SMOKE_PER_BUILDING = 5
+local MAX_HOLE_SMOKE = 20
 local GLOBAL_WIND = Vector3.new(9, 0, 4)
 local carving, smokeCount, fracturing, holeSmokeCount = 0, 0, 0, 0
+local heavy = 0
+local MAX_HEAVY = 3
 pcall(function()
 	if Workspace.GlobalWind.Magnitude < 0.1 then Workspace.GlobalWind = GLOBAL_WIND end
 end)
@@ -79,7 +81,7 @@ local EXPLOSION_SIZE_VARIANCE = 0.25 -- each explosion is randomly +/- this frac
 local EXPLOSION_LIFETIME = 1.1
 local EXPLOSION_SPEED = 1
 local EXPLOSION_DISTANCE = 700
-local MAX_EXPLOSIONS = 64
+local MAX_EXPLOSIONS = 40
 local BEAM_BOOM_INTERVAL = 0.04
 local explosionCount = 0
 local carveDisabled = false
@@ -88,13 +90,13 @@ local replaced = setmetatable({}, { __mode = "k" })
 local SFX_COLLAPSE = "rbxassetid://127181227297856"
 local SFX_BUILDING_HITS = { "rbxassetid://138817960173178", "rbxassetid://104781713803672", "rbxassetid://9116546325" }
 local SFX_BEAM_DESTROY = "rbxassetid://107951013957044"
-local SFX_BEAM_DESTROY_VOLUME = 1
+local SFX_BEAM_DESTROY_VOLUME = 10
 local PITCH_VARIANCE_COLLAPSE = 0.08 -- collapse sound plays at 1 +/- this
 local PITCH_VARIANCE_BEAM_DESTROY = 0.12
 local SFX_FLICKER = "rbxassetid://5948753051"
-local SFX_COLLAPSE_VOLUME = 1
-local SFX_HIT_VOLUME = 0.8
-local SFX_FLICKER_VOLUME = 0.2
+local SFX_COLLAPSE_VOLUME = 10
+local SFX_HIT_VOLUME = 10
+local SFX_FLICKER_VOLUME = 10
 
 local remote = ReplicatedStorage:WaitForChild("BuildingFX")
 
@@ -136,6 +138,7 @@ local function playHitSound(base)
 	local template = remote:FindFirstChild("HitSound")
 	if template and template:IsA("Sound") then
 		local s = template:Clone()
+		s.Volume = 10
 		s.Parent = base
 		s:Play()
 		Debris:AddItem(s, 5)
@@ -244,6 +247,9 @@ local function getState(building)
 		epoch = 0,
 		holeSmoke = {},
 		scarred = false,
+		collapsing = false,
+		caveAmt = 0,
+		caveDrop = 0,
 	}
 	states[building] = s
 	return s
@@ -289,7 +295,16 @@ local function apply(s, sx, sy, sz, rx, rz)
 	local offset = CFrame.new(sx, sy - pose.sink, sz) * CFrame.new(s.pivot) * rot * CFrame.new(-s.pivot)
 	s.offset = offset
 	local cframes, origCFs = s.cframes, s.origCFs
-	for i = 1, #s.parts do cframes[i] = offset * origCFs[i] end
+	local caveY, caveAmt = s.caveY, s.caveAmt
+	if caveY and caveAmt > 0 then
+		local drop = CFrame.new(0, -caveAmt * s.caveDrop, 0)
+		for i = 1, #s.parts do
+			local o = origCFs[i]
+			cframes[i] = o.Position.Y > caveY and drop * offset * o or offset * o
+		end
+	else
+		for i = 1, #s.parts do cframes[i] = offset * origCFs[i] end
+	end
 	pcall(Workspace.BulkMoveTo, Workspace, s.parts, cframes, Enum.BulkMoveMode.FireCFrameChanged)
 end
 
@@ -316,6 +331,13 @@ local function step(s, now)
 			amp += jolt.amp * (1 - jp) ^ 2
 		end
 	end
+	local cave = s.caveAnim
+	if cave then
+		local cp = math.clamp((now - cave.t0) / cave.dur, 0, 1)
+		s.caveAmt = cp ^ 1.6
+		amp += 1.2 * math.sin(math.pi * cp)
+		if cp >= 1 then s.caveAnim = nil end
+	end
 	local sx, sy, sz, rx, rz = 0, 0, 0, 0, 0
 	if amp > 0.001 then
 		local t = now * 24
@@ -327,8 +349,15 @@ local function step(s, now)
 		rx = math.noise(t, seed, 30.5) * 0.012 * amp * SHAKE
 		rz = math.noise(t, seed, 40.5) * 0.012 * amp * SHAKE
 	end
-	apply(s, sx, sy, sz, rx, rz)
-	return s.anim ~= nil or s.jolt ~= nil
+	local running = s.anim ~= nil or s.jolt ~= nil or s.caveAnim ~= nil
+	local cam = Workspace.CurrentCamera
+	local dist = cam and (cam.CFrame.Position - s.basePos).Magnitude or 0
+	local interval = dist > 600 and 1 / 12 or dist > 300 and 1 / 30 or 0
+	if not running or now - (s.lastApply or 0) >= interval then
+		s.lastApply = now
+		apply(s, sx, sy, sz, rx, rz)
+	end
+	return running
 end
 
 local function onHeartbeat()
@@ -380,6 +409,9 @@ end
 
 local function dust(s, count, sources)
 	if not nearCamera(s.pivot) then return end
+	local clock = os.clock()
+	if count < 30 and s.lastDust and clock - s.lastDust < 0.35 then return end
+	s.lastDust = clock
 	for _ = 1, sources do
 		local att = Instance.new("Attachment")
 		att.Parent = Workspace.Terrain
@@ -402,8 +434,8 @@ local function dust(s, count, sources)
 			NumberSequenceKeypoint.new(1, s.dustScale * 1.6),
 		})
 		e.Transparency = NumberSequence.new({
-			NumberSequenceKeypoint.new(0, 0.5),
-			NumberSequenceKeypoint.new(0.6, 0.75),
+			NumberSequenceKeypoint.new(0, 0.68),
+			NumberSequenceKeypoint.new(0.6, 0.85),
 			NumberSequenceKeypoint.new(1, 1),
 		})
 		e.Parent = att
@@ -431,8 +463,8 @@ local function newSpreadEmitter(scale)
 		NumberSequenceKeypoint.new(1, scale * 2.2),
 	})
 	e.Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, 0.55),
-		NumberSequenceKeypoint.new(0.5, 0.72),
+		NumberSequenceKeypoint.new(0, 0.7),
+		NumberSequenceKeypoint.new(0.5, 0.86),
 		NumberSequenceKeypoint.new(1, 1),
 	})
 	return e
@@ -458,8 +490,8 @@ local function newBillowEmitter(scale)
 		NumberSequenceKeypoint.new(1, scale * 2.8),
 	})
 	e.Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, 0.6),
-		NumberSequenceKeypoint.new(0.55, 0.78),
+		NumberSequenceKeypoint.new(0, 0.72),
+		NumberSequenceKeypoint.new(0.55, 0.88),
 		NumberSequenceKeypoint.new(1, 1),
 	})
 	return e
@@ -501,7 +533,7 @@ local function collapseDust(s, duration, intensity)
 			end
 			local grow = p ^ 1.4
 			for _, r in ring do
-				r.emitter.Rate = (6 + 34 * grow) * intensity
+				r.emitter.Rate = (3 + 15 * grow) * intensity
 				r.emitter.Speed = NumberRange.new(5 + 14 * grow, 10 + 26 * grow)
 			end
 			local roof = math.max(s.topY - s.pose.sink, s.pivot.Y + 2)
@@ -510,8 +542,8 @@ local function collapseDust(s, duration, intensity)
 				roof,
 				center.Z + rand(-s.footD / 2, s.footD / 2) * 0.7
 			)
-			billow:Emit(math.floor((3 + 2 * grow) * intensity + 0.5))
-			task.wait(0.07)
+			billow:Emit(math.floor((2.1 + 1.4 * grow) * intensity + 0.5))
+			task.wait(0.1)
 		end
 		for _, r in ring do
 			r.emitter.Rate = 0
@@ -536,7 +568,7 @@ local function smokePuff(pos, scale, duration, rate, cap)
 	local e = Instance.new("ParticleEmitter")
 	e.WindAffectsDrag = true
 	e.Texture = DUST_TEXTURE
-	e.Rate = rate
+	e.Rate = rate * 0.4
 	e.Lifetime = NumberRange.new(2, 3.5)
 	e.Speed = NumberRange.new(3, 9)
 	e.SpreadAngle = Vector2.new(35, 35)
@@ -552,8 +584,8 @@ local function smokePuff(pos, scale, duration, rate, cap)
 		NumberSequenceKeypoint.new(1, scale * 2.4),
 	})
 	e.Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, 0.55),
-		NumberSequenceKeypoint.new(0.6, 0.78),
+		NumberSequenceKeypoint.new(0, 0.7),
+		NumberSequenceKeypoint.new(0.6, 0.88),
 		NumberSequenceKeypoint.new(1, 1),
 	})
 	e.Parent = att
@@ -581,8 +613,8 @@ local function holeSmoke(s, pos, scale)
 	local e = Instance.new("ParticleEmitter")
 	e.WindAffectsDrag = true
 	e.Texture = DUST_TEXTURE
-	e.Rate = 16
-	e.Lifetime = NumberRange.new(4, 7)
+	e.Rate = 4
+	e.Lifetime = NumberRange.new(3, 5)
 	e.Speed = NumberRange.new(4, 9)
 	e.SpreadAngle = Vector2.new(18, 18)
 	e.EmissionDirection = Enum.NormalId.Top
@@ -593,38 +625,21 @@ local function holeSmoke(s, pos, scale)
 	e.LightEmission = 0
 	e.Color = ColorSequence.new(Color3.fromRGB(70, 68, 66), Color3.fromRGB(38, 38, 38))
 	e.Size = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, scale * 0.6),
-		NumberSequenceKeypoint.new(1, scale * 4.2),
+		NumberSequenceKeypoint.new(0, scale * 0.5),
+		NumberSequenceKeypoint.new(1, scale * 2.4),
 	})
 	e.Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, 0.45),
-		NumberSequenceKeypoint.new(0.6, 0.75),
+		NumberSequenceKeypoint.new(0, 0.7),
+		NumberSequenceKeypoint.new(0.6, 0.86),
 		NumberSequenceKeypoint.new(1, 1),
 	})
 	e.Parent = att
 	table.insert(s.holeSmoke, att)
 end
 
--- One explosion sprite at pos. scale 1 = the reference's full 30 stud size.
-local function explosionFX(pos, scale)
-	if explosionCount >= MAX_EXPLOSIONS then return end
-	local cam = Workspace.CurrentCamera
-	if not cam or (cam.CFrame.Position - pos).Magnitude > EXPLOSION_DISTANCE then return end
-	explosionCount += 1
-	if os.clock() - lastShockwave >= SHOCKWAVE_GAP then
-		lastShockwave = os.clock()
-		local shockwave = Instance.new("Explosion")
-		shockwave.BlastPressure = 0
-		shockwave.BlastRadius = math.clamp(EXPLOSION_SIZE * scale * 0.5, 4, 60)
-		shockwave.DestroyJointRadiusPercent = 0
-		shockwave.ExplosionType = Enum.ExplosionType.NoCraters
-		shockwave.Position = pos
-		shockwave.Parent = Workspace
-		Debris:AddItem(shockwave, 2)
-	end
-	local att = Instance.new("Attachment")
-	att.Parent = Workspace.Terrain
-	att.WorldPosition = pos
+local explosionTemplate = nil
+local function getExplosionTemplate()
+	if explosionTemplate then return explosionTemplate end
 	local e = Instance.new("ParticleEmitter")
 	e.WindAffectsDrag = true
 	e.Texture = EXPLOSION_TEXTURE
@@ -659,8 +674,33 @@ local function explosionFX(pos, scale)
 	e.FlipbookStartRandom = false
 	e.FlipbookBlendFrames = true
 	e.Color = ColorSequence.new(Color3.new(1, 1, 1))
-	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale * rand(1 - EXPLOSION_SIZE_VARIANCE, 1 + EXPLOSION_SIZE_VARIANCE))
 	e.Transparency = NumberSequence.new(0)
+	explosionTemplate = e
+	return e
+end
+
+-- One explosion sprite at pos. scale 1 = the reference's full 30 stud size.
+local function explosionFX(pos, scale)
+	if explosionCount >= MAX_EXPLOSIONS then return end
+	local cam = Workspace.CurrentCamera
+	if not cam or (cam.CFrame.Position - pos).Magnitude > EXPLOSION_DISTANCE then return end
+	explosionCount += 1
+	if os.clock() - lastShockwave >= SHOCKWAVE_GAP then
+		lastShockwave = os.clock()
+		local shockwave = Instance.new("Explosion")
+		shockwave.BlastPressure = 0
+		shockwave.BlastRadius = math.clamp(EXPLOSION_SIZE * scale * 0.5, 4, 60)
+		shockwave.DestroyJointRadiusPercent = 0
+		shockwave.ExplosionType = Enum.ExplosionType.NoCraters
+		shockwave.Position = pos
+		shockwave.Parent = Workspace
+		Debris:AddItem(shockwave, 2)
+	end
+	local att = Instance.new("Attachment")
+	att.Parent = Workspace.Terrain
+	att.WorldPosition = pos
+	local e = getExplosionTemplate():Clone()
+	e.Size = NumberSequence.new(EXPLOSION_SIZE * scale * rand(1 - EXPLOSION_SIZE_VARIANCE, 1 + EXPLOSION_SIZE_VARIANCE))
 	e.Parent = att
 	e:Emit(1)
 	task.delay(EXPLOSION_LIFETIME + 0.25, function()
@@ -681,6 +721,10 @@ local function explosionScale(s)
 	return math.clamp(s.dustScale / 8, 0.35, 1.75)
 end
 
+local function canExplode(s)
+	return s.collapsing or s.building:GetAttribute("FXState") ~= "Destroyed"
+end
+
 -- bursts spread across a collapse; token check stops them if the building respawns
 local function collapseExplosions(s, duration, count, epoch, strength)
 	if not nearCamera(s.pivot) then return end
@@ -689,7 +733,7 @@ local function collapseExplosions(s, duration, count, epoch, strength)
 		for i = 1, count do
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			local p = (i - 1) / math.max(count - 1, 1)
-			explosionFX(buildingPoint(s, rand(0.05, 1 - p * 0.7)), explosionScale(s) * rand(0.55, 1) * strength * (0.7 + 0.5 * p))
+			explosionFX(buildingPoint(s, rand(0.05, 0.95)), explosionScale(s) * rand(0.45, 0.9) * strength * (0.7 + 0.4 * p))
 			local wait = t0 + duration * i / count - os.clock()
 			if wait > 0 then task.wait(wait) end
 		end
@@ -925,7 +969,7 @@ end
 local function cutBuilding(s, specs, epoch)
 	local jobs = { s.base }
 	for _, w in s.windows do
-		if #jobs > 5 then break end
+		if #jobs > 3 then break end
 		local src = s.cur[w]
 		if src ~= false and nearSpecs(src or w, specs, s.offset) then table.insert(jobs, w) end
 	end
@@ -995,7 +1039,9 @@ end
 
 local function throwPieces(s, pieces, jobs, speed)
 	local ignore = {}
-	for _, orig in jobs do table.insert(ignore, orig) end
+	for i, orig in jobs do
+		if i <= 2 then table.insert(ignore, orig) end
+	end
 	for _, p in pieces do
 		local out = s.offset:VectorToWorldSpace(p.spec.out)
 		local velocity = out * rand(10, 22) * speed + Vector3.new(rand(-4, 4), rand(2, 10), rand(-4, 4))
@@ -1008,7 +1054,7 @@ local function throwPieces(s, pieces, jobs, speed)
 end
 
 local function carve(s, hitPos, mode, frac)
-	if carveDisabled then return end
+	if carveDisabled or heavy >= MAX_HEAVY then return end
 	local final = mode == "final" or mode == "scar" or mode == "rip" or mode == "crumble"
 	local beam = mode == "beam"
 	if not final then
@@ -1031,11 +1077,13 @@ local function carve(s, hitPos, mode, frac)
 				task.wait(0.05)
 				waited += 1
 			end
-			if s.epoch ~= epoch then return end
+			if s.epoch ~= epoch or heavy >= MAX_HEAVY + 2 then return end
 			s.carving = true
 			carving += 1
 		end
+		heavy += 1
 		local ok, pieces, applied, jobs = pcall(cutBuilding, s, specs, epoch)
+		heavy -= 1
 		carving -= 1
 		s.carving = false
 		if not ok then
@@ -1053,7 +1101,7 @@ local function carve(s, hitPos, mode, frac)
 			if mode == "scar" or mode == "rip" then
 				local at = (s.offset * sp.cf).Position
 				holeSmoke(s, at + sp.out * 1.5, s.dustScale * 0.9)
-				explosionFX(at, explosionScale(s) * (mode == "rip" and 0.8 or 0.6))
+				if canExplode(s) then explosionFX(at, explosionScale(s) * (mode == "rip" and 0.8 or 0.6)) end
 			elseif mode == "hit" or mode == "beam" then
 				holeSmoke(s, (s.offset * sp.cf).Position + sp.out * 1.5, s.dustScale * 0.7)
 				if smokeOk then
@@ -1082,7 +1130,7 @@ local function tunnelSpecs(s, entry, exit)
 	local up = math.abs(u.Y) > 0.98 and Vector3.xAxis or Vector3.yAxis
 	local side = u:Cross(up).Unit
 	local cross = math.min(extentAlong(s, side), extentAlong(s, side:Cross(u).Unit))
-	local r = math.clamp(cross * 0.22, 1.2, 12)
+	local r = math.clamp(cross * 0.27, 1.4, 14)
 	a -= u * r
 	b += u * r
 	local length = (b - a).Magnitude
@@ -1116,7 +1164,7 @@ local function tunnelSpecs(s, entry, exit)
 end
 
 local function tunnel(s, entry, exit)
-	if carveDisabled or s.tunnels >= MAX_TUNNELS then return end
+	if carveDisabled or heavy >= MAX_HEAVY or s.tunnels >= MAX_TUNNELS then return end
 	local cam = Workspace.CurrentCamera
 	if not cam or (cam.CFrame.Position - s.basePos).Magnitude > TUNNEL_DISTANCE then return end
 	local epoch = s.epoch
@@ -1130,7 +1178,9 @@ local function tunnel(s, entry, exit)
 		if not specs then return end
 		s.carving = true
 		carving += 1
+		heavy += 1
 		local ok, pieces, applied, jobs = pcall(cutBuilding, s, specs, epoch)
+		heavy -= 1
 		carving -= 1
 		s.carving = false
 		if not ok then
@@ -1283,12 +1333,6 @@ local function releaseFracture(s, cells, direction)
 	end
 end
 
-local function corrodeCarved(s)
-	for _, c in s.cur do
-		if c then c.Material = Enum.Material.CorrodedMetal end
-	end
-end
-
 local function restoreCarves(s)
 	for orig, cur in s.cur do
 		if cur then cur:Destroy() end
@@ -1337,7 +1381,7 @@ end
 
 local function crumbleBuilding(s, epoch, duration)
 	task.spawn(function()
-		local steps = 6
+		local steps = 3
 		for _ = 1, steps do
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			carve(s, nil, "crumble", 0)
@@ -1374,15 +1418,20 @@ end
 handlers.Tunnel = function(building, entry, exit)
 	local s = getState(building)
 	if not s or typeof(entry) ~= "Vector3" or typeof(exit) ~= "Vector3" then return end
-	explosionFX(entry, explosionScale(s) * 0.7)
-	explosionFX(exit, explosionScale(s) * 0.9)
+	local span = s.topY - s.pivot.Y
+	local mid = math.clamp((entry.Y + exit.Y) / 2, s.pivot.Y + span * 0.3, s.topY - span * 0.15)
+	s.caveY = s.caveY and math.min(s.caveY, mid) or mid
+	if canExplode(s) then
+		explosionFX(entry, explosionScale(s) * 0.7)
+		explosionFX(exit, explosionScale(s) * 0.9)
+	end
 	addJolt(s, 1.6, 0.5)
 	if s.base:IsA("PartOperation") then tunnel(s, entry, exit) end
 end
 
 handlers.Carve = function(building, hitPos, isBeam, hp, pierced)
 	local s = getState(building)
-	if s and isBeam == true and os.clock() - s.lastBoom >= BEAM_BOOM_INTERVAL then
+	if s and isBeam == true and canExplode(s) and os.clock() - s.lastBoom >= BEAM_BOOM_INTERVAL then
 		s.lastBoom = os.clock()
 		local frac = math.clamp(1 - (hp or 100) / 100, 0, 1)
 		local scale = explosionScale(s) * (0.4 + 0.5 * frac)
@@ -1400,7 +1449,6 @@ end
 handlers.Half = function(building, fraction, angle, direction)
 	local s = getState(building)
 	if not s then return end
-	corrodeCarved(s)
 	addJolt(s, 0.8, 0.4)
 	dust(s, 25, 2)
 	ripBuilding(s, 3)
@@ -1411,11 +1459,12 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 	if not s then return end
 	s.epoch += 1
 	local epoch = s.epoch
-	corrodeCarved(s)
+	s.collapsing = true
 	setLeftovers(s, "original")
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if useBaseSound and sound and soundReady("base") then
+		sound.Volume = 10
 		sound.PlaybackSpeed = pitchVar(PITCH_VARIANCE_COLLAPSE)
 		sound:Play()
 	elseif nearCamera(s.pivot) then
@@ -1436,15 +1485,20 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 		ripBuilding(s, 2)
 		startAnim(s, s.base.Size.Y * STUB_SINK, angle * STUB_TILT * math.cos(direction), angle * STUB_TILT * math.sin(direction), COLLAPSE_TIME, 1.2, easeCollapse, easeTilt)
 		collapseDust(s, COLLAPSE_TIME, 1)
-		collapseExplosions(s, COLLAPSE_TIME, 14, epoch, 1)
+		if byBeam then
+			s.caveY = s.caveY or (s.pivot.Y + (s.topY - s.pivot.Y) * 0.55)
+			s.caveDrop = (s.topY - s.caveY) * 0.85
+			s.caveAmt = 0
+			s.caveAnim = { t0 = os.clock(), dur = COLLAPSE_TIME * 0.7 }
+			activate(s)
+		end
+		collapseExplosions(s, COLLAPSE_TIME, 22, epoch, 1.15)
 		crumbleBuilding(s, epoch, COLLAPSE_TIME)
 		task.delay(COLLAPSE_TIME + 0.3, function()
 			if s.epoch ~= epoch or not s.base.Parent then return end
+			s.collapsing = false
 			dust(s, 80, 5)
 			addJolt(s, 1.5, 0.6)
-			for _ = 1, 3 do
-				explosionFX(buildingPoint(s, rand(0.9, 1)), explosionScale(s) * rand(0.8, 1.1))
-			end
 			scarBuilding(s, epoch)
 		end)
 	end)
@@ -1458,6 +1512,8 @@ handlers.Respawn = function(building)
 	clearChunks(s)
 	clearHoleSmoke(s)
 	s.scarred = false
+	s.collapsing = false
+	s.caveY, s.caveAmt, s.caveDrop, s.caveAnim = nil, 0, 0, nil
 	restoreCarves(s)
 	setLeftovers(s, "original")
 	setPose(s, 0, 0, 0)

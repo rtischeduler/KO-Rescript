@@ -32,8 +32,20 @@ local function balance(player)
 	return math.max(math.floor(tonumber(player:GetAttribute(ATTRIBUTE)) or 0), 0)
 end
 
-local function getStat(player)
+local function isVisible()
+	local month = os.date("!*t").month
+	return month == 10 or month == 11 or CandyConfig.isSeason()
+end
+
+local function refreshStat(player)
 	local leaderstats = player:FindFirstChild("leaderstats")
+	if not isVisible() then
+		local existing = leaderstats and leaderstats:FindFirstChild(STAT_NAME)
+		if existing then
+			existing:Destroy()
+		end
+		return nil
+	end
 	if not leaderstats then
 		leaderstats = Instance.new("Folder")
 		leaderstats.Name = "leaderstats"
@@ -43,16 +55,16 @@ local function getStat(player)
 	if not stat then
 		stat = Instance.new("IntValue")
 		stat.Name = STAT_NAME
-		stat.Value = balance(player)
 		stat.Parent = leaderstats
 	end
+	stat.Value = balance(player)
 	return stat
 end
 
 local function setBalance(player, value)
 	value = math.max(math.floor(value), 0)
 	player:SetAttribute(ATTRIBUTE, value)
-	getStat(player).Value = value
+	refreshStat(player)
 end
 
 local function fetch(player)
@@ -124,7 +136,7 @@ local function load(player)
 end
 
 local function track(player)
-	getStat(player)
+	refreshStat(player)
 	task.spawn(load, player)
 end
 
@@ -240,6 +252,15 @@ local function autosaveAll()
 end
 
 function CandyService:Start()
+	task.spawn(function()
+		while true do
+			task.wait(60)
+			for _, player in Players:GetPlayers() do
+				refreshStat(player)
+			end
+		end
+	end)
+
 	task.spawn(function()
 		while true do
 			task.wait(AUTOSAVE_INTERVAL)
