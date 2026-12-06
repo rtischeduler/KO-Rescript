@@ -42,7 +42,7 @@ local function startShield(character)
 	local highlight = Instance.new("Highlight")
 	highlight.Name = "SpawnShieldHighlight"
 	highlight.Adornee = character
-	highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+	highlight.DepthMode = Enum.HighlightDepthMode.Occluded
 	highlight.FillColor = WHITE
 	highlight.OutlineColor = WHITE
 	highlight.FillTransparency = BASE_FILL_TRANSPARENCY
