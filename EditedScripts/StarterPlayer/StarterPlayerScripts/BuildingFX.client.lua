@@ -7,7 +7,6 @@ local GeometryService = game:GetService("GeometryService")
 
 local RUMBLE_TIME = 0.4
 local COLLAPSE_TIME = 2.6
-local DEBRIS_CHUNKS = 9
 local DUST_EMITTERS = 6
 local DUST_TEXTURE = "rbxasset://textures/particles/smoke_main.dds"
 local DUST_COLOR = ColorSequence.new(Color3.fromRGB(168, 158, 144), Color3.fromRGB(112, 110, 106))
@@ -18,11 +17,15 @@ local DARK = Color3.new(0, 0, 0)
 local CARVE_DISTANCE = 260
 local SMOKE_DISTANCE = 450
 local MAX_CARVES = 14
-local MAX_DEBRIS = 40
+local MAX_CHUNKS = 130
+local CHUNK_LIFE = 7
+local CHUNK_FADE = 1.5
+local TUNNEL_DISTANCE = 900
+local FRACTURE_DISTANCE = 900
+local MAX_TUNNELS = 6
+local MAX_FRACTURES = 3
 local MAX_SMOKE = 10
 local CARVE_COOLDOWN = 0.35
-local DEBRIS_LIFE = 2
-local DEBRIS_SHRINK_AT = 0.45
 local LEFTOVER_SPREAD = 1.35
 local LEFTOVER_HEIGHT = 0.22
 local LEFTOVER_MIN_H = 1.2
@@ -35,7 +38,13 @@ local CARVE_OPTIONS = {
 	FluidFidelity = Enum.FluidFidelity.Automatic,
 	SplitApart = false,
 }
-local carving, debrisCount, smokeCount = 0, 0, 0
+local PIECE_OPTIONS = {
+	CollisionFidelity = Enum.CollisionFidelity.Hull,
+	RenderFidelity = Enum.RenderFidelity.Automatic,
+	FluidFidelity = Enum.FluidFidelity.Automatic,
+	SplitApart = true,
+}
+local carving, chunkCount, smokeCount, fracturing = 0, 0, 0, 0
 
 -- Explosion sprite, values copied from the reference pull (ref/particles/Workspace.json ->
 -- Workspace/Part/ParticleEmitter). EXPLOSION_SIZE is that emitter's Size, scaled per building.
@@ -173,6 +182,8 @@ local function getState(building)
 		hid = {},
 		offset = CFrame.new(),
 		carves = 0,
+		tunnels = 0,
+		decals = {},
 		lastCarve = 0,
 		lastBoom = 0,
 		carving = false,
@@ -473,32 +484,6 @@ local function collapseDust(s, duration, intensity)
 	end)
 end
 
-local function throwChunks(s, count)
-	if not nearCamera(s.pivot) then return end
-	for _ = 1, count do
-		local chunk = Instance.new("Part")
-		chunk.Name = "CollapseChunk"
-		chunk.Size = Vector3.new(rand(0.8, 2.8), rand(0.8, 2.8), rand(0.8, 2.8))
-		local startSize = chunk.Size
-		chunk.Material = Enum.Material.CorrodedMetal
-		chunk.Color = s.base.Color
-		chunk.CanTouch = false
-		chunk.CanQuery = false
-		pcall(function() chunk.CollisionGroup = DEBRIS_GROUP end)
-		chunk.CFrame = CFrame.new(s.pivot + Vector3.new(rand(-s.footW / 2, s.footW / 2), rand(2, 15), rand(-s.footD / 2, s.footD / 2)))
-			* CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6))
-		chunk.Parent = Workspace
-		chunk.AssemblyLinearVelocity = Vector3.new(rand(-1, 1), rand(0.4, 1.2), rand(-1, 1)).Unit * rand(18, 45)
-		chunk.AssemblyAngularVelocity = Vector3.new(rand(-8, 8), rand(-8, 8), rand(-8, 8))
-		task.delay(DEBRIS_SHRINK_AT, function()
-			if chunk.Parent then
-				TweenService:Create(chunk, TweenInfo.new(DEBRIS_LIFE - DEBRIS_SHRINK_AT - 0.05, Enum.EasingStyle.Quad, Enum.EasingDirection.In), { Size = startSize * 0.05 }):Play()
-			end
-		end)
-		Debris:AddItem(chunk, DEBRIS_LIFE)
-	end
-end
-
 local function smokePuff(pos, scale, duration, rate, cap)
 	if smokeCount >= (cap or MAX_SMOKE) then return end
 	smokeCount += 1
@@ -614,32 +599,6 @@ local function collapseExplosions(s, duration, count, epoch, strength)
 	end)
 end
 
-local function spawnDebris(s, cf, size, out, cap, speed)
-	if debrisCount >= (cap or MAX_DEBRIS) then return end
-	debrisCount += 1
-	local chunk = Instance.new("Part")
-	chunk.Name = "CollapseChunk"
-	chunk.Size = size
-	chunk.Material = s.mat
-	chunk.Color = s.color
-	chunk.CanTouch = false
-	chunk.CanQuery = false
-	pcall(function() chunk.CollisionGroup = DEBRIS_GROUP end)
-	chunk.CFrame = cf
-	chunk.Parent = Workspace
-	chunk.AssemblyLinearVelocity = (out * rand(6, 16) * (speed or 1)) + Vector3.new(rand(-3, 3), rand(2, 8), rand(-3, 3))
-	chunk.AssemblyAngularVelocity = Vector3.new(rand(-6, 6), rand(-6, 6), rand(-6, 6))
-	task.delay(DEBRIS_SHRINK_AT, function()
-		if chunk.Parent then
-			TweenService:Create(chunk, TweenInfo.new(DEBRIS_LIFE - DEBRIS_SHRINK_AT - 0.05, Enum.EasingStyle.Quad, Enum.EasingDirection.In), { Size = size * 0.05 }):Play()
-		end
-	end)
-	task.delay(DEBRIS_LIFE, function()
-		debrisCount -= 1
-		chunk:Destroy()
-	end)
-end
-
 local function surfacePoint(h, lp)
 	lp = Vector3.new(math.clamp(lp.X, -h.X, h.X), math.clamp(lp.Y, -h.Y, h.Y), math.clamp(lp.Z, -h.Z, h.Z))
 	if h.X - math.abs(lp.X) < h.Z - math.abs(lp.Z) then
@@ -696,15 +655,17 @@ local function nearSpecs(part, specs, offset)
 	return false
 end
 
-local function swapIn(s, orig, new, prev)
+local function swapIn(s, orig, new)
 	local idx = s.slot[orig]
-	if not prev then
+	local prev = s.cur[orig]
+	if not s.hid[orig] then
 		s.hid[orig] = orig.Transparency
 		orig.Transparency = 1
 	end
 	if new then
+		s.origCFs[idx] = new.CFrame
+		new.CFrame = s.offset * new.CFrame
 		new.Parent = s.building
-		s.origCFs[idx] = s.offset:Inverse() * new.CFrame
 		s.parts[idx] = new
 	else
 		s.parts[idx] = orig
@@ -714,19 +675,164 @@ local function swapIn(s, orig, new, prev)
 	if prev then prev:Destroy() end
 end
 
-local function subtractOne(s, orig, cutters)
+local function style(part, look)
+	part.Material, part.Color, part.Transparency = look.material, look.color, look.transparency
+	if part:IsA("PartOperation") then part.UsePartColor = look.usePartColor end
+end
+
+local function restProxy(s, orig)
 	local cur = s.cur[orig]
-	if cur == false then return end
+	if cur == false then return nil end
 	local src = cur or orig
-	local res = GeometryService:SubtractAsync(src, cutters, CARVE_OPTIONS)
-	local new = res and res[1]
-	if new then
-		new.Name = src.Name
-		new.Material, new.Color, new.Transparency = src.Material, src.Color, cur and cur.Transparency or orig.Transparency
-		new.Anchored, new.CanCollide, new.CanQuery, new.CanTouch = true, false, false, false
-		for i = 2, #res do res[i]:Destroy() end
+	local proxy = src:Clone()
+	if not proxy then return nil end
+	proxy:ClearAllChildren()
+	proxy.CFrame = s.origCFs[s.slot[orig]]
+	local look = {
+		material = src.Material,
+		color = src.Color,
+		transparency = cur and cur.Transparency or s.hid[orig] or orig.Transparency,
+		usePartColor = src:IsA("PartOperation") and src.UsePartColor,
+	}
+	return proxy, look, src.Name
+end
+
+local function runAll(jobs)
+	local pending = #jobs
+	for _, job in jobs do
+		task.spawn(function()
+			local ok, err = pcall(job)
+			if not ok then warn("[BuildingFX] geometry failed: " .. tostring(err)) end
+			pending -= 1
+		end)
 	end
-	return new, cur, src
+	while pending > 0 do task.wait() end
+end
+
+local function removedPieces(proxy, cutters, specs, i)
+	local pieces = GeometryService:IntersectAsync(proxy, { cutters[i] }, PIECE_OPTIONS)
+	if i == 1 or specs[i].disjoint then return pieces end
+	local earlier = table.move(cutters, 1, i - 1, 1, {})
+	local result = {}
+	for _, piece in pieces do
+		for _, trimmed in GeometryService:SubtractAsync(piece, earlier, PIECE_OPTIONS) do
+			table.insert(result, trimmed)
+		end
+		piece:Destroy()
+	end
+	return result
+end
+
+local function spawnChunk(s, piece, velocity, spin, ignore)
+	if chunkCount >= MAX_CHUNKS then
+		piece:Destroy()
+		return false
+	end
+	chunkCount += 1
+	piece.Name = "CollapseChunk"
+	piece.Anchored, piece.CanCollide, piece.CanQuery, piece.CanTouch = false, true, false, false
+	pcall(function() piece.CollisionGroup = DEBRIS_GROUP end)
+	for _, other in ignore or {} do
+		local n = Instance.new("NoCollisionConstraint")
+		n.Part0, n.Part1 = piece, other
+		n.Parent = piece
+	end
+	piece.Parent = Workspace
+	piece.AssemblyLinearVelocity = velocity
+	piece.AssemblyAngularVelocity = spin
+	task.delay(CHUNK_LIFE - CHUNK_FADE, function()
+		if piece.Parent then
+			TweenService:Create(piece, TweenInfo.new(CHUNK_FADE), { Transparency = 1 }):Play()
+		end
+	end)
+	task.delay(CHUNK_LIFE, function()
+		chunkCount -= 1
+		piece:Destroy()
+	end)
+	return true
+end
+
+local function makeCutters(specs)
+	local cutters = {}
+	for _, sp in specs do
+		local c = Instance.new("Part")
+		c.Anchored = true
+		c.Size = sp.size
+		c.CFrame = sp.cf
+		table.insert(cutters, c)
+	end
+	return cutters
+end
+
+local function cutBuilding(s, specs, epoch)
+	local jobs = { s.base }
+	for _, w in s.windows do
+		if #jobs > 5 then break end
+		local src = s.cur[w]
+		if src ~= false and nearSpecs(src or w, specs, s.offset) then table.insert(jobs, w) end
+	end
+	local cutters = makeCutters(specs)
+	local results, tasks = {}, {}
+	for j, orig in jobs do
+		local proxy, look, name = restProxy(s, orig)
+		if not proxy then continue end
+		local r = { orig = orig, proxy = proxy, look = look, name = name, pieces = {} }
+		table.insert(results, r)
+		table.insert(tasks, function()
+			local res = GeometryService:SubtractAsync(proxy, cutters, CARVE_OPTIONS)
+			local new = res and res[1]
+			if new then
+				new.Name = name
+				style(new, look)
+				new.Anchored, new.CanCollide, new.CanQuery, new.CanTouch = true, false, false, false
+				for i = 2, #res do res[i]:Destroy() end
+			end
+			r.new, r.cut = new, true
+		end)
+		if j <= 2 then
+			for i = 1, #cutters do
+				table.insert(tasks, function()
+					r.pieces[i] = removedPieces(proxy, cutters, specs, i)
+				end)
+			end
+		end
+	end
+	runAll(tasks)
+	for _, c in cutters do c:Destroy() end
+	for _, r in results do r.proxy:Destroy() end
+
+	local stale = s.epoch ~= epoch or not s.base.Parent
+	local pieces, applied = {}, false
+	for _, r in results do
+		if r.cut and not stale then
+			swapIn(s, r.orig, r.new)
+			applied = true
+		elseif r.new then
+			r.new:Destroy()
+		end
+		for i, list in r.pieces do
+			for _, piece in list do
+				if stale or not r.cut then
+					piece:Destroy()
+				else
+					style(piece, r.look)
+					piece.CFrame = s.offset * piece.CFrame
+					table.insert(pieces, { part = piece, spec = specs[i] })
+				end
+			end
+		end
+	end
+	return pieces, applied, jobs
+end
+
+local function throwPieces(s, pieces, jobs, speed)
+	local ignore = {}
+	for _, orig in jobs do table.insert(ignore, orig) end
+	for _, p in pieces do
+		local out = s.offset:VectorToWorldSpace(p.spec.out)
+		local velocity = out * rand(10, 22) * speed + Vector3.new(rand(-4, 4), rand(2, 10), rand(-4, 4))
+		spawnChunk(s, p.part, velocity, Vector3.new(rand(-3, 3), rand(-3, 3), rand(-3, 3)), ignore)
+	end
 end
 
 local function carve(s, hitPos, mode, frac)
@@ -757,59 +863,228 @@ local function carve(s, hitPos, mode, frac)
 			s.carving = true
 			carving += 1
 		end
-		local cutters = {}
-		for _, sp in specs do
-			local c = Instance.new("Part")
-			c.Anchored = true
-			c.Size = sp.size
-			c.CFrame = s.offset * sp.cf
-			table.insert(cutters, c)
-		end
-		local ok, err = pcall(function()
-			local jobs = { s.base }
-			for _, w in s.windows do
-				if #jobs > 5 then break end
-				local src = s.cur[w]
-				if src ~= false and nearSpecs(src or w, specs, s.offset) then table.insert(jobs, w) end
-			end
-			local results = {}
-			for _, orig in jobs do
-				local new, prev = subtractOne(s, orig, cutters)
-				if s.epoch ~= epoch or not s.base.Parent then
-					if new then new:Destroy() end
-					return
-				end
-				table.insert(results, { orig, new, prev })
-			end
-			for _, r in results do swapIn(s, r[1], r[2], r[3]) end
-			s.carves += 1
-		end)
-		for _, c in cutters do c:Destroy() end
+		local ok, pieces, applied, jobs = pcall(cutBuilding, s, specs, epoch)
 		carving -= 1
 		s.carving = false
 		if not ok then
 			carveDisabled = true
-			warn("[BuildingFX] carve disabled: " .. tostring(err))
+			warn("[BuildingFX] carve disabled: " .. tostring(pieces))
 			return
 		end
-		if s.epoch ~= epoch then return end
+		if not applied then return end
+		s.carves += 1
+		throwPieces(s, pieces, jobs, final and 1.3 or 1)
 
 		local smokeOk = (cam.CFrame.Position - s.basePos).Magnitude <= SMOKE_DISTANCE
-		local debrisCap = final and MAX_DEBRIS + 30 or MAX_DEBRIS
 		local smokeCap = final and MAX_SMOKE + 8 or MAX_SMOKE
 		for _, sp in specs do
-			local wcf = s.offset * sp.cf
 			if smokeOk then
-				smokePuff(wcf.Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 4 or beam and 5 or 2.5, final and 28 or beam and 30 or 12, smokeCap)
-			end
-			spawnDebris(s, wcf, sp.size * 0.35, sp.out, debrisCap, final and 1.3 or 1)
-			if beam or final then
-				for _ = 1, 2 do
-					spawnDebris(s, wcf * CFrame.new(rand(-2, 2), rand(-2, 2), rand(-2, 2)), sp.size * rand(0.15, 0.25), sp.out, debrisCap, final and 1.3 or 1)
-				end
+				smokePuff((s.offset * sp.cf).Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 4 or beam and 5 or 2.5, final and 28 or beam and 30 or 12, smokeCap)
 			end
 		end
 	end)
+end
+
+local function tunnelSpecs(s, entry, exit)
+	local inverse = s.offset:Inverse()
+	local a, b = inverse * entry, inverse * exit
+	local span = b - a
+	if span.Magnitude < 0.5 then return nil end
+	local u = span.Unit
+	local r = math.clamp(math.min(s.footW, s.footD) * 0.28, 7, 20)
+	a -= u * r
+	b += u * r
+	local length = (b - a).Magnitude
+	local count = math.clamp(math.ceil(length / (r * 1.1)), 2, 7)
+	local seg = length / count
+	local up = math.abs(u.Y) > 0.98 and Vector3.xAxis or Vector3.yAxis
+	local specs, rims = {}, {}
+	for i = 1, count do
+		local center = a + u * seg * (i - 0.5)
+		local frame = CFrame.lookAt(center, center + u, up)
+		local mouth = i == 1 or i == count
+		local width = r * 1.7 * (mouth and 1.2 or 1)
+		table.insert(specs, {
+			cf = frame * CFrame.Angles(0, 0, rand(0, math.pi / 2)),
+			size = Vector3.new(width * rand(0.85, 1.15), width * rand(0.85, 1.15), seg),
+			out = i == 1 and -u or u,
+			disjoint = true,
+			mouth = mouth,
+		})
+		if mouth then
+			for _ = 1, 2 do
+				table.insert(rims, {
+					cf = frame * CFrame.Angles(0, 0, rand(0, math.pi * 2)) * CFrame.new(0, r * rand(0.7, 1), 0) * CFrame.Angles(0, 0, rand(-0.6, 0.6)),
+					size = Vector3.new(r * rand(0.5, 0.9), r * rand(0.9, 1.4), seg * 0.9),
+					out = i == 1 and -u or u,
+				})
+			end
+		end
+	end
+	for _, rim in rims do table.insert(specs, rim) end
+	return specs
+end
+
+local function tunnel(s, entry, exit)
+	if carveDisabled or s.tunnels >= MAX_TUNNELS then return end
+	local cam = Workspace.CurrentCamera
+	if not cam or (cam.CFrame.Position - s.basePos).Magnitude > TUNNEL_DISTANCE then return end
+	local epoch = s.epoch
+	s.tunnels += 1
+	task.spawn(function()
+		local deadline = os.clock() + 2
+		while (s.carving or carving >= 3) and os.clock() < deadline do task.wait() end
+		if s.carving or s.epoch ~= epoch or not s.base.Parent then return end
+		if s.building:GetAttribute("FXState") == "Destroyed" then return end
+		local specs = tunnelSpecs(s, entry, exit)
+		if not specs then return end
+		s.carving = true
+		carving += 1
+		local ok, pieces, applied, jobs = pcall(cutBuilding, s, specs, epoch)
+		carving -= 1
+		s.carving = false
+		if not ok then
+			warn("[BuildingFX] tunnel failed: " .. tostring(pieces))
+			return
+		end
+		if not applied then return end
+		throwPieces(s, pieces, jobs, 2)
+		for _, sp in specs do
+			if sp.mouth then
+				smokePuff((s.offset * sp.cf).Position, s.dustScale * 0.8, 5, 30, MAX_SMOKE + 6)
+			end
+		end
+	end)
+end
+
+local function fractureCells(cf, size)
+	local h = size / 2
+	local pad = 4
+	local layers = math.clamp(math.floor(size.Y / math.max(math.min(size.X, size.Z) * 0.6, 12) + 0.5), 2, 4)
+	local cells = {}
+	local low = -h.Y - pad
+	for layer = 1, layers do
+		local high = layer == layers and h.Y + pad or -h.Y + size.Y * (layer + rand(-0.2, 0.2)) / layers
+		local splitX, splitZ = h.X * rand(-0.3, 0.3), h.Z * rand(-0.3, 0.3)
+		for _, x in { { -h.X - pad, splitX }, { splitX, h.X + pad } } do
+			for _, z in { { -h.Z - pad, splitZ }, { splitZ, h.Z + pad } } do
+				table.insert(cells, {
+					cf = cf * CFrame.new((x[1] + x[2]) / 2, (low + high) / 2, (z[1] + z[2]) / 2),
+					size = Vector3.new(x[2] - x[1], high - low, z[2] - z[1]),
+					layer = layer,
+					disjoint = true,
+				})
+			end
+		end
+		low = high
+	end
+	return cells
+end
+
+local function prepareFracture(s, epoch)
+	local jobs = { s.base }
+	for _, w in s.windows do
+		if #jobs > 2 then break end
+		table.insert(jobs, w)
+	end
+	local proxies = {}
+	for _, orig in jobs do
+		local proxy, look = restProxy(s, orig)
+		if proxy then table.insert(proxies, { orig = orig, proxy = proxy, look = look }) end
+	end
+	if not proxies[1] or proxies[1].orig ~= s.base then return nil end
+
+	local cells = fractureCells(proxies[1].proxy.CFrame, proxies[1].proxy.Size)
+	local cutters = makeCutters(cells)
+	local tasks = {}
+	for i, cell in cells do
+		cell.groups = {}
+		for j, p in proxies do
+			table.insert(tasks, function()
+				cell.groups[j] = GeometryService:IntersectAsync(p.proxy, { cutters[i] }, PIECE_OPTIONS)
+			end)
+		end
+	end
+	runAll(tasks)
+
+	local solid = 0
+	for _, cell in cells do
+		for j, list in cell.groups do
+			for _, piece in list do
+				style(piece, proxies[j].look)
+				if j == 1 then solid += 1 end
+			end
+		end
+	end
+	for _, c in cutters do c:Destroy() end
+	for _, p in proxies do p.proxy:Destroy() end
+	if solid == 0 or s.epoch ~= epoch or not s.base.Parent then
+		for _, cell in cells do
+			for _, list in cell.groups do
+				for _, piece in list do piece:Destroy() end
+			end
+		end
+		return nil
+	end
+	return cells
+end
+
+local function hideBuilding(s)
+	for orig, idx in s.slot do
+		local cur = s.cur[orig]
+		if cur then cur:Destroy() end
+		if not s.hid[orig] then
+			s.hid[orig] = orig.Transparency
+			orig.Transparency = 1
+		end
+		s.parts[idx] = orig
+		s.cur[orig] = false
+		replaced[orig] = nil
+		for _, d in orig:GetChildren() do
+			if d:IsA("Decal") then
+				s.decals[d] = s.decals[d] or d.Transparency
+				d.Transparency = 1
+			end
+		end
+	end
+end
+
+local function releaseFracture(s, cells, direction)
+	local offset = s.offset
+	hideBuilding(s)
+	local lean = Vector3.new(math.cos(direction), 0, math.sin(direction))
+	local center = Vector3.new(s.basePos.X, s.pivot.Y, s.basePos.Z)
+	for _, cell in cells do
+		local root = nil
+		local at = (offset * cell.cf).Position
+		local out = Vector3.new(at.X - center.X, 0, at.Z - center.Z)
+		out = out.Magnitude < 0.1 and lean or out.Unit
+		local velocity = out * rand(3, 9) + lean * cell.layer * rand(2, 5) + Vector3.new(0, rand(-8, -1), 0)
+		local spin = Vector3.new(rand(-1, 1), rand(-0.5, 0.5), rand(-1, 1))
+		local extras = {}
+		for j = 1, 3 do
+			for _, piece in cell.groups[j] or {} do
+				piece.CFrame = offset * piece.CFrame
+				if piece.Position.Y + piece.Size.Y / 2 <= s.pivot.Y then
+					piece:Destroy()
+				elseif j == 1 then
+					if spawnChunk(s, piece, velocity, spin) then root = root or piece end
+				else
+					table.insert(extras, piece)
+				end
+			end
+		end
+		for _, piece in extras do
+			if root and spawnChunk(s, piece, velocity, spin) then
+				piece.CanCollide, piece.Massless = false, true
+				local weld = Instance.new("WeldConstraint")
+				weld.Part0, weld.Part1 = root, piece
+				weld.Parent = piece
+			elseif not root then
+				piece:Destroy()
+			end
+		end
+	end
 end
 
 local function corrodeCarved(s)
@@ -827,8 +1102,10 @@ local function restoreCarves(s)
 		if s.hid[orig] then orig.Transparency = s.hid[orig] end
 		replaced[orig] = nil
 	end
-	s.cur, s.hid = {}, {}
+	for d, transparency in s.decals do d.Transparency = transparency end
+	s.cur, s.hid, s.decals = {}, {}, {}
 	s.carves = 0
+	s.tunnels = 0
 end
 
 local flickerToken = setmetatable({}, { __mode = "k" })
@@ -863,7 +1140,16 @@ handlers.Hit = function(building, hp)
 	dust(s, 6, 1)
 end
 
-handlers.Carve = function(building, hitPos, isBeam, hp)
+handlers.Tunnel = function(building, entry, exit)
+	local s = getState(building)
+	if not s or typeof(entry) ~= "Vector3" or typeof(exit) ~= "Vector3" then return end
+	explosionFX(entry, explosionScale(s) * 0.7)
+	explosionFX(exit, explosionScale(s) * 0.9)
+	addJolt(s, 1.6, 0.5)
+	if s.base:IsA("PartOperation") then tunnel(s, entry, exit) end
+end
+
+handlers.Carve = function(building, hitPos, isBeam, hp, pierced)
 	local s = getState(building)
 	if s and isBeam == true and os.clock() - s.lastBoom >= BEAM_BOOM_INTERVAL then
 		s.lastBoom = os.clock()
@@ -875,7 +1161,7 @@ handlers.Carve = function(building, hitPos, isBeam, hp)
 			explosionFX(at + Vector3.new(rand(-1, 1), rand(-1, 1), rand(-1, 1)) * scale * 12, scale * 0.7)
 		end
 	end
-	if carveDisabled then return end
+	if carveDisabled or pierced then return end
 	if not s or not s.base:IsA("PartOperation") then return end
 	carve(s, typeof(hitPos) == "Vector3" and hitPos or nil, isBeam == true and "beam" or "hit", math.clamp(1 - (hp or 100) / 100, 0, 1))
 end
@@ -914,28 +1200,48 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 	dust(s, 20, 2)
 	explosionFX(buildingPoint(s, rand(0.3, 0.9)), explosionScale(s) * 0.5)
 
+	local cells, preparing = nil, false
+	local cam = Workspace.CurrentCamera
+	if not carveDisabled and s.base:IsA("PartOperation") and fracturing < MAX_FRACTURES
+		and cam and (cam.CFrame.Position - s.basePos).Magnitude <= FRACTURE_DISTANCE then
+		preparing = true
+		fracturing += 1
+		task.spawn(function()
+			local deadline = os.clock() + 1.5
+			while s.carving and os.clock() < deadline do task.wait() end
+			if not s.carving and s.epoch == epoch then
+				s.carving = true
+				local ok, result = pcall(prepareFracture, s, epoch)
+				s.carving = false
+				if ok then cells = result else warn("[BuildingFX] fracture failed: " .. tostring(result)) end
+			end
+			fracturing -= 1
+			preparing = false
+		end)
+	end
+
 	task.delay(RUMBLE_TIME, function()
+		local deadline = os.clock() + 3
+		while preparing and os.clock() < deadline do task.wait() end
 		if s.epoch ~= epoch or not s.base.Parent then return end
-		startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
 		spreadLeftovers(s)
 		dust(s, 35, 4)
 		collapseDust(s, COLLAPSE_TIME, 1)
 		collapseExplosions(s, COLLAPSE_TIME, 34, epoch, 1)
-		task.spawn(function()
-			local steps = 6
-			for i = 1, steps do
-				if s.epoch ~= epoch or not s.base.Parent then return end
-				carve(s, nil, "final", (i - 1) / (steps - 1))
-				task.wait(COLLAPSE_TIME / steps)
-			end
-		end)
-		task.spawn(function()
-			local t0 = os.clock()
-			while s.epoch == epoch and s.base.Parent and os.clock() - t0 < COLLAPSE_TIME do
-				throwChunks(s, 1)
-				task.wait(COLLAPSE_TIME / DEBRIS_CHUNKS)
-			end
-		end)
+		if cells then
+			setPose(s, s.pose.sink, s.pose.tx, s.pose.tz)
+			releaseFracture(s, cells, direction)
+		else
+			startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
+			task.spawn(function()
+				local steps = 6
+				for i = 1, steps do
+					if s.epoch ~= epoch or not s.base.Parent then return end
+					carve(s, nil, "final", (i - 1) / (steps - 1))
+					task.wait(COLLAPSE_TIME / steps)
+				end
+			end)
+		end
 		task.delay(COLLAPSE_TIME, function()
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			dust(s, 80, 5)

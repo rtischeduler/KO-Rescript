@@ -1,2 +1,4 @@
 StarterPlayer/StarterPlayerScripts/BuildingFX.client.lua
 ServerScriptService/framework/modules/World.lua
+ReplicatedStorage/BeamSystem.lua
+ReplicatedStorage/BeamClientFX.lua

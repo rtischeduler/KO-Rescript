@@ -782,6 +782,9 @@ local function initBuilding()
 	local BEAM_INITIAL_DAMAGE = 50
 	local BEAM_BUILDING_DAMAGE = 25
 	local BEAM_BUILDING_TICK = 0.2
+	local BEAM_COLLAPSE_DELAY = 0.9
+	local TUNNEL_COOLDOWN = 0.35
+	local TUNNEL_MOVE = 8
 
 	local function isValidDamager(name)
 		name = name:lower()
@@ -916,6 +919,34 @@ local function initBuilding()
 		return true
 	end
 
+	local function beamSpan(hitbox, base)
+		local from = beamSegments[hitbox]
+		if not from then return nil end
+		local to = hitbox.Position
+		local cf = base.CFrame
+		local la = cf:PointToObjectSpace(from)
+		local d = cf:PointToObjectSpace(to) - la
+		for _, pad in { 0, BEAM_CONTACT_PAD } do
+			local half = base.Size / 2 + Vector3.new(pad, pad, pad)
+			local tmin, tmax = 0, 1
+			for _, axis in { "X", "Y", "Z" } do
+				local o, dv, h = la[axis], d[axis], half[axis]
+				if math.abs(dv) < 1e-6 then
+					if o < -h or o > h then tmax = -1 end
+				else
+					local t1, t2 = (-h - o) / dv, (h - o) / dv
+					if t1 > t2 then t1, t2 = t2, t1 end
+					tmin = math.max(tmin, t1)
+					tmax = math.min(tmax, t2)
+				end
+			end
+			if tmax - tmin > 1e-4 then
+				return from:Lerp(to, tmin), from:Lerp(to, tmax)
+			end
+		end
+		return nil
+	end
+
 	local function startBeamCheck(hitbox)
 		if beamLoops[hitbox] then return end
 		beamLoops[hitbox] = true
@@ -996,6 +1027,9 @@ local function initBuilding()
 		local halfTriggered = false
 		local lastFlicker = 0
 		local lastCarve = 0
+		local lastTunnel, lastTunnelAt = 0, nil
+		local doomed = false
+		local cycle = 0
 		HP.Value = 100
 		touchingParts[building] = {}
 		setFxState("Intact", nil, nil, nil)
@@ -1004,6 +1038,9 @@ local function initBuilding()
 			if not base.Parent then return end
 			HP.Value = 100
 			halfTriggered = false
+			doomed = false
+			cycle += 1
+			lastTunnel, lastTunnelAt = 0, nil
 			for _, l in leftovers do l.Transparency, l.CanCollide = 1, false end
 			setLeftoverEffects(false)
 			for _, p in parts do
@@ -1054,15 +1091,43 @@ local function initBuilding()
 			fireBuildingFX("Half", building, fraction, angle, direction)
 		end
 
-		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam)
+		local function tunnel(entry, exit)
+			local now = os.clock()
+			if now - lastTunnel < TUNNEL_COOLDOWN then return end
+			if lastTunnelAt and (entry - lastTunnelAt).Magnitude < TUNNEL_MOVE then return end
+			lastTunnel, lastTunnelAt = now, entry
+			fireBuildingFX("Tunnel", building, entry, exit)
+		end
+
+		local function doom()
+			if doomed then return end
+			doomed = true
+			local mine = cycle
+			task.delay(BEAM_COLLAPSE_DELAY, function()
+				if cycle ~= mine or destroyed[building] or not base.Parent then return end
+				HP.Value = 0
+				fireBuildingFX("Hit", building, 0)
+				onDestroyed(true)
+			end)
+		end
+
+		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam, exitPos)
 			if HP.Value <= 0 or destroyed[building] then return false end
-			HP.Value -= amount
-			if HP.Value <= 50 and not halfTriggered then halfCollapse() end
+			local pierced = isBeam and exitPos ~= nil
+			if pierced then
+				tunnel(hitPos, exitPos)
+				doom()
+				if HP.Value <= 1 then return false end
+				HP.Value = math.max(HP.Value - amount, 1)
+			else
+				HP.Value -= amount
+				if HP.Value <= 50 and not halfTriggered and not doomed then halfCollapse() end
+			end
 			fireBuildingFX("Hit", building, HP.Value)
 			local nowc = os.clock()
 			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
 				lastCarve = nowc
-				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value)
+				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value, pierced)
 			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker > 0.35 then
 				lastFlicker = os.clock()
@@ -1088,6 +1153,7 @@ local function initBuilding()
 					if not set or HP.Value <= 0 or destroyed[building] then break end
 
 					local rewards, any, beamHit, hitPos = {}, false, false, nil
+					local entry, exit = nil, nil
 					for hit in set do
 						if not hit.Parent then
 							set[hit] = nil
@@ -1095,7 +1161,10 @@ local function initBuilding()
 						else
 							any = true
 							if not hitPos then hitPos = hit.Position end
-							if string.find(hit.Name:lower(), "beam", 1, true) then beamHit = true end
+							if string.find(hit.Name:lower(), "beam", 1, true) then
+								beamHit = true
+								if not entry then entry, exit = beamSpan(hit, base) end
+							end
 							local owner = hitboxOwners[hit]
 							if owner then rewards[owner] = (rewards[owner] or 0) + 1 end
 						end
@@ -1104,10 +1173,10 @@ local function initBuilding()
 
 					if beamHit then
 						if primed then
-							applyDamage(BEAM_BUILDING_DAMAGE, rewards, hitPos, true)
+							applyDamage(BEAM_BUILDING_DAMAGE, rewards, entry or hitPos, true, exit)
 						else
 							primed = true
-							applyDamage(BEAM_INITIAL_DAMAGE, rewards, hitPos, true)
+							applyDamage(BEAM_INITIAL_DAMAGE, rewards, entry or hitPos, true, exit)
 						end
 						task.wait(BEAM_BUILDING_TICK)
 					else
