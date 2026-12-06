@@ -5,8 +5,8 @@ local Debris = game:GetService("Debris")
 local Workspace = game:GetService("Workspace")
 local GeometryService = game:GetService("GeometryService")
 
-local RUMBLE_TIME = 0.4
-local COLLAPSE_TIME = 2.6
+local RUMBLE_TIME = 0.3
+local COLLAPSE_TIME = 1.4
 local DUST_EMITTERS = 6
 local DUST_TEXTURE = "rbxasset://textures/particles/smoke_main.dds"
 local DUST_COLOR = ColorSequence.new(Color3.fromRGB(168, 158, 144), Color3.fromRGB(112, 110, 106))
@@ -76,11 +76,11 @@ end
 local EXPLOSION_TEXTURE = "rbxassetid://9135699136"
 local EXPLOSION_SIZE = 55
 local EXPLOSION_SIZE_VARIANCE = 0.25 -- each explosion is randomly +/- this fraction of its size
-local EXPLOSION_LIFETIME = 3
+local EXPLOSION_LIFETIME = 1.1
 local EXPLOSION_SPEED = 1
 local EXPLOSION_DISTANCE = 700
-local MAX_EXPLOSIONS = 56
-local BEAM_BOOM_INTERVAL = 0.08
+local MAX_EXPLOSIONS = 64
+local BEAM_BOOM_INTERVAL = 0.04
 local explosionCount = 0
 local carveDisabled = false
 local replaced = setmetatable({}, { __mode = "k" })
@@ -713,6 +713,20 @@ local function makeSpecs(s, hitPos, mode, frac)
 		return Vector3.new(rand(-h.X, h.X), rand(-h.Y * 0.6, h.Y), rand(-h.Z, h.Z))
 	end
 	local specs = {}
+	if mode == "crumble" then
+		local r = math.min(math.clamp(math.min(size.X, size.Z) * 0.26, 3, 14), math.max(size.X, size.Z) * 0.2)
+		local groundLocal = -h.Y + math.min(s.pose.sink + size.Y * 0.08, size.Y)
+		for _ = 1, 3 do
+			local lp, normal = surfacePoint(h, randomLocal())
+			lp = Vector3.new(lp.X, groundLocal + rand(-r * 0.2, r * 1.2), lp.Z)
+			table.insert(specs, {
+				cf = cf * CFrame.new(lp - normal * r * 0.4) * CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6)),
+				size = Vector3.new(r * rand(1.4, 2.6), r * rand(1.0, 1.8), r * rand(1.4, 2.6)),
+				out = cf:VectorToWorldSpace(normal),
+			})
+		end
+		return specs
+	end
 	if mode == "scar" or mode == "rip" then
 		local rip = mode == "rip"
 		local r = math.min(math.clamp(math.min(size.X, size.Z) * (rip and 0.42 or 0.3), rip and 6 or 4, rip and 26 or 18), math.max(size.X, size.Z) * (rip and 0.28 or 0.2))
@@ -992,7 +1006,7 @@ end
 
 local function carve(s, hitPos, mode, frac)
 	if carveDisabled then return end
-	local final = mode == "final" or mode == "scar" or mode == "rip"
+	local final = mode == "final" or mode == "scar" or mode == "rip" or mode == "crumble"
 	local beam = mode == "beam"
 	if not final then
 		if s.carving or carving >= 1 or s.carves >= MAX_CARVES then return end
@@ -1310,6 +1324,17 @@ local function scarBuilding(s, epoch)
 	end)
 end
 
+local function crumbleBuilding(s, epoch, duration)
+	task.spawn(function()
+		local steps = 6
+		for _ = 1, steps do
+			if s.epoch ~= epoch or not s.base.Parent then return end
+			carve(s, nil, "crumble", 0)
+			task.wait(duration / steps)
+		end
+	end)
+end
+
 local function ripBuilding(s, count)
 	local epoch = s.epoch
 	task.spawn(function()
@@ -1400,7 +1425,8 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 		ripBuilding(s, 2)
 		startAnim(s, s.base.Size.Y * STUB_SINK, angle * STUB_TILT * math.cos(direction), angle * STUB_TILT * math.sin(direction), COLLAPSE_TIME, 1.2, easeCollapse, easeTilt)
 		collapseDust(s, COLLAPSE_TIME, 1)
-		collapseExplosions(s, COLLAPSE_TIME, 20, epoch, 1)
+		collapseExplosions(s, COLLAPSE_TIME, 14, epoch, 1)
+		crumbleBuilding(s, epoch, COLLAPSE_TIME)
 		task.delay(COLLAPSE_TIME + 0.3, function()
 			if s.epoch ~= epoch or not s.base.Parent then return end
 			dust(s, 80, 5)

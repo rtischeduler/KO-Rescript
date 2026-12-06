@@ -771,8 +771,8 @@ local function initRain()
 end
 
 local function initBuilding()
-	local RUMBLE_TIME = 0.4
-	local COLLAPSE_TIME = 2.6
+	local RUMBLE_TIME = 0.3
+	local COLLAPSE_TIME = 1.4
 	local RESPAWN_DELAY = 60
 
 	local touchingParts = {}
@@ -1131,7 +1131,7 @@ local function initBuilding()
 			end
 			fireBuildingFX("Hit", building, HP.Value)
 			local nowc = os.clock()
-			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
+			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.08 or 0.45) then
 				lastCarve = nowc
 				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value, pierced)
 			end
