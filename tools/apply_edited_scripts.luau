@@ -236,7 +236,7 @@ local forceMove = process.args[9] == "1"
 local moved, moveBlocked, moveWarn, moveMissing = {}, {}, {}, {}
 
 local function normName(s: string): string
-	return (s:lower():gsub("[%s;]+$", ""))
+	return s
 end
 
 if movePath and movePath ~= "" and fs.isFile(movePath) then
@@ -296,7 +296,7 @@ if movePath and movePath ~= "" and fs.isFile(movePath) then
 			table.insert(moveMissing, entry.name .. (already and " (already in Lighting/Incomplete)" or " (not found in Workspace)"))
 			continue
 		end
-		local needle = entry.name:lower():gsub(";+$", "")
+		local needle = entry.name:lower()
 		local conflicts = {}
 		for _, s in scripts do
 			local inModel = false
