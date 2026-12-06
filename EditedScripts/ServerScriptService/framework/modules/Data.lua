@@ -544,6 +544,12 @@ function Data.Init()
 			return nameMapping[selected] or selected
 		end
 
+		local function normalizeKaijuName(name)
+			return (string.gsub(string.lower(name), "(%w)([%w']*)", function(first, rest)
+				return string.upper(first) .. rest
+			end))
+		end
+
 		local function syncKaijuStat(player)
 			local leaderstats = player:FindFirstChild("leaderstats")
 			if not leaderstats then
@@ -558,7 +564,7 @@ function Data.Init()
 				stat.Parent = leaderstats
 			end
 			local selected = playerSelectedKaiju[player.UserId]
-			stat.Value = selected and (nameMapping[selected] or selected) or ""
+			stat.Value = selected and normalizeKaijuName(nameMapping[selected] or selected) or ""
 		end
 
 		setSelectedKaijuEvent.OnServerEvent:Connect(function(player, morphName)
