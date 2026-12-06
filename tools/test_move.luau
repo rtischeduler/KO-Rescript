@@ -16,7 +16,10 @@ if mode == "build" then
 		return m
 	end
 	model("HumanKite", ws)
-	model("FinalWarsGojiraRemode;", ws)
+	local fw = roblox.Instance.new("Folder")
+	fw.Name = "FinalWarsGojiraRemode;"
+	fw.Parent = ws
+	model("Inner", fw)
 	local map = roblox.Instance.new("Folder")
 	map.Name = "Map"
 	map.Parent = ws

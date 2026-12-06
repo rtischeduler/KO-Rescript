@@ -256,7 +256,8 @@ if movePath and movePath ~= "" and fs.isFile(movePath) then
 	local lighting = place:GetService("Lighting")
 	local selected = {}
 	for _, d in workspaceSvc:GetDescendants() do
-		local entry = d.ClassName == "Model" and wanted[normName(d.Name)]
+		local c = d.ClassName
+		local entry = (c == "Model" or c == "Folder" or c == "Actor") and wanted[normName(d.Name)]
 		if entry then
 			local inside = false
 			local p = d.Parent
