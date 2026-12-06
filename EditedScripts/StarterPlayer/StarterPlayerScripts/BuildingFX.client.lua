@@ -17,8 +17,10 @@ local DARK = Color3.new(0, 0, 0)
 local CARVE_DISTANCE = 260
 local SMOKE_DISTANCE = 450
 local MAX_CARVES = 14
-local MAX_CHUNKS = 150
-local CHUNK_LIFE = 5
+local MAX_CHUNKS = 80
+local CHUNK_LIFE = 4
+local CHUNK_SETTLE = 2
+local MIN_CHUNK_SIZE = 1.5
 local SOUND_GAP = 0.35
 local SHOCKWAVE_GAP = 1.2
 local CHUNK_FADE = 1.5
@@ -41,8 +43,8 @@ local CARVE_OPTIONS = {
 	SplitApart = false,
 }
 local PIECE_OPTIONS = {
-	CollisionFidelity = Enum.CollisionFidelity.Hull,
-	RenderFidelity = Enum.RenderFidelity.Automatic,
+	CollisionFidelity = Enum.CollisionFidelity.Box,
+	RenderFidelity = Enum.RenderFidelity.Performance,
 	FluidFidelity = Enum.FluidFidelity.Automatic,
 	SplitApart = true,
 }
@@ -781,7 +783,12 @@ local function clearChunks(s)
 end
 
 local function spawnChunk(s, piece, velocity, spin, ignore)
+	if piece.Size.Magnitude < MIN_CHUNK_SIZE then
+		piece:Destroy()
+		return false
+	end
 	piece.Name = "CollapseChunk"
+	piece.CastShadow = false
 	piece.Anchored, piece.CanCollide, piece.CanQuery, piece.CanTouch = false, true, false, false
 	pcall(function() piece.CollisionGroup = DEBRIS_GROUP end)
 	for _, other in ignore or {} do
@@ -794,6 +801,11 @@ local function spawnChunk(s, piece, velocity, spin, ignore)
 	piece.AssemblyAngularVelocity = spin
 	table.insert(s.chunks, piece)
 	table.insert(chunkQueue, piece)
+	task.delay(CHUNK_SETTLE, function()
+		if piece.Parent and piece.AssemblyRootPart == piece and piece.AssemblyLinearVelocity.Magnitude < 2 then
+			piece.Anchored = true
+		end
+	end)
 	task.delay(CHUNK_LIFE, function()
 		local i = table.find(chunkQueue, piece)
 		if i then
@@ -990,7 +1002,7 @@ local function tunnelSpecs(s, entry, exit)
 			mouth = mouth,
 		})
 		if mouth then
-			for _ = 1, 2 do
+			do
 				table.insert(rims, {
 					cf = frame * CFrame.Angles(0, 0, rand(0, math.pi * 2)) * CFrame.new(0, r * rand(0.8, 1), 0) * CFrame.Angles(0, 0, rand(-0.6, 0.6)),
 					size = Vector3.new(r * rand(0.4, 0.6), r * rand(0.5, 0.8), seg * 0.9),
@@ -1038,7 +1050,7 @@ end
 local function fractureCells(cf, size)
 	local h = size / 2
 	local pad = 4
-	local layers = math.clamp(math.floor(size.Y / math.max(math.min(size.X, size.Z) * 0.6, 12) + 0.5), 2, 4)
+	local layers = math.clamp(math.floor(size.Y / math.max(math.min(size.X, size.Z) * 0.6, 12) + 0.5), 2, 3)
 	local cells = {}
 	local low = -h.Y - pad
 	for layer = 1, layers do
@@ -1063,7 +1075,7 @@ end
 local function prepareFracture(s, epoch)
 	local jobs = { s.base }
 	for _, w in s.windows do
-		if #jobs > 2 then break end
+		if #jobs > 1 then break end
 		table.insert(jobs, w)
 	end
 	local proxies = {}
