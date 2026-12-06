@@ -473,7 +473,7 @@ local function initWindowLights()
 		else
 			for i, w in shuffle(windows) do
 				if not step(math.random() * 0.3 + 0.8) then return end
-				flickerWindow(w, 0.3 + math.random() * 0.6, i <= 2 and "lit" or "dark")
+				flickerWindow(w, 0.3 + math.random() * 0.6, "dark")
 			end
 		end
 	end
@@ -571,11 +571,7 @@ local function initWindowLights()
 		for i, w in shuffle(list) do
 			local final
 			if ruined then
-				if windowsOn then
-					final = i <= 2 and "lit" or "dark"
-				else
-					final = i <= darkCount and "dark" or "restore"
-				end
+				final = "dark"
 			else
 				final = windowsOn and "lit" or "restore"
 			end

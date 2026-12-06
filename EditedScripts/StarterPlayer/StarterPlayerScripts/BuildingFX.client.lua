@@ -48,7 +48,10 @@ local PIECE_OPTIONS = {
 	FluidFidelity = Enum.FluidFidelity.Automatic,
 	SplitApart = true,
 }
-local SCAR_HOLES = 4
+local SHAKE = 0.3
+local STUB_SINK = 0.9
+local STUB_TILT = 0.35
+local SCAR_HOLES = 2
 local SCAR_STEP = 0.35
 local HOLE_SMOKE_PER_BUILDING = 6
 local MAX_HOLE_SMOKE = 24
@@ -316,13 +319,13 @@ local function step(s, now)
 	local sx, sy, sz, rx, rz = 0, 0, 0, 0, 0
 	if amp > 0.001 then
 		local t = now * 24
-		local ts = amp * s.shakeScale
+		local ts = amp * s.shakeScale * SHAKE
 		local seed = s.seed
 		sx = math.noise(t, seed, 0.5) * 2 * ts
 		sy = math.noise(t, seed, 10.5) * ts
 		sz = math.noise(t, seed, 20.5) * 2 * ts
-		rx = math.noise(t, seed, 30.5) * 0.012 * amp
-		rz = math.noise(t, seed, 40.5) * 0.012 * amp
+		rx = math.noise(t, seed, 30.5) * 0.012 * amp * SHAKE
+		rz = math.noise(t, seed, 40.5) * 0.012 * amp * SHAKE
 	end
 	apply(s, sx, sy, sz, rx, rz)
 	return s.anim ~= nil or s.jolt ~= nil
@@ -710,14 +713,16 @@ local function makeSpecs(s, hitPos, mode, frac)
 		return Vector3.new(rand(-h.X, h.X), rand(-h.Y * 0.6, h.Y), rand(-h.Z, h.Z))
 	end
 	local specs = {}
-	if mode == "scar" then
-		local r = math.min(math.clamp(math.min(size.X, size.Z) * 0.3, 4, 18), math.max(size.X, size.Z) * 0.2)
-		for _ = 1, 2 do
+	if mode == "scar" or mode == "rip" then
+		local rip = mode == "rip"
+		local r = math.min(math.clamp(math.min(size.X, size.Z) * (rip and 0.42 or 0.3), rip and 6 or 4, rip and 26 or 18), math.max(size.X, size.Z) * (rip and 0.28 or 0.2))
+		local lowY = math.max(-h.Y * 0.55, h.Y - (size.Y - s.pose.sink))
+		for _ = 1, rip and 2 or 2 do
 			local lp, normal = surfacePoint(h, randomLocal())
-			lp = Vector3.new(lp.X, rand(-h.Y * 0.55, h.Y * 0.9), lp.Z)
+			lp = Vector3.new(lp.X, rand(lowY, h.Y * 0.9), lp.Z)
 			table.insert(specs, {
 				cf = cf * CFrame.new(lp - normal * r * 0.35) * CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6)),
-				size = Vector3.new(r * rand(1.2, 2.2), r * rand(1.2, 2.2), r * rand(1.2, 2.2)),
+				size = Vector3.new(r * rand(1.3, 2.4), r * rand(1.3, 2.4), r * rand(1.3, 2.4)),
 				out = cf:VectorToWorldSpace(normal),
 			})
 		end
@@ -987,7 +992,7 @@ end
 
 local function carve(s, hitPos, mode, frac)
 	if carveDisabled then return end
-	local final = mode == "final" or mode == "scar"
+	local final = mode == "final" or mode == "scar" or mode == "rip"
 	local beam = mode == "beam"
 	if not final then
 		if s.carving or carving >= 1 or s.carves >= MAX_CARVES then return end
@@ -1028,10 +1033,10 @@ local function carve(s, hitPos, mode, frac)
 		local smokeOk = (cam.CFrame.Position - s.basePos).Magnitude <= SMOKE_DISTANCE
 		local smokeCap = final and MAX_SMOKE + 8 or MAX_SMOKE
 		for _, sp in specs do
-			if mode == "scar" then
+			if mode == "scar" or mode == "rip" then
 				local at = (s.offset * sp.cf).Position
 				holeSmoke(s, at + sp.out * 1.5, s.dustScale * 0.6)
-				explosionFX(at, explosionScale(s) * 0.6)
+				explosionFX(at, explosionScale(s) * (mode == "rip" and 0.8 or 0.6))
 			elseif smokeOk then
 				smokePuff((s.offset * sp.cf).Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 4 or beam and 5 or 2.5, final and 28 or beam and 30 or 12, smokeCap)
 			end
@@ -1305,6 +1310,17 @@ local function scarBuilding(s, epoch)
 	end)
 end
 
+local function ripBuilding(s, count)
+	local epoch = s.epoch
+	task.spawn(function()
+		for _ = 1, count do
+			if s.epoch ~= epoch or not s.base.Parent then return end
+			carve(s, nil, "rip", 0)
+			task.wait(0.45)
+		end
+	end)
+end
+
 local handlers = {}
 
 handlers.Sound = function(building)
@@ -1349,10 +1365,9 @@ handlers.Half = function(building, fraction, angle, direction)
 	local s = getState(building)
 	if not s then return end
 	corrodeCarved(s)
-	startAnim(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction), 1.6, 1.8, easeInOut)
+	addJolt(s, 0.8, 0.4)
 	dust(s, 25, 2)
-	collapseDust(s, 1.6, 0.55)
-	collapseExplosions(s, 1.6, 12, s.epoch, 0.8)
+	ripBuilding(s, 3)
 end
 
 handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
@@ -1374,14 +1389,27 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 		playOneShot(s.base, SFX_BEAM_DESTROY, SFX_BEAM_DESTROY_VOLUME, 12, pitchVar(PITCH_VARIANCE_BEAM_DESTROY))
 	end
 
-	startAnim(s, s.pose.sink, s.pose.tx, s.pose.tz, RUMBLE_TIME + 0.6, 2.6, easeLinear)
+	clearHoleSmoke(s)
+	startAnim(s, s.pose.sink, s.pose.tx, s.pose.tz, RUMBLE_TIME, 1, easeLinear)
 	dust(s, 30, 3)
 	explosionFX(buildingPoint(s, rand(0.3, 0.9)), explosionScale(s) * 0.5)
 
 	task.delay(RUMBLE_TIME, function()
 		if s.epoch ~= epoch or not s.base.Parent then return end
 		dust(s, 40, 4)
-		scarBuilding(s, epoch)
+		ripBuilding(s, 2)
+		startAnim(s, s.base.Size.Y * STUB_SINK, angle * STUB_TILT * math.cos(direction), angle * STUB_TILT * math.sin(direction), COLLAPSE_TIME, 1.2, easeCollapse, easeTilt)
+		collapseDust(s, COLLAPSE_TIME, 1)
+		collapseExplosions(s, COLLAPSE_TIME, 20, epoch, 1)
+		task.delay(COLLAPSE_TIME + 0.3, function()
+			if s.epoch ~= epoch or not s.base.Parent then return end
+			dust(s, 80, 5)
+			addJolt(s, 1.5, 0.6)
+			for _ = 1, 3 do
+				explosionFX(buildingPoint(s, rand(0.9, 1)), explosionScale(s) * rand(0.8, 1.1))
+			end
+			scarBuilding(s, epoch)
+		end)
 	end)
 end
 
@@ -1434,8 +1462,12 @@ local function snapToServerState(building)
 	local angle = building:GetAttribute("FXAng") or 0
 	local direction = building:GetAttribute("FXDir") or 0
 	local fraction = state == "Destroyed" and 1 or (building:GetAttribute("FXFrac") or 0.5)
-	if state ~= "Destroyed" then setPose(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction)) end
-	if state == "Destroyed" then scarBuilding(s, s.epoch) end
+	if state == "Destroyed" then
+		setPose(s, s.base.Size.Y * STUB_SINK, angle * STUB_TILT * math.cos(direction), angle * STUB_TILT * math.sin(direction))
+		scarBuilding(s, s.epoch)
+	else
+		ripBuilding(s, 2)
+	end
 end
 
 local function track(inst)
