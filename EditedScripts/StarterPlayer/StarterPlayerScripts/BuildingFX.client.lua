@@ -28,10 +28,10 @@ local MAX_TUNNELS = 2
 local MAX_FRACTURES = 3
 local MAX_SMOKE = 10
 local CARVE_COOLDOWN = 0.35
-local LEFTOVER_SPREAD = 1.35
-local LEFTOVER_HEIGHT = 0.22
-local LEFTOVER_MIN_H = 1.2
-local LEFTOVER_MAX_H = 6
+local LEFTOVER_SPREAD = 0.85
+local LEFTOVER_HEIGHT = 0.14
+local LEFTOVER_MIN_H = 0.8
+local LEFTOVER_MAX_H = 3.5
 local LEFTOVER_START = 0.15
 local LEFTOVER_GROW = COLLAPSE_TIME + 0.6
 local CARVE_OPTIONS = {
@@ -176,7 +176,7 @@ local function getState(building)
 		if c:IsA("BasePart") and c.Name:lower():find("leftover") then
 			local size, cf = c.Size, c.CFrame
 			local h = math.clamp(size.Y * LEFTOVER_HEIGHT, math.min(LEFTOVER_MIN_H, size.Y), LEFTOVER_MAX_H)
-			local bottom = math.max(cf.Position.Y - size.Y / 2, groundY - h * 0.1)
+			local bottom = math.max(cf.Position.Y - size.Y / 2, groundY - h * 0.1) - h * 0.3
 			table.insert(leftovers, {
 				part = c,
 				size = size,
