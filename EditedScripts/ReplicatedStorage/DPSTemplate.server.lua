@@ -166,7 +166,7 @@ task.spawn(function()
 				if char and char ~= attackerChar then
 					if not hitDebounce[char] then
 						local humanoid = char:FindFirstChildOfClass("Humanoid")
-						if humanoid and humanoid.Health > 0 then
+						if humanoid and humanoid.Health > 0 and not char:GetAttribute("SpawnShield") then
 							local hrp = char:FindFirstChild("HumanoidRootPart")
 							if hrp then
 								local attackerHumanoid = attackerChar and attackerChar:FindFirstChildOfClass("Humanoid")

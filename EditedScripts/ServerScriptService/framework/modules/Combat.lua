@@ -239,6 +239,7 @@ local function initCombat()
 				lastHealth[character] = newHealth
 				return
 			end
+			if character:GetAttribute("SpawnShield") then return end
 			if newHealth <= 0 then return end
 
 			local healthPercent = newHealth / humanoid.MaxHealth
@@ -476,6 +477,7 @@ local function initPulse()
 			local humanoid = current:FindFirstChildOfClass("Humanoid")
 			if humanoid then
 				if humanoid.Health <= 0 then return nil, nil end
+				if current:GetAttribute("SpawnShield") then return nil, nil end
 				return humanoid, Players:GetPlayerFromCharacter(current)
 			end
 			current = current.Parent
@@ -780,6 +782,7 @@ local function initAttackHandler()
 			local humanoid = model:FindFirstChildOfClass("Humanoid")
 			if humanoid then
 				if humanoid.Health <= 0 then return nil, nil end
+				if current:GetAttribute("SpawnShield") then return nil, nil end
 				return humanoid, Players:GetPlayerFromCharacter(model)
 			end
 			model = model.Parent
@@ -863,6 +866,7 @@ local function initAttackHandler()
 	end
 
 	local function registerHit(attacker, attackerChar, humanoid, damage, gcells, noKnockback)
+		if humanoid.Parent and humanoid.Parent:GetAttribute("SpawnShield") then return end
 		setCreator(humanoid, attacker)
 		humanoid:TakeDamage(damage)
 		if Knockback and not noKnockback then
@@ -1453,6 +1457,7 @@ local function initDPS()
 			if not humanoid or humanoid.Health <= 0 then return end
 			local attacker = findAttacker(part)
 			if attacker and attacker.Character == character then return end
+			if character:GetAttribute("SpawnShield") then return end
 			local cooldown = part:GetAttribute("Cooldown") or 0.5
 			local now = os.clock()
 			if cooldown > 0 and lastHit[character] and now - lastHit[character] < cooldown then return end
