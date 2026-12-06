@@ -1349,6 +1349,10 @@ local function initAttackHandler()
 
 			debounces[remote] = true
 
+			if char:GetAttribute("SpawnShield") then
+				char:SetAttribute("SpawnShieldBreak", true)
+			end
+
 			local args = table.pack(...)
 			local ok, err = pcall(function()
 				if attackType == "Melee" then

@@ -1,8 +1,9 @@
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
-local SHIELD_DURATION = 12
+local SHIELD_DURATION = 22
 local FADE_TIME = 2
+local BREAK_FADE_TIME = 1
 local START_FREQUENCY = 0.5
 local END_FREQUENCY = 10
 local BASE_FILL_TRANSPARENCY = 0.55
@@ -20,9 +21,11 @@ local function endShield(character)
 	if shield.renderConn then shield.renderConn:Disconnect() end
 	if shield.healthConn then shield.healthConn:Disconnect() end
 	if shield.ancestryConn then shield.ancestryConn:Disconnect() end
+	if shield.attackConn then shield.attackConn:Disconnect() end
 	if shield.highlight and shield.highlight.Parent then shield.highlight:Destroy() end
 	if character and character.Parent then
 		character:SetAttribute("SpawnShield", nil)
+		character:SetAttribute("SpawnShieldBreak", nil)
 	end
 end
 
@@ -50,6 +53,7 @@ local function startShield(character)
 	local shield = { highlight = highlight }
 	activeShields[character] = shield
 
+	character:SetAttribute("SpawnShieldBreak", nil)
 	character:SetAttribute("SpawnShield", true)
 
 	shield.healthConn = humanoid.HealthChanged:Connect(function(newHealth)
@@ -63,6 +67,23 @@ local function startShield(character)
 	shield.ancestryConn = character.AncestryChanged:Connect(function(_, parent)
 		if not parent then
 			endShield(character)
+		end
+	end)
+
+	local breakStart = nil
+	local function breakShield()
+		if breakStart then return end
+		breakStart = os.clock()
+		character:SetAttribute("SpawnShield", nil)
+		if shield.healthConn then
+			shield.healthConn:Disconnect()
+			shield.healthConn = nil
+		end
+	end
+
+	shield.attackConn = character:GetAttributeChangedSignal("SpawnShieldBreak"):Connect(function()
+		if character:GetAttribute("SpawnShieldBreak") then
+			breakShield()
 		end
 	end)
 
@@ -87,6 +108,11 @@ local function startShield(character)
 			return
 		end
 
+		if breakStart and now - breakStart >= BREAK_FADE_TIME then
+			endShield(character)
+			return
+		end
+
 		if not highlight.Parent then
 			highlight.Adornee = character
 			highlight.Parent = character
@@ -105,11 +131,18 @@ local function startShield(character)
 		local flicker = FLICKER_DEPTH * progress * (1 - wave)
 		local fillTransparency = BASE_FILL_TRANSPARENCY + flicker
 		local outlineTransparency = BASE_OUTLINE_TRANSPARENCY + flicker * 0.6
-		if elapsed > shieldBodyTime then
-			local fade = math.clamp((elapsed - shieldBodyTime) / FADE_TIME, 0, 1)
+
+		local fade = 0
+		if breakStart then
+			fade = math.clamp((now - breakStart) / BREAK_FADE_TIME, 0, 1)
+		elseif elapsed > shieldBodyTime then
+			fade = math.clamp((elapsed - shieldBodyTime) / FADE_TIME, 0, 1)
+		end
+		if fade > 0 then
 			fillTransparency = fillTransparency + (1 - fillTransparency) * fade
 			outlineTransparency = outlineTransparency + (1 - outlineTransparency) * fade
 		end
+
 		highlight.FillTransparency = math.clamp(fillTransparency, 0, 1)
 		highlight.OutlineTransparency = math.clamp(outlineTransparency, 0, 1)
 	end)
