@@ -17,8 +17,7 @@ local DARK = Color3.new(0, 0, 0)
 local CARVE_DISTANCE = 260
 local SMOKE_DISTANCE = 450
 local MAX_CARVES = 14
-local MAX_CHUNKS = 130
-local CHUNK_LIFE = 7
+local MAX_CHUNKS = 600
 local CHUNK_FADE = 1.5
 local TUNNEL_DISTANCE = 900
 local FRACTURE_DISTANCE = 900
@@ -44,7 +43,8 @@ local PIECE_OPTIONS = {
 	FluidFidelity = Enum.FluidFidelity.Automatic,
 	SplitApart = true,
 }
-local carving, chunkCount, smokeCount, fracturing = 0, 0, 0, 0
+local carving, smokeCount, fracturing = 0, 0, 0
+local chunkQueue = {}
 
 -- Explosion sprite, values copied from the reference pull (ref/particles/Workspace.json ->
 -- Workspace/Part/ParticleEmitter). EXPLOSION_SIZE is that emitter's Size, scaled per building.
@@ -183,6 +183,7 @@ local function getState(building)
 		offset = CFrame.new(),
 		carves = 0,
 		tunnels = 0,
+		chunks = {},
 		decals = {},
 		lastCarve = 0,
 		lastBoom = 0,
@@ -731,12 +732,25 @@ local function removedPieces(proxy, cutters, specs, i)
 	return result
 end
 
-local function spawnChunk(s, piece, velocity, spin, ignore)
-	if chunkCount >= MAX_CHUNKS then
-		piece:Destroy()
-		return false
+local function fadeChunk(piece)
+	if not piece.Parent then return end
+	piece.Anchored, piece.CanCollide = true, false
+	TweenService:Create(piece, TweenInfo.new(CHUNK_FADE), { Transparency = 1 }):Play()
+	Debris:AddItem(piece, CHUNK_FADE)
+end
+
+local function clearChunks(s)
+	for _, piece in s.chunks do
+		local i = table.find(chunkQueue, piece)
+		if i then
+			table.remove(chunkQueue, i)
+			fadeChunk(piece)
+		end
 	end
-	chunkCount += 1
+	table.clear(s.chunks)
+end
+
+local function spawnChunk(s, piece, velocity, spin, ignore)
 	piece.Name = "CollapseChunk"
 	piece.Anchored, piece.CanCollide, piece.CanQuery, piece.CanTouch = false, true, false, false
 	pcall(function() piece.CollisionGroup = DEBRIS_GROUP end)
@@ -748,15 +762,11 @@ local function spawnChunk(s, piece, velocity, spin, ignore)
 	piece.Parent = Workspace
 	piece.AssemblyLinearVelocity = velocity
 	piece.AssemblyAngularVelocity = spin
-	task.delay(CHUNK_LIFE - CHUNK_FADE, function()
-		if piece.Parent then
-			TweenService:Create(piece, TweenInfo.new(CHUNK_FADE), { Transparency = 1 }):Play()
-		end
-	end)
-	task.delay(CHUNK_LIFE, function()
-		chunkCount -= 1
-		piece:Destroy()
-	end)
+	table.insert(s.chunks, piece)
+	table.insert(chunkQueue, piece)
+	while #chunkQueue > MAX_CHUNKS do
+		fadeChunk(table.remove(chunkQueue, 1))
+	end
 	return true
 end
 
@@ -1266,6 +1276,7 @@ handlers.Respawn = function(building)
 	if not s then return end
 	s.epoch += 1
 	s.dustToken += 1
+	clearChunks(s)
 	restoreCarves(s)
 	setLeftovers(s, "original")
 	setPose(s, 0, 0, 0)
