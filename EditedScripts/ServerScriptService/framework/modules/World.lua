@@ -892,8 +892,8 @@ local function initBuilding()
 		task.spawn(function()
 			while blast.Parent and blast:GetAttribute("BlastActive") do
 				local pos, r = blast.Position, maxAxis(blast)
-				for _, refs in liveRefs() do
-					if (pos - refs.pos).Magnitude <= r + refs.radius then
+				for building, refs in buildingRefs do
+					if not destroyed[building] and refs.base and refs.base.Parent and (pos - refs.pos).Magnitude <= r + refs.radius then
 						playHitSound(refs.base)
 						refs.HP.Value = 0
 						refs.onDestroyed()
@@ -979,9 +979,9 @@ local function initBuilding()
 		task.spawn(function()
 			while hitbox.Parent do
 				local pos, r = hitbox.Position, maxAxis(hitbox)
-				for building, refs in liveRefs() do
+				for building, refs in buildingRefs do
 					local set = touchingParts[building]
-					if set then
+					if set and not destroyed[building] and refs.base and refs.base.Parent then
 						if beamReaches(hitbox, pos, r, refs) then
 							if not set[hitbox] then
 								set[hitbox] = true
