@@ -526,6 +526,14 @@ local function explosionFX(pos, scale)
 	local cam = Workspace.CurrentCamera
 	if not cam or (cam.CFrame.Position - pos).Magnitude > EXPLOSION_DISTANCE then return end
 	explosionCount += 1
+	local shockwave = Instance.new("Explosion")
+	shockwave.BlastPressure = 0
+	shockwave.BlastRadius = math.clamp(EXPLOSION_SIZE * scale * 0.5, 4, 60)
+	shockwave.DestroyJointRadiusPercent = 0
+	shockwave.ExplosionType = Enum.ExplosionType.NoCraters
+	shockwave.Position = pos
+	shockwave.Parent = Workspace
+	Debris:AddItem(shockwave, 2)
 	local att = Instance.new("Attachment")
 	att.Parent = Workspace.Terrain
 	att.WorldPosition = pos
