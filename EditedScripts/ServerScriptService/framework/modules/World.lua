@@ -805,12 +805,12 @@ local function initBuilding()
 	local DAMAGE_KEYWORDS = { "hitbox", "beam", "blast", "firebomb" }
 	local MELEE_BUILDING_DAMAGE = 20
 	local MELEE_BUILDING_TICK = 0.5
-	local BEAM_INITIAL_DAMAGE = 50
-	local BEAM_BUILDING_DAMAGE = 25
+	local BEAM_INITIAL_DAMAGE = 35
+	local BEAM_BUILDING_DAMAGE = 17
 	local BEAM_BUILDING_TICK = 0.2
-	local BEAM_COLLAPSE_DELAY = 0.9
+	local BEAM_COLLAPSE_DELAY = 1.3
 	local TUNNEL_COOLDOWN = 0.35
-	local TUNNEL_MOVE = 8
+	local TUNNEL_MOVE = 6
 
 	local function isValidDamager(name)
 		name = name:lower()
@@ -1055,6 +1055,7 @@ local function initBuilding()
 		local lastCarve = 0
 		local lastTunnel, lastTunnelAt = 0, nil
 		local doomed = false
+		local pierceHits = 0
 		local cycle = 0
 		HP.Value = 100
 		touchingParts[building] = {}
@@ -1065,6 +1066,7 @@ local function initBuilding()
 			HP.Value = 100
 			halfTriggered = false
 			doomed = false
+			pierceHits = 0
 			cycle += 1
 			lastTunnel, lastTunnelAt = 0, nil
 			for _, l in leftovers do l.Transparency, l.CanCollide = 1, false end
@@ -1140,7 +1142,8 @@ local function initBuilding()
 			local pierced = isBeam and exitPos ~= nil
 			if pierced then
 				tunnel(hitPos, exitPos)
-				doom()
+				pierceHits += 1
+				if pierceHits >= 6 or HP.Value <= 30 then doom() end
 				if HP.Value <= 1 then return false end
 				HP.Value = math.max(HP.Value - amount, 1)
 			else

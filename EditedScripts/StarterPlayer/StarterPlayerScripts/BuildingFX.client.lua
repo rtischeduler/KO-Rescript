@@ -26,7 +26,7 @@ local SHOCKWAVE_GAP = 1.2
 local CHUNK_FADE = 1.5
 local TUNNEL_DISTANCE = 900
 local FRACTURE_DISTANCE = 900
-local MAX_TUNNELS = 2
+local MAX_TUNNELS = 4
 local MAX_FRACTURES = 3
 local MAX_SMOKE = 6
 local CARVE_COOLDOWN = 0.35
@@ -246,6 +246,8 @@ local function getState(building)
 		holeSmoke = {},
 		scarred = false,
 		collapsing = false,
+		caveAmt = 0,
+		caveDrop = 0,
 	}
 	states[building] = s
 	return s
@@ -291,7 +293,16 @@ local function apply(s, sx, sy, sz, rx, rz)
 	local offset = CFrame.new(sx, sy - pose.sink, sz) * CFrame.new(s.pivot) * rot * CFrame.new(-s.pivot)
 	s.offset = offset
 	local cframes, origCFs = s.cframes, s.origCFs
-	for i = 1, #s.parts do cframes[i] = offset * origCFs[i] end
+	local caveY, caveAmt = s.caveY, s.caveAmt
+	if caveY and caveAmt > 0 then
+		local drop = CFrame.new(0, -caveAmt * s.caveDrop, 0)
+		for i = 1, #s.parts do
+			local o = origCFs[i]
+			cframes[i] = o.Position.Y > caveY and drop * offset * o or offset * o
+		end
+	else
+		for i = 1, #s.parts do cframes[i] = offset * origCFs[i] end
+	end
 	pcall(Workspace.BulkMoveTo, Workspace, s.parts, cframes, Enum.BulkMoveMode.FireCFrameChanged)
 end
 
@@ -318,6 +329,13 @@ local function step(s, now)
 			amp += jolt.amp * (1 - jp) ^ 2
 		end
 	end
+	local cave = s.caveAnim
+	if cave then
+		local cp = math.clamp((now - cave.t0) / cave.dur, 0, 1)
+		s.caveAmt = cp ^ 1.6
+		amp += 1.2 * math.sin(math.pi * cp)
+		if cp >= 1 then s.caveAnim = nil end
+	end
 	local sx, sy, sz, rx, rz = 0, 0, 0, 0, 0
 	if amp > 0.001 then
 		local t = now * 24
@@ -330,7 +348,7 @@ local function step(s, now)
 		rz = math.noise(t, seed, 40.5) * 0.012 * amp * SHAKE
 	end
 	apply(s, sx, sy, sz, rx, rz)
-	return s.anim ~= nil or s.jolt ~= nil
+	return s.anim ~= nil or s.jolt ~= nil or s.caveAnim ~= nil
 end
 
 local function onHeartbeat()
@@ -1088,7 +1106,7 @@ local function tunnelSpecs(s, entry, exit)
 	local up = math.abs(u.Y) > 0.98 and Vector3.xAxis or Vector3.yAxis
 	local side = u:Cross(up).Unit
 	local cross = math.min(extentAlong(s, side), extentAlong(s, side:Cross(u).Unit))
-	local r = math.clamp(cross * 0.22, 1.2, 12)
+	local r = math.clamp(cross * 0.27, 1.4, 14)
 	a -= u * r
 	b += u * r
 	local length = (b - a).Magnitude
@@ -1374,6 +1392,9 @@ end
 handlers.Tunnel = function(building, entry, exit)
 	local s = getState(building)
 	if not s or typeof(entry) ~= "Vector3" or typeof(exit) ~= "Vector3" then return end
+	local span = s.topY - s.pivot.Y
+	local mid = math.clamp((entry.Y + exit.Y) / 2, s.pivot.Y + span * 0.3, s.topY - span * 0.15)
+	s.caveY = s.caveY and math.min(s.caveY, mid) or mid
 	if canExplode(s) then
 		explosionFX(entry, explosionScale(s) * 0.7)
 		explosionFX(exit, explosionScale(s) * 0.9)
@@ -1438,6 +1459,13 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 		ripBuilding(s, 2)
 		startAnim(s, s.base.Size.Y * STUB_SINK, angle * STUB_TILT * math.cos(direction), angle * STUB_TILT * math.sin(direction), COLLAPSE_TIME, 1.2, easeCollapse, easeTilt)
 		collapseDust(s, COLLAPSE_TIME, 1)
+		if byBeam then
+			s.caveY = s.caveY or (s.pivot.Y + (s.topY - s.pivot.Y) * 0.55)
+			s.caveDrop = (s.topY - s.caveY) * 0.85
+			s.caveAmt = 0
+			s.caveAnim = { t0 = os.clock(), dur = COLLAPSE_TIME * 0.7 }
+			activate(s)
+		end
 		collapseExplosions(s, COLLAPSE_TIME, 32, epoch, 1)
 		crumbleBuilding(s, epoch, COLLAPSE_TIME)
 		task.delay(COLLAPSE_TIME + 0.3, function()
@@ -1459,6 +1487,7 @@ handlers.Respawn = function(building)
 	clearHoleSmoke(s)
 	s.scarred = false
 	s.collapsing = false
+	s.caveY, s.caveAmt, s.caveDrop, s.caveAnim = nil, 0, 0, nil
 	restoreCarves(s)
 	setLeftovers(s, "original")
 	setPose(s, 0, 0, 0)
