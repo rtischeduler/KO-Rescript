@@ -1083,7 +1083,7 @@ local function initBuilding()
 			if destroyed[building] then return end
 			destroyed[building] = true
 
-			for _, p in parts do p.Material, p.CanCollide = Enum.Material.CorrodedMetal, false end
+			for _, p in parts do p.CanCollide = false end
 
 			local direction = math.random() * math.pi * 2
 			local angle = math.rad(rand(10, 22))
@@ -1108,7 +1108,6 @@ local function initBuilding()
 
 		local function halfCollapse()
 			halfTriggered = true
-			for _, p in parts do p.Material = Enum.Material.CorrodedMetal end
 			local fraction = rand(0.25, 0.75)
 			local angle = math.rad(rand(3, 8))
 			local direction = math.random() * math.pi * 2

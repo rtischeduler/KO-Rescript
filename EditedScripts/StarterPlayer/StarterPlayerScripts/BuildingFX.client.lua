@@ -88,13 +88,13 @@ local replaced = setmetatable({}, { __mode = "k" })
 local SFX_COLLAPSE = "rbxassetid://127181227297856"
 local SFX_BUILDING_HITS = { "rbxassetid://138817960173178", "rbxassetid://104781713803672", "rbxassetid://9116546325" }
 local SFX_BEAM_DESTROY = "rbxassetid://107951013957044"
-local SFX_BEAM_DESTROY_VOLUME = 1
+local SFX_BEAM_DESTROY_VOLUME = 10
 local PITCH_VARIANCE_COLLAPSE = 0.08 -- collapse sound plays at 1 +/- this
 local PITCH_VARIANCE_BEAM_DESTROY = 0.12
 local SFX_FLICKER = "rbxassetid://5948753051"
-local SFX_COLLAPSE_VOLUME = 1
-local SFX_HIT_VOLUME = 0.8
-local SFX_FLICKER_VOLUME = 0.2
+local SFX_COLLAPSE_VOLUME = 10
+local SFX_HIT_VOLUME = 10
+local SFX_FLICKER_VOLUME = 10
 
 local remote = ReplicatedStorage:WaitForChild("BuildingFX")
 
@@ -136,6 +136,7 @@ local function playHitSound(base)
 	local template = remote:FindFirstChild("HitSound")
 	if template and template:IsA("Sound") then
 		local s = template:Clone()
+		s.Volume = 10
 		s.Parent = base
 		s:Play()
 		Debris:AddItem(s, 5)
@@ -1416,6 +1417,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if useBaseSound and sound and soundReady("base") then
+		sound.Volume = 10
 		sound.PlaybackSpeed = pitchVar(PITCH_VARIANCE_COLLAPSE)
 		sound:Play()
 	elseif nearCamera(s.pivot) then
