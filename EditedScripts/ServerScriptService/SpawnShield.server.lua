@@ -1,27 +1,17 @@
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
-local Workspace = game:GetService("Workspace")
 
 local SHIELD_DURATION = 6
 local FADE_TIME = 1.2
 local START_FREQUENCY = 0.5
 local END_FREQUENCY = 10
-local BASE_TRANSPARENCY = 0.45
-local FLICKER_DEPTH = 0.3
+local BASE_FILL_TRANSPARENCY = 0.55
+local BASE_OUTLINE_TRANSPARENCY = 0.1
+local FLICKER_DEPTH = 0.35
 local WHITE = Color3.fromRGB(255, 255, 255)
 local SOFT_ORANGE = Color3.fromRGB(255, 190, 130)
 
 local activeShields = setmetatable({}, { __mode = "k" })
-
-local function getBounds(character)
-	local ok, cf, size = pcall(function()
-		return character:GetBoundingBox()
-	end)
-	if ok and cf and size then
-		return cf, size
-	end
-	return nil, nil
-end
 
 local function endShield(character)
 	local shield = activeShields[character]
@@ -30,7 +20,7 @@ local function endShield(character)
 	if shield.renderConn then shield.renderConn:Disconnect() end
 	if shield.healthConn then shield.healthConn:Disconnect() end
 	if shield.ancestryConn then shield.ancestryConn:Disconnect() end
-	if shield.part and shield.part.Parent then shield.part:Destroy() end
+	if shield.highlight and shield.highlight.Parent then shield.highlight:Destroy() end
 	if character and character.Parent then
 		character:SetAttribute("SpawnShield", nil)
 	end
@@ -46,32 +36,18 @@ local function startShield(character)
 	if not humanoid or not root or not character.Parent then return end
 	if humanoid.Health <= 0 then return end
 
-	local part = Instance.new("Part")
-	part.Name = "SpawnShield"
-	part.Shape = Enum.PartType.Ball
-	part.Material = Enum.Material.ForceField
-	part.Color = WHITE
-	part.Transparency = BASE_TRANSPARENCY
-	part.Anchored = true
-	part.CanCollide = false
-	part.CanTouch = false
-	part.CanQuery = false
-	part.CastShadow = false
-	part.Massless = true
-
-	local cf, size = getBounds(character)
-	if cf and size then
-		local diameter = math.max(size.Magnitude * 1.05, 6)
-		part.Size = Vector3.new(diameter, diameter, diameter)
-		part.CFrame = cf
-	else
-		part.Size = Vector3.new(12, 12, 12)
-		part.CFrame = root.CFrame
-	end
-	part.Parent = Workspace
+	local highlight = Instance.new("Highlight")
+	highlight.Name = "SpawnShieldHighlight"
+	highlight.Adornee = character
+	highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+	highlight.FillColor = WHITE
+	highlight.OutlineColor = WHITE
+	highlight.FillTransparency = BASE_FILL_TRANSPARENCY
+	highlight.OutlineTransparency = BASE_OUTLINE_TRANSPARENCY
+	highlight.Parent = character
 
 	local lastHealth = humanoid.Health
-	local shield = { part = part }
+	local shield = { highlight = highlight }
 	activeShields[character] = shield
 
 	character:SetAttribute("SpawnShield", true)
@@ -111,29 +87,30 @@ local function startShield(character)
 			return
 		end
 
+		if not highlight.Parent then
+			highlight.Adornee = character
+			highlight.Parent = character
+		end
+
 		local progress = math.clamp(elapsed / shieldBodyTime, 0, 1)
 		local frequency = START_FREQUENCY + (END_FREQUENCY - START_FREQUENCY) * progress * progress
 		phase += dt * frequency * math.pi * 2
 
 		local wave = (math.sin(phase) + 1) / 2
-		part.Color = WHITE:Lerp(SOFT_ORANGE, wave)
+		local color = WHITE:Lerp(SOFT_ORANGE, wave)
+		highlight.FillColor = color
+		highlight.OutlineColor = WHITE:Lerp(SOFT_ORANGE, 1 - wave)
 
 		local flicker = FLICKER_DEPTH * progress * (1 - wave)
-		local transparency = BASE_TRANSPARENCY + flicker
+		local fillTransparency = BASE_FILL_TRANSPARENCY + flicker
+		local outlineTransparency = BASE_OUTLINE_TRANSPARENCY + flicker * 0.6
 		if elapsed > shieldBodyTime then
-			local fade = (elapsed - shieldBodyTime) / FADE_TIME
-			transparency = transparency + (1 - transparency) * math.clamp(fade, 0, 1)
+			local fade = math.clamp((elapsed - shieldBodyTime) / FADE_TIME, 0, 1)
+			fillTransparency = fillTransparency + (1 - fillTransparency) * fade
+			outlineTransparency = outlineTransparency + (1 - outlineTransparency) * fade
 		end
-		part.Transparency = transparency
-
-		local boundsCF, boundsSize = getBounds(character)
-		if boundsCF and boundsSize then
-			local diameter = math.max(boundsSize.Magnitude * 1.05, 6)
-			part.Size = Vector3.new(diameter, diameter, diameter)
-			part.CFrame = boundsCF
-		else
-			part.CFrame = root.CFrame
-		end
+		highlight.FillTransparency = math.clamp(fillTransparency, 0, 1)
+		highlight.OutlineTransparency = math.clamp(outlineTransparency, 0, 1)
 	end)
 end
 

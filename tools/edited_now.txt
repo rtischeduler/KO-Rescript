@@ -1,2 +1,5 @@
 ServerScriptService/framework/modules/Data.lua
 ServerScriptService/Server/Services/CandyService.lua
+ServerScriptService/framework/modules/Combat.lua
+ReplicatedStorage/DPSTemplate.server.lua
+ServerScriptService/SpawnShield.server.lua
