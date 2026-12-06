@@ -239,7 +239,10 @@ local function initCombat()
 				lastHealth[character] = newHealth
 				return
 			end
-			if character:GetAttribute("SpawnShield") then return end
+			if character:GetAttribute("SpawnShield") then
+				lastHealth[character] = newHealth
+				return
+			end
 			if newHealth <= 0 then return end
 
 			local healthPercent = newHealth / humanoid.MaxHealth

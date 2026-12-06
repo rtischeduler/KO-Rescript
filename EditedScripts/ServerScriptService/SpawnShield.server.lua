@@ -1,7 +1,7 @@
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 
-local SHIELD_DURATION = 22
+local SHIELD_DURATION = 15
 local FADE_TIME = 2
 local BREAK_FADE_TIME = 1
 local START_FREQUENCY = 0.5
@@ -49,6 +49,10 @@ local function startShield(character)
 	highlight.OutlineTransparency = BASE_OUTLINE_TRANSPARENCY
 	highlight.Parent = character
 
+	if activeShields[character] then
+		endShield(character)
+	end
+
 	local lastHealth = humanoid.Health
 	local shield = { highlight = highlight }
 	activeShields[character] = shield
@@ -57,6 +61,10 @@ local function startShield(character)
 	character:SetAttribute("SpawnShield", true)
 
 	shield.healthConn = humanoid.HealthChanged:Connect(function(newHealth)
+		if not character:GetAttribute("SpawnShield") or activeShields[character] ~= shield then
+			lastHealth = newHealth
+			return
+		end
 		if newHealth < lastHealth then
 			humanoid.Health = lastHealth
 		else
@@ -148,8 +156,15 @@ local function startShield(character)
 	end)
 end
 
+local starting = setmetatable({}, { __mode = "k" })
+
 local function onCharacterAdded(character)
-	task.spawn(startShield, character)
+	if starting[character] or activeShields[character] then return end
+	starting[character] = true
+	task.spawn(function()
+		startShield(character)
+		starting[character] = nil
+	end)
 end
 
 local function onPlayerAdded(player)
