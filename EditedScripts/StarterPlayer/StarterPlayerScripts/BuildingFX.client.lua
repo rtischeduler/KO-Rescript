@@ -48,7 +48,15 @@ local PIECE_OPTIONS = {
 	FluidFidelity = Enum.FluidFidelity.Automatic,
 	SplitApart = true,
 }
-local carving, smokeCount, fracturing = 0, 0, 0
+local SCAR_HOLES = 4
+local SCAR_STEP = 0.35
+local HOLE_SMOKE_PER_BUILDING = 6
+local MAX_HOLE_SMOKE = 24
+local GLOBAL_WIND = Vector3.new(9, 0, 4)
+local carving, smokeCount, fracturing, holeSmokeCount = 0, 0, 0, 0
+pcall(function()
+	if Workspace.GlobalWind.Magnitude < 0.1 then Workspace.GlobalWind = GLOBAL_WIND end
+end)
 local chunkQueue = {}
 local lastSound = {}
 local lastShockwave = 0
@@ -231,6 +239,8 @@ local function getState(building)
 		jolt = nil,
 		seed = math.random() * 1000,
 		epoch = 0,
+		holeSmoke = {},
+		scarred = false,
 	}
 	states[building] = s
 	return s
@@ -372,6 +382,7 @@ local function dust(s, count, sources)
 		att.Parent = Workspace.Terrain
 		att.WorldPosition = s.pivot + Vector3.new(rand(-s.footW / 2, s.footW / 2) * 0.8, 0.5, rand(-s.footD / 2, s.footD / 2) * 0.8)
 		local e = Instance.new("ParticleEmitter")
+		e.WindAffectsDrag = true
 		e.Texture = "rbxasset://textures/particles/smoke_main.dds"
 		e.Rate = 0
 		e.Lifetime = NumberRange.new(2, 4)
@@ -400,6 +411,7 @@ end
 
 local function newSpreadEmitter(scale)
 	local e = Instance.new("ParticleEmitter")
+	e.WindAffectsDrag = true
 	e.Texture = DUST_TEXTURE
 	e.Rate = 0
 	e.Lifetime = NumberRange.new(2.5, 4.5)
@@ -425,6 +437,7 @@ end
 
 local function newBillowEmitter(scale)
 	local e = Instance.new("ParticleEmitter")
+	e.WindAffectsDrag = true
 	e.Texture = DUST_TEXTURE
 	e.Rate = 0
 	e.Lifetime = NumberRange.new(3, 5)
@@ -518,6 +531,7 @@ local function smokePuff(pos, scale, duration, rate, cap)
 	att.Parent = Workspace.Terrain
 	att.WorldPosition = pos
 	local e = Instance.new("ParticleEmitter")
+	e.WindAffectsDrag = true
 	e.Texture = DUST_TEXTURE
 	e.Rate = rate
 	e.Lifetime = NumberRange.new(2, 3.5)
@@ -547,6 +561,47 @@ local function smokePuff(pos, scale, duration, rate, cap)
 	end)
 end
 
+local function clearHoleSmoke(s)
+	for _, att in s.holeSmoke do
+		if att.Parent then att:Destroy() end
+		holeSmokeCount -= 1
+	end
+	table.clear(s.holeSmoke)
+end
+
+local function holeSmoke(s, pos, scale)
+	if #s.holeSmoke >= HOLE_SMOKE_PER_BUILDING or holeSmokeCount >= MAX_HOLE_SMOKE then return end
+	holeSmokeCount += 1
+	local att = Instance.new("Attachment")
+	att.Parent = Workspace.Terrain
+	att.WorldPosition = pos
+	local e = Instance.new("ParticleEmitter")
+	e.WindAffectsDrag = true
+	e.Texture = DUST_TEXTURE
+	e.Rate = 7
+	e.Lifetime = NumberRange.new(4, 7)
+	e.Speed = NumberRange.new(4, 9)
+	e.SpreadAngle = Vector2.new(18, 18)
+	e.EmissionDirection = Enum.NormalId.Top
+	e.Rotation = NumberRange.new(0, 360)
+	e.RotSpeed = NumberRange.new(-20, 20)
+	e.Drag = 1.2
+	e.Acceleration = Vector3.new(0, 3, 0)
+	e.LightEmission = 0
+	e.Color = ColorSequence.new(Color3.fromRGB(70, 68, 66), Color3.fromRGB(38, 38, 38))
+	e.Size = NumberSequence.new({
+		NumberSequenceKeypoint.new(0, scale * 0.6),
+		NumberSequenceKeypoint.new(1, scale * 3.2),
+	})
+	e.Transparency = NumberSequence.new({
+		NumberSequenceKeypoint.new(0, 0.45),
+		NumberSequenceKeypoint.new(0.6, 0.75),
+		NumberSequenceKeypoint.new(1, 1),
+	})
+	e.Parent = att
+	table.insert(s.holeSmoke, att)
+end
+
 -- One explosion sprite at pos. scale 1 = the reference's full 30 stud size.
 local function explosionFX(pos, scale)
 	if explosionCount >= MAX_EXPLOSIONS then return end
@@ -568,6 +623,7 @@ local function explosionFX(pos, scale)
 	att.Parent = Workspace.Terrain
 	att.WorldPosition = pos
 	local e = Instance.new("ParticleEmitter")
+	e.WindAffectsDrag = true
 	e.Texture = EXPLOSION_TEXTURE
 	e.Enabled = false
 	e.Rate = 0
@@ -589,7 +645,7 @@ local function explosionFX(pos, scale)
 	e.Squash = NumberSequence.new(0)
 	e.TimeScale = 1
 	e.VelocityInheritance = 0
-	e.WindAffectsDrag = false
+	e.WindAffectsDrag = true
 	e.ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume
 	e.ShapeInOut = Enum.ParticleEmitterShapeInOut.Outward
 	e.ShapePartial = 1
@@ -654,6 +710,19 @@ local function makeSpecs(s, hitPos, mode, frac)
 		return Vector3.new(rand(-h.X, h.X), rand(-h.Y * 0.6, h.Y), rand(-h.Z, h.Z))
 	end
 	local specs = {}
+	if mode == "scar" then
+		local r = math.min(math.clamp(math.min(size.X, size.Z) * 0.3, 4, 18), math.max(size.X, size.Z) * 0.2)
+		for _ = 1, 2 do
+			local lp, normal = surfacePoint(h, randomLocal())
+			lp = Vector3.new(lp.X, rand(-h.Y * 0.55, h.Y * 0.9), lp.Z)
+			table.insert(specs, {
+				cf = cf * CFrame.new(lp - normal * r * 0.35) * CFrame.Angles(rand(0, 6), rand(0, 6), rand(0, 6)),
+				size = Vector3.new(r * rand(1.2, 2.2), r * rand(1.2, 2.2), r * rand(1.2, 2.2)),
+				out = cf:VectorToWorldSpace(normal),
+			})
+		end
+		return specs
+	end
 	if mode == "final" then
 		local r = math.min(math.clamp(math.min(size.X, size.Z) * 0.36, 5, 24), math.max(size.X, size.Z) * 0.18)
 		local y = h.Y * 0.85 - frac * h.Y * 1.5
@@ -918,7 +987,7 @@ end
 
 local function carve(s, hitPos, mode, frac)
 	if carveDisabled then return end
-	local final = mode == "final"
+	local final = mode == "final" or mode == "scar"
 	local beam = mode == "beam"
 	if not final then
 		if s.carving or carving >= 1 or s.carves >= MAX_CARVES then return end
@@ -926,7 +995,7 @@ local function carve(s, hitPos, mode, frac)
 		if s.building:GetAttribute("FXState") == "Destroyed" then return end
 	end
 	local cam = Workspace.CurrentCamera
-	if not cam or (cam.CFrame.Position - s.basePos).Magnitude > CARVE_DISTANCE then return end
+	if not cam or (cam.CFrame.Position - s.basePos).Magnitude > (final and FRACTURE_DISTANCE or CARVE_DISTANCE) then return end
 
 	s.lastCarve = os.clock()
 	local epoch = s.epoch
@@ -959,7 +1028,11 @@ local function carve(s, hitPos, mode, frac)
 		local smokeOk = (cam.CFrame.Position - s.basePos).Magnitude <= SMOKE_DISTANCE
 		local smokeCap = final and MAX_SMOKE + 8 or MAX_SMOKE
 		for _, sp in specs do
-			if smokeOk then
+			if mode == "scar" then
+				local at = (s.offset * sp.cf).Position
+				holeSmoke(s, at + sp.out * 1.5, s.dustScale * 0.6)
+				explosionFX(at, explosionScale(s) * 0.6)
+			elseif smokeOk then
 				smokePuff((s.offset * sp.cf).Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 4 or beam and 5 or 2.5, final and 28 or beam and 30 or 12, smokeCap)
 			end
 		end
@@ -1221,6 +1294,17 @@ local function flickerWindow(window, duration, litColor, material, color)
 	end)
 end
 
+local function scarBuilding(s, epoch)
+	task.spawn(function()
+		for _ = 1, SCAR_HOLES do
+			if s.epoch ~= epoch or not s.base.Parent then return end
+			carve(s, nil, "scar", 0)
+			task.wait(SCAR_STEP)
+		end
+		s.scarred = true
+	end)
+end
+
 local handlers = {}
 
 handlers.Sound = function(building)
@@ -1277,7 +1361,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 	s.epoch += 1
 	local epoch = s.epoch
 	corrodeCarved(s)
-	setLeftovers(s, "start")
+	setLeftovers(s, "original")
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
 	if useBaseSound and sound and soundReady("base") then
@@ -1290,61 +1374,14 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 		playOneShot(s.base, SFX_BEAM_DESTROY, SFX_BEAM_DESTROY_VOLUME, 12, pitchVar(PITCH_VARIANCE_BEAM_DESTROY))
 	end
 
-	local pose = s.pose
-	startAnim(s, pose.sink, pose.tx, pose.tz, RUMBLE_TIME, 2.6, easeLinear)
-	dust(s, 20, 2)
+	startAnim(s, s.pose.sink, s.pose.tx, s.pose.tz, RUMBLE_TIME + 0.6, 2.6, easeLinear)
+	dust(s, 30, 3)
 	explosionFX(buildingPoint(s, rand(0.3, 0.9)), explosionScale(s) * 0.5)
 
-	local cells, preparing = nil, false
-	local cam = Workspace.CurrentCamera
-	if not carveDisabled and s.base:IsA("PartOperation") and fracturing < MAX_FRACTURES
-		and cam and (cam.CFrame.Position - s.basePos).Magnitude <= FRACTURE_DISTANCE then
-		preparing = true
-		fracturing += 1
-		task.spawn(function()
-			local deadline = os.clock() + 1.5
-			while s.carving and os.clock() < deadline do task.wait() end
-			if not s.carving and s.epoch == epoch then
-				s.carving = true
-				local ok, result = pcall(prepareFracture, s, epoch)
-				s.carving = false
-				if ok then cells = result else warn("[BuildingFX] fracture failed: " .. tostring(result)) end
-			end
-			fracturing -= 1
-			preparing = false
-		end)
-	end
-
 	task.delay(RUMBLE_TIME, function()
-		local deadline = os.clock() + 3
-		while preparing and os.clock() < deadline do task.wait() end
 		if s.epoch ~= epoch or not s.base.Parent then return end
-		spreadLeftovers(s)
-		dust(s, 35, 4)
-		collapseDust(s, COLLAPSE_TIME, 1)
-		collapseExplosions(s, COLLAPSE_TIME, 34, epoch, 1)
-		if cells then
-			setPose(s, s.pose.sink, s.pose.tx, s.pose.tz)
-			releaseFracture(s, cells, direction)
-		else
-			startAnim(s, s.base.Size.Y, angle * math.cos(direction), angle * math.sin(direction), COLLAPSE_TIME, 3.4, easeCollapse, easeTilt)
-			task.spawn(function()
-				local steps = 6
-				for i = 1, steps do
-					if s.epoch ~= epoch or not s.base.Parent then return end
-					carve(s, nil, "final", (i - 1) / (steps - 1))
-					task.wait(COLLAPSE_TIME / steps)
-				end
-			end)
-		end
-		task.delay(COLLAPSE_TIME, function()
-			if s.epoch ~= epoch or not s.base.Parent then return end
-			dust(s, 80, 5)
-			addJolt(s, 5, 0.9)
-			for _ = 1, 5 do
-				explosionFX(buildingPoint(s, rand(0, 0.25)), explosionScale(s) * rand(1, 1.3))
-			end
-		end)
+		dust(s, 40, 4)
+		scarBuilding(s, epoch)
 	end)
 end
 
@@ -1354,6 +1391,8 @@ handlers.Respawn = function(building)
 	s.epoch += 1
 	s.dustToken += 1
 	clearChunks(s)
+	clearHoleSmoke(s)
+	s.scarred = false
 	restoreCarves(s)
 	setLeftovers(s, "original")
 	setPose(s, 0, 0, 0)
@@ -1395,8 +1434,8 @@ local function snapToServerState(building)
 	local angle = building:GetAttribute("FXAng") or 0
 	local direction = building:GetAttribute("FXDir") or 0
 	local fraction = state == "Destroyed" and 1 or (building:GetAttribute("FXFrac") or 0.5)
-	setPose(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction))
-	if state == "Destroyed" then setLeftovers(s, "flat") end
+	if state ~= "Destroyed" then setPose(s, s.base.Size.Y * fraction, angle * math.cos(direction), angle * math.sin(direction)) end
+	if state == "Destroyed" then scarBuilding(s, s.epoch) end
 end
 
 local function track(inst)

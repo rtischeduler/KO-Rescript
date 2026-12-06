@@ -30,6 +30,7 @@ local function initBuildingRemote()
 		buildingRemote.Name = "BuildingFX"
 		buildingRemote.Parent = ReplicatedStorage
 	end
+	if workspace.GlobalWind.Magnitude < 0.1 then workspace.GlobalWind = Vector3.new(9, 0, 4) end
 end
 
 
@@ -1082,8 +1083,6 @@ local function initBuilding()
 
 			task.delay(RUMBLE_TIME, function()
 				if not base.Parent then return end
-				for _, l in leftovers do l.Transparency, l.CanCollide = 0, false end
-				setLeftoverEffects(true)
 
 				task.delay(COLLAPSE_TIME, function()
 					if not base.Parent then return end
