@@ -30,6 +30,7 @@ local function initBuildingRemote()
 		buildingRemote.Name = "BuildingFX"
 		buildingRemote.Parent = ReplicatedStorage
 	end
+	if workspace.GlobalWind.Magnitude < 0.1 then workspace.GlobalWind = Vector3.new(9, 0, 4) end
 end
 
 
@@ -84,11 +85,18 @@ local function maxAxis(part)
 end
 
 local function initDayNight()
-	local DAY_LENGTH_MIN = 30
+	local DAY_LENGTH_MIN = 24
+	local NIGHT_LENGTH_MIN = 6
+	local NIGHT_START = 1140
+	local NIGHT_END = 300
+	local NIGHT_CLOUD_WEATHER = 0.12
 	local WEATHER_FADE = 10
 	local START_MINUTES = 720
-	local timeRatio = (24 * 60) / (math.max(DAY_LENGTH_MIN, 1) * 60)
-	local t0 = os.clock()
+	local nightSpan = (1440 - NIGHT_START) + NIGHT_END
+	local dayRate = (1440 - nightSpan) / (DAY_LENGTH_MIN * 60)
+	local nightRate = nightSpan / (NIGHT_LENGTH_MIN * 60)
+	local gameMinutes = START_MINUTES
+	local lastTime = os.clock()
 
 	local DAY = {
 		Brightness = 3, Ambient = Color3.new(0.58, 0.54, 0.48),
@@ -108,7 +116,7 @@ local function initDayNight()
 		FogColor = Color3.new(0.18, 0.21, 0.3), FogEnd = 9000,
 		Density = 0.28, AtmColor = Color3.new(0.1, 0.1, 0.18), Haze = 1.3,
 		AtmDecay = Color3.new(0.35, 0.4, 0.55),
-		Cloud = Color3.new(0.12, 0.12, 0.16),
+		Cloud = Color3.new(0.045, 0.045, 0.065),
 	}
 	local RAIN = {
 		FogEndMul = 0.85, DensityAdd = 0.03, HazeAdd = 0.3,
@@ -184,7 +192,10 @@ local function initDayNight()
 		local atmosphere = Lighting:FindFirstChildOfClass("Atmosphere")
 		local clouds = workspace.Terrain:FindFirstChildOfClass("Clouds")
 
-		local minutes = forceNight and FORCED_NIGHT_MINUTES or (START_MINUTES + (os.clock() - t0) * timeRatio) % 1440
+		local isNight = gameMinutes >= NIGHT_START or gameMinutes < NIGHT_END
+		gameMinutes = (gameMinutes + (clock - lastTime) * (isNight and nightRate or dayRate)) % 1440
+		lastTime = clock
+		local minutes = forceNight and FORCED_NIGHT_MINUTES or gameMinutes
 		Lighting:SetMinutesAfterMidnight(minutes)
 		local t = forceNight and 0 or dayFactor(minutes)
 
@@ -213,7 +224,8 @@ local function initDayNight()
 		if wxTable and k > 0 then
 			fogColor = fogColor:Lerp(wxTable.FogColor, k)
 			atmColor = atmColor:Lerp(wxTable.AtmColor, k)
-			cloudColor = cloudColor:Lerp(wxTable.Cloud, k)
+			local wxShade = forceNight and 1 or lerp(NIGHT_CLOUD_WEATHER, 1, t)
+			cloudColor = cloudColor:Lerp(Color3.new():Lerp(wxTable.Cloud, wxShade), k)
 			fogEnd *= lerp(1, wxTable.FogEndMul, k)
 			density += wxTable.DensityAdd * k
 			haze += wxTable.HazeAdd * k
@@ -307,7 +319,11 @@ local function initWindowLights()
 		end
 	end)
 
+	local ruined = setmetatable({}, { __mode = "k" })
+	local ruinedWin = setmetatable({}, { __mode = "k" })
+
 	local function isDestroyed(building)
+		if ruined[building] then return true end
 		local base = building:FindFirstChild("BuildingBase")
 		return base and base:IsA("BasePart") and base.Material == Enum.Material.CorrodedMetal or false
 	end
@@ -370,6 +386,7 @@ local function initWindowLights()
 
 	local function setWindow(window, lit)
 		if not window.Parent then return end
+		if ruinedWin[window] then lit = false end
 		capture(window)
 		window.Material = Enum.Material.Neon
 		window.Color = lit and colorOf(window) or DARK
@@ -405,6 +422,7 @@ local function initWindowLights()
 
 	local function flickerWindow(window, duration, final)
 		if not window.Parent then return end
+		if final == "lit" and ruinedWin[window] then return end
 		capture(window)
 		local material, color = finalProps(window, final)
 		scheduleFinal(window, duration, material, color)
@@ -412,11 +430,11 @@ local function initWindowLights()
 	end
 
 	local function ensureLight(base)
-		if lights[base] or pending[base] or not base.Parent then return end
+		if lights[base] or pending[base] or not base.Parent or ruined[base.Parent] then return end
 		pending[base] = true
 		enqueue(function()
 			pending[base] = nil
-			if lights[base] or not base.Parent or not windowsOn then return end
+			if lights[base] or not base.Parent or not windowsOn or ruined[base.Parent] then return end
 			local l = Instance.new("PointLight")
 			l.Name = "BuildingGlowLight"
 			l.Color = buildingColor(base.Parent)
@@ -461,7 +479,7 @@ local function initWindowLights()
 		else
 			for i, w in shuffle(windows) do
 				if not step(math.random() * 0.3 + 0.8) then return end
-				flickerWindow(w, 0.3 + math.random() * 0.6, i <= 2 and "lit" or "dark")
+				flickerWindow(w, 0.3 + math.random() * 0.6, "dark")
 			end
 		end
 	end
@@ -559,11 +577,7 @@ local function initWindowLights()
 		for i, w in shuffle(list) do
 			local final
 			if ruined then
-				if windowsOn then
-					final = i <= 2 and "lit" or "dark"
-				else
-					final = i <= darkCount and "dark" or "restore"
-				end
+				final = "dark"
 			else
 				final = windowsOn and "lit" or "restore"
 			end
@@ -576,7 +590,19 @@ local function initWindowLights()
 		fireBuildingFX("Flicker", building, payload)
 	end
 
+	windowApi.ruinBuilding = function(building)
+		ruined[building] = true
+		for _, w in windowsOf(building) do
+			ruinedWin[w] = true
+			winToken[w] = (winToken[w] or 0) + 1
+		end
+		local base = building:FindFirstChild("BuildingBase")
+		if base then removeLight(base) end
+	end
+
 	windowApi.resetBuilding = function(building)
+		ruined[building] = nil
+		for _, w in windowsOf(building) do ruinedWin[w] = nil end
 		for _, w in windowsOf(building) do
 			winToken[w] = (winToken[w] or 0) + 1
 			if windowsOn then setWindow(w, true) else restoreWindow(w) end
@@ -763,8 +789,8 @@ local function initRain()
 end
 
 local function initBuilding()
-	local RUMBLE_TIME = 0.4
-	local COLLAPSE_TIME = 2.6
+	local RUMBLE_TIME = 0.3
+	local COLLAPSE_TIME = 1.4
 	local RESPAWN_DELAY = 60
 
 	local touchingParts = {}
@@ -782,6 +808,9 @@ local function initBuilding()
 	local BEAM_INITIAL_DAMAGE = 50
 	local BEAM_BUILDING_DAMAGE = 25
 	local BEAM_BUILDING_TICK = 0.2
+	local BEAM_COLLAPSE_DELAY = 0.9
+	local TUNNEL_COOLDOWN = 0.35
+	local TUNNEL_MOVE = 8
 
 	local function isValidDamager(name)
 		name = name:lower()
@@ -916,6 +945,34 @@ local function initBuilding()
 		return true
 	end
 
+	local function beamSpan(hitbox, base)
+		local from = beamSegments[hitbox]
+		if not from then return nil end
+		local to = hitbox.Position
+		local cf = base.CFrame
+		local la = cf:PointToObjectSpace(from)
+		local d = cf:PointToObjectSpace(to) - la
+		for _, pad in { 0, BEAM_CONTACT_PAD } do
+			local half = base.Size / 2 + Vector3.new(pad, pad, pad)
+			local tmin, tmax = 0, 1
+			for _, axis in { "X", "Y", "Z" } do
+				local o, dv, h = la[axis], d[axis], half[axis]
+				if math.abs(dv) < 1e-6 then
+					if o < -h or o > h then tmax = -1 end
+				else
+					local t1, t2 = (-h - o) / dv, (h - o) / dv
+					if t1 > t2 then t1, t2 = t2, t1 end
+					tmin = math.max(tmin, t1)
+					tmax = math.min(tmax, t2)
+				end
+			end
+			if tmax - tmin > 1e-4 then
+				return from:Lerp(to, tmin), from:Lerp(to, tmax)
+			end
+		end
+		return nil
+	end
+
 	local function startBeamCheck(hitbox)
 		if beamLoops[hitbox] then return end
 		beamLoops[hitbox] = true
@@ -996,6 +1053,9 @@ local function initBuilding()
 		local halfTriggered = false
 		local lastFlicker = 0
 		local lastCarve = 0
+		local lastTunnel, lastTunnelAt = 0, nil
+		local doomed = false
+		local cycle = 0
 		HP.Value = 100
 		touchingParts[building] = {}
 		setFxState("Intact", nil, nil, nil)
@@ -1004,6 +1064,9 @@ local function initBuilding()
 			if not base.Parent then return end
 			HP.Value = 100
 			halfTriggered = false
+			doomed = false
+			cycle += 1
+			lastTunnel, lastTunnelAt = 0, nil
 			for _, l in leftovers do l.Transparency, l.CanCollide = 1, false end
 			setLeftoverEffects(false)
 			for _, p in parts do
@@ -1028,14 +1091,13 @@ local function initBuilding()
 			setFxState("Destroyed", direction, angle, 1)
 			fireBuildingFX("Destroy", building, direction, angle, useBaseSound, byBeam == true)
 
+			if windowApi.ruinBuilding then windowApi.ruinBuilding(building) end
 			if windowApi.flickerBuilding then
 				windowApi.flickerBuilding(building, RUMBLE_TIME + COLLAPSE_TIME, true)
 			end
 
 			task.delay(RUMBLE_TIME, function()
 				if not base.Parent then return end
-				for _, l in leftovers do l.Transparency, l.CanCollide = 0, false end
-				setLeftoverEffects(true)
 
 				task.delay(COLLAPSE_TIME, function()
 					if not base.Parent then return end
@@ -1054,15 +1116,43 @@ local function initBuilding()
 			fireBuildingFX("Half", building, fraction, angle, direction)
 		end
 
-		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam)
+		local function tunnel(entry, exit)
+			local now = os.clock()
+			if now - lastTunnel < TUNNEL_COOLDOWN then return end
+			if lastTunnelAt and (entry - lastTunnelAt).Magnitude < TUNNEL_MOVE then return end
+			lastTunnel, lastTunnelAt = now, entry
+			fireBuildingFX("Tunnel", building, entry, exit)
+		end
+
+		local function doom()
+			if doomed then return end
+			doomed = true
+			local mine = cycle
+			task.delay(BEAM_COLLAPSE_DELAY, function()
+				if cycle ~= mine or destroyed[building] or not base.Parent then return end
+				HP.Value = 0
+				fireBuildingFX("Hit", building, 0)
+				onDestroyed(true)
+			end)
+		end
+
+		local function applyDamage(amount, rewardsByPlayer, hitPos, isBeam, exitPos)
 			if HP.Value <= 0 or destroyed[building] then return false end
-			HP.Value -= amount
-			if HP.Value <= 50 and not halfTriggered then halfCollapse() end
+			local pierced = isBeam and exitPos ~= nil
+			if pierced then
+				tunnel(hitPos, exitPos)
+				doom()
+				if HP.Value <= 1 then return false end
+				HP.Value = math.max(HP.Value - amount, 1)
+			else
+				HP.Value -= amount
+				if HP.Value <= 50 and not halfTriggered and not doomed then halfCollapse() end
+			end
 			fireBuildingFX("Hit", building, HP.Value)
 			local nowc = os.clock()
-			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.25 or 0.45) then
+			if HP.Value > 0 and nowc - lastCarve > (isBeam and 0.08 or 0.45) then
 				lastCarve = nowc
-				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value)
+				fireBuildingFX("Carve", building, hitPos, isBeam == true, HP.Value, pierced)
 			end
 			if windowApi.flickerBuilding and os.clock() - lastFlicker > 0.35 then
 				lastFlicker = os.clock()
@@ -1088,6 +1178,7 @@ local function initBuilding()
 					if not set or HP.Value <= 0 or destroyed[building] then break end
 
 					local rewards, any, beamHit, hitPos = {}, false, false, nil
+					local entry, exit = nil, nil
 					for hit in set do
 						if not hit.Parent then
 							set[hit] = nil
@@ -1095,7 +1186,10 @@ local function initBuilding()
 						else
 							any = true
 							if not hitPos then hitPos = hit.Position end
-							if string.find(hit.Name:lower(), "beam", 1, true) then beamHit = true end
+							if string.find(hit.Name:lower(), "beam", 1, true) then
+								beamHit = true
+								if not entry then entry, exit = beamSpan(hit, base) end
+							end
 							local owner = hitboxOwners[hit]
 							if owner then rewards[owner] = (rewards[owner] or 0) + 1 end
 						end
@@ -1104,10 +1198,10 @@ local function initBuilding()
 
 					if beamHit then
 						if primed then
-							applyDamage(BEAM_BUILDING_DAMAGE, rewards, hitPos, true)
+							applyDamage(BEAM_BUILDING_DAMAGE, rewards, entry or hitPos, true, exit)
 						else
 							primed = true
-							applyDamage(BEAM_INITIAL_DAMAGE, rewards, hitPos, true)
+							applyDamage(BEAM_INITIAL_DAMAGE, rewards, entry or hitPos, true, exit)
 						end
 						task.wait(BEAM_BUILDING_TICK)
 					else

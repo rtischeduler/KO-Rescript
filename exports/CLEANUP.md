@@ -2,7 +2,7 @@
 
 Names are matched against every script's identifiers and string literals. Anything below has no match anywhere.
 
-- scripts: 769
+- scripts: 761
 - events: 414
 - modules never required: 3
 - modules maybe loaded dynamically: 28

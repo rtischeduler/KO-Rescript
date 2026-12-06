@@ -1,6 +1,6 @@
 {
   "totals": {
-    "scripts": 769,
+    "scripts": 761,
     "events": 414,
     "modules_never_required": 3,
     "modules_maybe_loaded_dynamically": 28,

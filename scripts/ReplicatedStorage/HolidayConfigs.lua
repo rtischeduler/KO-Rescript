@@ -79,7 +79,7 @@ HolidayConfigs.Christmas = {
 			FogColor = Color3.new(0.25, 0.3, 0.42), FogEnd = 8500,
 			Density = 0.29, AtmColor = Color3.new(0.18, 0.24, 0.38), Haze = 1.4,
 			AtmDecay = Color3.new(0.35, 0.42, 0.58),
-			Cloud = Color3.new(0.3, 0.35, 0.45),
+			Cloud = Color3.new(0.07, 0.08, 0.12),
 		},
 		Snow = {
 			FogEndMul = 0.8, DensityAdd = 0.04, HazeAdd = 0.4,
