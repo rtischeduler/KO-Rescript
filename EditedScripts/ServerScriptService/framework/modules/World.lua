@@ -319,7 +319,11 @@ local function initWindowLights()
 		end
 	end)
 
+	local ruined = setmetatable({}, { __mode = "k" })
+	local ruinedWin = setmetatable({}, { __mode = "k" })
+
 	local function isDestroyed(building)
+		if ruined[building] then return true end
 		local base = building:FindFirstChild("BuildingBase")
 		return base and base:IsA("BasePart") and base.Material == Enum.Material.CorrodedMetal or false
 	end
@@ -382,6 +386,7 @@ local function initWindowLights()
 
 	local function setWindow(window, lit)
 		if not window.Parent then return end
+		if ruinedWin[window] then lit = false end
 		capture(window)
 		window.Material = Enum.Material.Neon
 		window.Color = lit and colorOf(window) or DARK
@@ -417,6 +422,7 @@ local function initWindowLights()
 
 	local function flickerWindow(window, duration, final)
 		if not window.Parent then return end
+		if final == "lit" and ruinedWin[window] then return end
 		capture(window)
 		local material, color = finalProps(window, final)
 		scheduleFinal(window, duration, material, color)
@@ -424,11 +430,11 @@ local function initWindowLights()
 	end
 
 	local function ensureLight(base)
-		if lights[base] or pending[base] or not base.Parent then return end
+		if lights[base] or pending[base] or not base.Parent or ruined[base.Parent] then return end
 		pending[base] = true
 		enqueue(function()
 			pending[base] = nil
-			if lights[base] or not base.Parent or not windowsOn then return end
+			if lights[base] or not base.Parent or not windowsOn or ruined[base.Parent] then return end
 			local l = Instance.new("PointLight")
 			l.Name = "BuildingGlowLight"
 			l.Color = buildingColor(base.Parent)
@@ -584,7 +590,19 @@ local function initWindowLights()
 		fireBuildingFX("Flicker", building, payload)
 	end
 
+	windowApi.ruinBuilding = function(building)
+		ruined[building] = true
+		for _, w in windowsOf(building) do
+			ruinedWin[w] = true
+			winToken[w] = (winToken[w] or 0) + 1
+		end
+		local base = building:FindFirstChild("BuildingBase")
+		if base then removeLight(base) end
+	end
+
 	windowApi.resetBuilding = function(building)
+		ruined[building] = nil
+		for _, w in windowsOf(building) do ruinedWin[w] = nil end
 		for _, w in windowsOf(building) do
 			winToken[w] = (winToken[w] or 0) + 1
 			if windowsOn then setWindow(w, true) else restoreWindow(w) end
@@ -1073,6 +1091,7 @@ local function initBuilding()
 			setFxState("Destroyed", direction, angle, 1)
 			fireBuildingFX("Destroy", building, direction, angle, useBaseSound, byBeam == true)
 
+			if windowApi.ruinBuilding then windowApi.ruinBuilding(building) end
 			if windowApi.flickerBuilding then
 				windowApi.flickerBuilding(building, RUMBLE_TIME + COLLAPSE_TIME, true)
 			end

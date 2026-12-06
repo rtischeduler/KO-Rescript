@@ -53,8 +53,8 @@ local STUB_SINK = 0.9
 local STUB_TILT = 0.35
 local SCAR_HOLES = 2
 local SCAR_STEP = 0.35
-local HOLE_SMOKE_PER_BUILDING = 6
-local MAX_HOLE_SMOKE = 24
+local HOLE_SMOKE_PER_BUILDING = 14
+local MAX_HOLE_SMOKE = 60
 local GLOBAL_WIND = Vector3.new(9, 0, 4)
 local carving, smokeCount, fracturing, holeSmokeCount = 0, 0, 0, 0
 pcall(function()
@@ -581,7 +581,7 @@ local function holeSmoke(s, pos, scale)
 	local e = Instance.new("ParticleEmitter")
 	e.WindAffectsDrag = true
 	e.Texture = DUST_TEXTURE
-	e.Rate = 7
+	e.Rate = 16
 	e.Lifetime = NumberRange.new(4, 7)
 	e.Speed = NumberRange.new(4, 9)
 	e.SpreadAngle = Vector2.new(18, 18)
@@ -594,7 +594,7 @@ local function holeSmoke(s, pos, scale)
 	e.Color = ColorSequence.new(Color3.fromRGB(70, 68, 66), Color3.fromRGB(38, 38, 38))
 	e.Size = NumberSequence.new({
 		NumberSequenceKeypoint.new(0, scale * 0.6),
-		NumberSequenceKeypoint.new(1, scale * 3.2),
+		NumberSequenceKeypoint.new(1, scale * 4.2),
 	})
 	e.Transparency = NumberSequence.new({
 		NumberSequenceKeypoint.new(0, 0.45),
@@ -794,6 +794,9 @@ local function swapIn(s, orig, new)
 	if new then
 		s.origCFs[idx] = new.CFrame
 		new.CFrame = s.offset * new.CFrame
+		if s.building:GetAttribute("FXState") == "Destroyed" and table.find(s.windows, orig) then
+			new.Material, new.Color = Enum.Material.Glass, DARK
+		end
 		new.Parent = s.building
 		s.parts[idx] = new
 	else
@@ -1049,8 +1052,13 @@ local function carve(s, hitPos, mode, frac)
 		for _, sp in specs do
 			if mode == "scar" or mode == "rip" then
 				local at = (s.offset * sp.cf).Position
-				holeSmoke(s, at + sp.out * 1.5, s.dustScale * 0.6)
+				holeSmoke(s, at + sp.out * 1.5, s.dustScale * 0.9)
 				explosionFX(at, explosionScale(s) * (mode == "rip" and 0.8 or 0.6))
+			elseif mode == "hit" or mode == "beam" then
+				holeSmoke(s, (s.offset * sp.cf).Position + sp.out * 1.5, s.dustScale * 0.7)
+				if smokeOk then
+					smokePuff((s.offset * sp.cf).Position, s.dustScale * (beam and 0.8 or 0.5), beam and 5 or 2.5, beam and 30 or 12, smokeCap)
+				end
 			elseif smokeOk then
 				smokePuff((s.offset * sp.cf).Position, s.dustScale * ((final or beam) and 0.8 or 0.5), final and 4 or beam and 5 or 2.5, final and 28 or beam and 30 or 12, smokeCap)
 			end
@@ -1133,6 +1141,7 @@ local function tunnel(s, entry, exit)
 		throwPieces(s, pieces, jobs, 2)
 		for _, sp in specs do
 			if sp.mouth then
+				holeSmoke(s, (s.offset * sp.cf).Position + sp.out * 1.5, s.dustScale * 0.9)
 				smokePuff((s.offset * sp.cf).Position, s.dustScale * 0.8, 5, 30, MAX_SMOKE + 6)
 			end
 		end
@@ -1298,18 +1307,20 @@ end
 local flickerToken = setmetatable({}, { __mode = "k" })
 
 local function flickerWindow(window, duration, litColor, material, color)
-	window = replaced[window] or window
-	flickerToken[window] = (flickerToken[window] or 0) + 1
-	local mine = flickerToken[window]
+	local key = window
+	flickerToken[key] = (flickerToken[key] or 0) + 1
+	local mine = flickerToken[key]
 	task.spawn(function()
 		local stop = os.clock() + duration
-		while flickerToken[window] == mine and window.Parent and os.clock() < stop do
-			window.Material = Enum.Material.Neon
-			window.Color = math.random() < 0.5 and litColor or DARK
+		while flickerToken[key] == mine and key.Parent and os.clock() < stop do
+			local w = replaced[key] or key
+			w.Material = Enum.Material.Neon
+			w.Color = math.random() < 0.5 and litColor or DARK
 			task.wait(0.03 + math.random() * 0.09)
 		end
-		if flickerToken[window] ~= mine or not window.Parent then return end
-		window.Material, window.Color = material, color
+		if flickerToken[key] ~= mine or not key.Parent then return end
+		local w = replaced[key] or key
+		w.Material, w.Color = material, color
 	end)
 end
 
