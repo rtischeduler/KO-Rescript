@@ -544,6 +544,23 @@ function Data.Init()
 			return nameMapping[selected] or selected
 		end
 
+		local function syncKaijuStat(player)
+			local leaderstats = player:FindFirstChild("leaderstats")
+			if not leaderstats then
+				leaderstats = Instance.new("Folder")
+				leaderstats.Name = "leaderstats"
+				leaderstats.Parent = player
+			end
+			local stat = leaderstats:FindFirstChild("Kaiju")
+			if not stat then
+				stat = Instance.new("StringValue")
+				stat.Name = "Kaiju"
+				stat.Parent = leaderstats
+			end
+			local selected = playerSelectedKaiju[player.UserId]
+			stat.Value = selected and (nameMapping[selected] or selected) or ""
+		end
+
 		setSelectedKaijuEvent.OnServerEvent:Connect(function(player, morphName)
 			if type(morphName) ~= "string" then return end
 			morphName = nameMapping[morphName] or morphName
@@ -554,6 +571,7 @@ function Data.Init()
 				return
 			end
 			playerSelectedKaiju[player.UserId] = morphName
+			syncKaijuStat(player)
 		end)
 
 		local function loadSelectedKaiju(player)
@@ -566,6 +584,7 @@ function Data.Init()
 			else
 				playerSelectedKaiju[player.UserId] = nil
 			end
+			syncKaijuStat(player)
 		end
 
 		local function saveSelectedKaiju(player)
@@ -630,6 +649,7 @@ function Data.Init()
 					if oldName and data[oldName] then stillOwned = true end
 					if not stillOwned then
 						playerSelectedKaiju[player.UserId] = nil
+						syncKaijuStat(player)
 						saveSelectedKaiju(player)
 					end
 				end
