@@ -17,11 +17,14 @@ local DARK = Color3.new(0, 0, 0)
 local CARVE_DISTANCE = 260
 local SMOKE_DISTANCE = 450
 local MAX_CARVES = 14
-local MAX_CHUNKS = 600
+local MAX_CHUNKS = 150
+local CHUNK_LIFE = 5
+local SOUND_GAP = 0.35
+local SHOCKWAVE_GAP = 1.2
 local CHUNK_FADE = 1.5
 local TUNNEL_DISTANCE = 900
 local FRACTURE_DISTANCE = 900
-local MAX_TUNNELS = 6
+local MAX_TUNNELS = 2
 local MAX_FRACTURES = 3
 local MAX_SMOKE = 10
 local CARVE_COOLDOWN = 0.35
@@ -45,6 +48,15 @@ local PIECE_OPTIONS = {
 }
 local carving, smokeCount, fracturing = 0, 0, 0
 local chunkQueue = {}
+local lastSound = {}
+local lastShockwave = 0
+
+local function soundReady(key)
+	local now = os.clock()
+	if now - (lastSound[key] or 0) < SOUND_GAP then return false end
+	lastSound[key] = now
+	return true
+end
 
 -- Explosion sprite, values copied from the reference pull (ref/particles/Workspace.json ->
 -- Workspace/Part/ParticleEmitter). EXPLOSION_SIZE is that emitter's Size, scaled per building.
@@ -95,7 +107,7 @@ end
 local function pitchVar(variance) return 1 + (math.random() * 2 - 1) * variance end
 
 local function playOneShot(parent, soundId, volume, lifetime, pitch)
-	if not parent or not parent.Parent then return end
+	if not parent or not parent.Parent or not soundReady(soundId) then return end
 	local s = Instance.new("Sound")
 	s.SoundId = soundId
 	s.Volume = volume
@@ -107,7 +119,7 @@ local function playOneShot(parent, soundId, volume, lifetime, pitch)
 end
 
 local function playHitSound(base)
-	if not base or not base.Parent then return end
+	if not base or not base.Parent or not soundReady("hit") then return end
 	local template = remote:FindFirstChild("HitSound")
 	if template and template:IsA("Sound") then
 		local s = template:Clone()
@@ -148,12 +160,23 @@ local function getState(building)
 	end
 	if #parts == 0 then return nil end
 
+	local groundParams = RaycastParams.new()
+	groundParams.FilterType = Enum.RaycastFilterType.Exclude
+	groundParams.RespectCanCollide = true
+	local ignored = { building }
+	for _, player in game:GetService("Players"):GetPlayers() do
+		if player.Character then table.insert(ignored, player.Character) end
+	end
+	groundParams.FilterDescendantsInstances = ignored
+	local ground = Workspace:Raycast(base.Position, Vector3.new(0, -(base.Size.Magnitude + 40), 0), groundParams)
+	local groundY = ground and ground.Position.Y or minY
+
 	local leftovers = {}
 	for _, c in building:GetChildren() do
 		if c:IsA("BasePart") and c.Name:lower():find("leftover") then
 			local size, cf = c.Size, c.CFrame
 			local h = math.clamp(size.Y * LEFTOVER_HEIGHT, math.min(LEFTOVER_MIN_H, size.Y), LEFTOVER_MAX_H)
-			local bottom = cf.Position.Y - size.Y / 2
+			local bottom = math.max(cf.Position.Y - size.Y / 2, groundY - h * 0.1)
 			table.insert(leftovers, {
 				part = c,
 				size = size,
@@ -184,6 +207,7 @@ local function getState(building)
 		carves = 0,
 		tunnels = 0,
 		chunks = {},
+		groundY = groundY,
 		decals = {},
 		lastCarve = 0,
 		lastBoom = 0,
@@ -527,14 +551,17 @@ local function explosionFX(pos, scale)
 	local cam = Workspace.CurrentCamera
 	if not cam or (cam.CFrame.Position - pos).Magnitude > EXPLOSION_DISTANCE then return end
 	explosionCount += 1
-	local shockwave = Instance.new("Explosion")
-	shockwave.BlastPressure = 0
-	shockwave.BlastRadius = math.clamp(EXPLOSION_SIZE * scale * 0.5, 4, 60)
-	shockwave.DestroyJointRadiusPercent = 0
-	shockwave.ExplosionType = Enum.ExplosionType.NoCraters
-	shockwave.Position = pos
-	shockwave.Parent = Workspace
-	Debris:AddItem(shockwave, 2)
+	if os.clock() - lastShockwave >= SHOCKWAVE_GAP then
+		lastShockwave = os.clock()
+		local shockwave = Instance.new("Explosion")
+		shockwave.BlastPressure = 0
+		shockwave.BlastRadius = math.clamp(EXPLOSION_SIZE * scale * 0.5, 4, 60)
+		shockwave.DestroyJointRadiusPercent = 0
+		shockwave.ExplosionType = Enum.ExplosionType.NoCraters
+		shockwave.Position = pos
+		shockwave.Parent = Workspace
+		Debris:AddItem(shockwave, 2)
+	end
 	local att = Instance.new("Attachment")
 	att.Parent = Workspace.Terrain
 	att.WorldPosition = pos
@@ -626,7 +653,7 @@ local function makeSpecs(s, hitPos, mode, frac)
 	end
 	local specs = {}
 	if mode == "final" then
-		local r = math.clamp(math.min(size.X, size.Z) * 0.36, 5, 24)
+		local r = math.min(math.clamp(math.min(size.X, size.Z) * 0.36, 5, 24), math.max(size.X, size.Z) * 0.18)
 		local y = h.Y * 0.85 - frac * h.Y * 1.5
 		for _ = 1, 2 do
 			local lp, normal = surfacePoint(h, randomLocal())
@@ -641,7 +668,10 @@ local function makeSpecs(s, hitPos, mode, frac)
 	end
 	local lp, normal = surfacePoint(h, hitPos and cf:PointToObjectSpace(hitPos) or randomLocal())
 	local beam = mode == "beam"
-	local r = math.clamp(math.min(size.X, size.Z) * 0.34, 4, 22) * (beam and (1.3 + frac * 1.2) or 1)
+	local r = math.min(
+		math.clamp(math.min(size.X, size.Z) * 0.34, 4, 22) * (beam and (1.3 + frac * 1.2) or 1),
+		math.max(size.X, size.Z) * 0.18
+	)
 	local worldOut = cf:VectorToWorldSpace(normal)
 	for i = 1, beam and (3 + math.floor(frac * 2.99)) or 1 do
 		local jitter = i == 1 and Vector3.zero or Vector3.new(rand(-1, 1), rand(-1, 1), rand(-1, 1)) * r * 1.4
@@ -764,6 +794,13 @@ local function spawnChunk(s, piece, velocity, spin, ignore)
 	piece.AssemblyAngularVelocity = spin
 	table.insert(s.chunks, piece)
 	table.insert(chunkQueue, piece)
+	task.delay(CHUNK_LIFE, function()
+		local i = table.find(chunkQueue, piece)
+		if i then
+			table.remove(chunkQueue, i)
+			fadeChunk(piece)
+		end
+	end)
 	while #chunkQueue > MAX_CHUNKS do
 		fadeChunk(table.remove(chunkQueue, 1))
 	end
@@ -819,6 +856,16 @@ local function cutBuilding(s, specs, epoch)
 	for _, c in cutters do c:Destroy() end
 	for _, r in results do r.proxy:Destroy() end
 
+	for _, r in results do
+		if r.orig == s.base and r.cut then
+			local before = (s.cur[r.orig] or r.orig).Size
+			if not r.new or r.new.Size.Magnitude < before.Magnitude * 0.7 then
+				if r.new then r.new:Destroy() end
+				r.new, r.cut = nil, false
+			end
+		end
+	end
+
 	local stale = s.epoch ~= epoch or not s.base.Parent
 	local pieces, applied = {}, false
 	for _, r in results do
@@ -849,7 +896,11 @@ local function throwPieces(s, pieces, jobs, speed)
 	for _, p in pieces do
 		local out = s.offset:VectorToWorldSpace(p.spec.out)
 		local velocity = out * rand(10, 22) * speed + Vector3.new(rand(-4, 4), rand(2, 10), rand(-4, 4))
-		spawnChunk(s, p.part, velocity, Vector3.new(rand(-3, 3), rand(-3, 3), rand(-3, 3)), ignore)
+		if p.part.Position.Y < s.groundY + 0.5 then
+			p.part:Destroy()
+		else
+			spawnChunk(s, p.part, velocity, Vector3.new(rand(-3, 3), rand(-3, 3), rand(-3, 3)), ignore)
+		end
 	end
 end
 
@@ -903,28 +954,37 @@ local function carve(s, hitPos, mode, frac)
 	end)
 end
 
+local function extentAlong(s, direction)
+	local cf, size = s.baseCF, s.base.Size
+	return math.abs(direction:Dot(cf.XVector)) * size.X
+		+ math.abs(direction:Dot(cf.UpVector)) * size.Y
+		+ math.abs(direction:Dot(cf.ZVector)) * size.Z
+end
+
 local function tunnelSpecs(s, entry, exit)
 	local inverse = s.offset:Inverse()
 	local a, b = inverse * entry, inverse * exit
 	local span = b - a
 	if span.Magnitude < 0.5 then return nil end
 	local u = span.Unit
-	local r = math.clamp(math.min(s.footW, s.footD) * 0.28, 7, 20)
+	local up = math.abs(u.Y) > 0.98 and Vector3.xAxis or Vector3.yAxis
+	local side = u:Cross(up).Unit
+	local cross = math.min(extentAlong(s, side), extentAlong(s, side:Cross(u).Unit))
+	local r = math.clamp(cross * 0.22, 1.2, 12)
 	a -= u * r
 	b += u * r
 	local length = (b - a).Magnitude
-	local count = math.clamp(math.ceil(length / (r * 1.1)), 2, 7)
+	local count = math.clamp(math.ceil(length / (r * 2.2)), 2, 5)
 	local seg = length / count
-	local up = math.abs(u.Y) > 0.98 and Vector3.xAxis or Vector3.yAxis
 	local specs, rims = {}, {}
 	for i = 1, count do
 		local center = a + u * seg * (i - 0.5)
 		local frame = CFrame.lookAt(center, center + u, up)
 		local mouth = i == 1 or i == count
-		local width = r * 1.7 * (mouth and 1.2 or 1)
+		local width = r * 2 * (mouth and 1.1 or 1)
 		table.insert(specs, {
-			cf = frame * CFrame.Angles(0, 0, rand(0, math.pi / 2)),
-			size = Vector3.new(width * rand(0.85, 1.15), width * rand(0.85, 1.15), seg),
+			cf = frame * CFrame.Angles(0, 0, rand(-0.35, 0.35)),
+			size = Vector3.new(width * rand(0.85, 1.1), width * rand(0.85, 1.1), seg),
 			out = i == 1 and -u or u,
 			disjoint = true,
 			mouth = mouth,
@@ -932,8 +992,8 @@ local function tunnelSpecs(s, entry, exit)
 		if mouth then
 			for _ = 1, 2 do
 				table.insert(rims, {
-					cf = frame * CFrame.Angles(0, 0, rand(0, math.pi * 2)) * CFrame.new(0, r * rand(0.7, 1), 0) * CFrame.Angles(0, 0, rand(-0.6, 0.6)),
-					size = Vector3.new(r * rand(0.5, 0.9), r * rand(0.9, 1.4), seg * 0.9),
+					cf = frame * CFrame.Angles(0, 0, rand(0, math.pi * 2)) * CFrame.new(0, r * rand(0.8, 1), 0) * CFrame.Angles(0, 0, rand(-0.6, 0.6)),
+					size = Vector3.new(r * rand(0.4, 0.6), r * rand(0.5, 0.8), seg * 0.9),
 					out = i == 1 and -u or u,
 				})
 			end
@@ -982,7 +1042,8 @@ local function fractureCells(cf, size)
 	local cells = {}
 	local low = -h.Y - pad
 	for layer = 1, layers do
-		local high = layer == layers and h.Y + pad or -h.Y + size.Y * (layer + rand(-0.2, 0.2)) / layers
+		local share = layer == 1 and 0.2 or 0.2 + 0.8 * (layer - 1 + rand(-0.15, 0.15)) / (layers - 1)
+		local high = layer == layers and h.Y + pad or -h.Y + size.Y * share
 		local splitX, splitZ = h.X * rand(-0.3, 0.3), h.Z * rand(-0.3, 0.3)
 		for _, x in { { -h.X - pad, splitX }, { splitX, h.X + pad } } do
 			for _, z in { { -h.Z - pad, splitZ }, { splitZ, h.Z + pad } } do
@@ -1083,12 +1144,16 @@ local function releaseFracture(s, cells, direction)
 		for j = 1, 3 do
 			for _, piece in cell.groups[j] or {} do
 				piece.CFrame = offset * piece.CFrame
-				if piece.Position.Y + piece.Size.Y / 2 <= s.pivot.Y then
-					piece:Destroy()
-				elseif j == 1 then
-					if spawnChunk(s, piece, velocity, spin) then root = root or piece end
-				else
+				local grounded = cell.layer == 1 or piece.Position.Y - piece.Size.Y / 2 < s.groundY + 0.5
+				if j > 1 then
 					table.insert(extras, piece)
+				elseif spawnChunk(s, piece, velocity, spin) then
+					if grounded then
+						piece.Anchored = true
+						piece.AssemblyLinearVelocity = Vector3.zero
+						piece.AssemblyAngularVelocity = Vector3.zero
+					end
+					root = root or piece
 				end
 			end
 		end
@@ -1203,7 +1268,7 @@ handlers.Destroy = function(building, direction, angle, useBaseSound, byBeam)
 	setLeftovers(s, "start")
 
 	local sound = s.base:FindFirstChildOfClass("Sound")
-	if useBaseSound and sound then
+	if useBaseSound and sound and soundReady("base") then
 		sound.PlaybackSpeed = pitchVar(PITCH_VARIANCE_COLLAPSE)
 		sound:Play()
 	elseif nearCamera(s.pivot) then
