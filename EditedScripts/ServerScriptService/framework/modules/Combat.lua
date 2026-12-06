@@ -785,7 +785,7 @@ local function initAttackHandler()
 			local humanoid = model:FindFirstChildOfClass("Humanoid")
 			if humanoid then
 				if humanoid.Health <= 0 then return nil, nil end
-				if current:GetAttribute("SpawnShield") then return nil, nil end
+				if model:GetAttribute("SpawnShield") then return nil, nil end
 				return humanoid, Players:GetPlayerFromCharacter(model)
 			end
 			model = model.Parent
